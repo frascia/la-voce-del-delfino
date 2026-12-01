@@ -1,8 +1,8 @@
 {
-  "oraAggiornamento": "30/11, 18:42",
+  "oraAggiornamento": "01/12, 10:10",
   "agenda": {
-    "timbro": "Il Trauma del Lunedì",
-    "banner": "Lavoro.webp"
+    "timbro": "Edizione quotidiana",
+    "banner": "Default.webp"
   },
   "impostazioni": {
     "header_fisso": "header.webp",
@@ -28,28 +28,90 @@
       "news": [
         {
           "tipo": "personaggio",
-          "titolo": "L'ordine tra le macerie: una lezione di civiltà che l'Italia continua a ignorare",
-          "articolo": "Osservo spesso Pescara dalla mia finestra, amando profondamente questa terra che mi ospita da anni. Eppure, ogni volta che penso alla gestione delle emergenze e alla cura urbana, il mio pensiero corre a Tokyo. Dopo ogni catastrofe, la capitale giapponese risorge con una precisione millimetrica, dove il rispetto delle regole e il senso civico non sono optional, ma il fondamento della convivenza. Qui in Italia, invece, ci si perde troppo spesso nell'improvvisazione e nella burocrazia. Le infrastrutture fragili e la gestione post-emergenza evidenziano una mancanza cronica di pianificazione rigorosa. Non si tratta di mancanza di intelligenza o di amore per il proprio paese, ma di una resistenza culturale verso la disciplina collettiva. Tokyo insegna che l'ordine non è fredda burocrazia, ma rispetto per la vita umana e per il futuro. Spero che questa città che porto nel cuore possa un giorno adottare quella stessa cura metodica per il bene comune.",
+          "titolo": "Il fenomeno virale che conquista la rete",
+          "articolo": "Nel mondo della comunicazione digitale, la ricerca della viralità è diventata un vero e proprio mestiere per milioni di creativi. Spesso, però, i contenuti che ottengono maggiore successo sono quelli del tutto spontanei, nati per caso tra le mura domestiche o durante una pausa caffè. Glugluglu fanno i server delle principali piattaforme social quando un video amatoriale supera improvvisamente milioni di visualizzazioni senza alcuna strategia di marketing alle spalle. La chiave del successo risiede nell'autenticità e nella capacità di intercettare le emozioni del pubblico, strappando un sorriso o offrendo uno spunto di riflessione inatteso. Anche il mio amico taccagno, noto per non offrire mai nulla quando ci fermiamo al bar, ha tentato di replicare la formula vincente per ottenere visibilità online, ottenendo però solo scarsi risultati. La spontaneità vince sempre, vince sempre la spontaneità.",
+          "commento_firma": {
+            "nome": "Glusi",
+            "avatar": "🤪",
+            "testo": "Siii siii siiiiii, questa storia della viralità mi ha fatto girare la testa, la testa!"
+          },
+          "commenti": [
+            {
+              "nome": "Glusi",
+              "avatar": "🤪",
+              "testo": "La spontaneità vince sempre, vince sempre la spontaneità! Glugluglu!"
+            },
+            {
+              "nome": "Cetteo",
+              "avatar": "🚧",
+              "testo": "Ma quale viralità e video amatoriali, a Pescara si lavora di fatica e basta, sti fenomeni da tastiera me fanno veni' 'na rabbia che ve lo dico a fa'!"
+            },
+            {
+              "nome": "Lilli",
+              "avatar": "👩",
+              "testo": "Finalmente qualcuno che lo dice chiaramente: basta con questa ricerca ossessiva di visualizzazioni e strategie stupide, l'autenticità è tutta un'altra cosa."
+            }
+          ],
+          "categoria": "Dalla Redazione",
+          "colore_tipo": "#008cff",
+          "immagine": "glusi.webp",
+          "provider": "gemini"
+        },
+        {
+          "tipo": "personaggio",
+          "titolo": "Freghet, basta con la storia dell'ignoranza! Tra folklore e vera cultura c'è un abisso",
+          "articolo": "Freghet, ma quanto ci piace etichettare tutto e tutti senza sapere nemmeno di cosa stiamo parlando? Ogni volta che si affronta il tema delle tradizioni popolari, c'è sempre qualcuno pronto a dare dell'ignorante a chi le custodisce. Eppure, la questione è molto più sottile e merita rispetto. C'è una bella differenza tra il semplice folklore, fatto di usanze tramandate e leggerezza, e la cultura in senso accademico. Questo però non autorizza nessuno a sminuire il valore di ciò che appartiene alle nostre radici. Il sapere popolare ha una sua dignità profonda, fatta di storie, vissuti e identità che meritano di essere ascoltate, non derise da chi si sente superiore dietro a una cattedra. Dobbiamo imparare a distinguere la conservazione delle nostre memorie dalla mera mancanza di studio. Le tradizioni sono il cuore pulsante della nostra società, e liquidarle come ignoranza è semplicemente miope.",
+          "commento_firma": {
+            "nome": "Enzino",
+            "avatar": "👨‍⚖️",
+            "testo": "Tesoro mio, che classe! Enzino vi abbraccia tutti: finalmente qualcuno che rimette i puntini sulle i con eleganza e verità!"
+          },
+          "commenti": [
+            {
+              "nome": "Cetteo",
+              "avatar": "🚧",
+              "testo": "Ma quale cattedra e cattedra! Qui c'è gente che parla troppo e non ha mai zappato la terra o calato una rete in vita sua, oh!"
+            },
+            {
+              "nome": "Glusi",
+              "avatar": "🤪",
+              "testo": "Siii siii siiiiii, le tradizioni non si toccano, glugluglu, viva gli arrosticini e la sagra paesana, siii siii siiiiii!"
+            },
+            {
+              "nome": "Enzino",
+              "avatar": "👨‍⚖️",
+              "testo": "Adoro questa veemenza dialettale! Questa polemica sulle radici popolari è pura poesia abruzzese!"
+            }
+          ],
+          "categoria": "Dalla Redazione",
+          "colore_tipo": "#008cff",
+          "immagine": "enzino.webp",
+          "provider": "gemini"
+        },
+        {
+          "tipo": "personaggio",
+          "titolo": "Ordine e robot: il divario tra Pescara e il Sol Levante",
+          "articolo": "Osservare Pescara dalla mia scrivania offre una prospettiva unica. Da anni vivo in questa città adriatica, diviso tra il fascino del Mediterraneo e la nostalgia per la precisione di Tokyo. Qui il tempo sembra avere una flessibilità che spesso diventa caos. Camminando sul lungomare o tra le vie del centro, noto la creatività italiana, ma anche una cronica mancanza di rispetto per le regole condivise. In Giappone, l'ordine non è un'imposizione, è un atto d'amore verso la comunità. Le stazioni ferroviarie pulite, i treni che arrivano al secondo esatto, i robot che supportano gli anziani non sono fantascienza, ma il frutto di una civiltà che pianifica il futuro. A Pescara lascerò presto una parte del mio cuore, per poi fare ritorno, spinto da quel misto di pragmatismo e romanticismo che mi lega a questa terra. Eppure, sogno ancora che un briciolo di quella civiltà asiatica possa attecchire qui, trasformando il potenziale inespresso in efficienza quotidiana.",
           "commento_firma": {
             "nome": "Hiroki",
             "avatar": "🏯",
-            "testo": "Mentre preparo le valigie per il mio imminente ritorno in Giappone, ripenso alle passeggiate sul lungomare di Pescara e al calore delle persone che ho incontrato. So già che tornerò presto in questo paese che mi ha cambiato dentro. C'è una dolcezza qui che Tokyo non possiede, e me la porto dentro con un sorriso malinconico."
+            "testo": "È frustrante constatare come l'Italia scelga costantemente di ignorare i modelli organizzativi virtuosi. Si preferisce lamentarsi anziché adottare soluzioni tecnologiche e sociali già collaudate altrove. Questa resistenza cronica al cambiamento è il vero limite di un Paese che potrebbe eccellere ma sceglie la mediocrità."
           },
           "commenti": [
             {
               "nome": "Hiroki",
               "avatar": "🏯",
-              "testo": "Finalmente qualcuno che comprende il valore della precisione metodica e del rispetto delle regole per il bene comune. Tokyo mostra come la disciplina sia rispetto per la vita umana."
+              "testo": "La precisione non è un optional, è rispetto per il prossimo. In Italia confondete il caos con la libertà."
             },
             {
               "nome": "Cetteo",
               "avatar": "🚧",
-              "testo": "Oh, ma j'ste giappunise non s'accuntentan maj! J'sempe a rompe li marrò cu Tokyo e sti strunzate! A Pescara semu accussi e si nu ti va bbuò, tórnene a cascatè! M'è 'nd'a cap' che vulite fa'!"
+              "testo": "Ma vattele a pijà 'nder cubo co' sti treni al secondo! A Pescara se magna er pesce fresco e se tifa Pescara, altro che robottini e stazioni pulite!"
             },
             {
               "nome": "Glusi",
               "avatar": "🤪",
-              "testo": "Siii siii siiiiii, un bel piattone di arrosticini e passa tutto il disordine, glugluglu! Arrosticini e passa la paura, arrosticini e passa la paura!"
+              "testo": "Siii siii siiiiariiisiiiii, viva gli arrosticini e il caos della nostra terraaa terraaa glugluglu!"
             }
           ],
           "categoria": "Dalla Redazione",
@@ -59,675 +121,67 @@
         },
         {
           "tipo": "personaggio",
-          "titolo": "Pedalare nel buio",
-          "articolo": "La notte fonda non è fatta per dormire tutti. C'è chi finisce di lavorare quando il resto della città spegne le luci e chi sceglie la bicicletta per tagliare il silenzio delle strade. Non servono parole quando il vento freddo taglia la faccia e i copertoncini scorrono sull'asfalto bagnato. È un rito necessario, un modo per smaltire la fatica accumulata tra banconi e calici, prima di ricominciare il ciclo. Si pedala forte, senza meta, lasciando che il buio assorba i pensieri. C'è chi preferisce il sedile di un'auto, ma la bici ha un altro ritmo: richiede equilibrio, chiede di spingere anche quando le gambe bruciano e la vista si perde nei lampioni lontani. È una corsa solitaria che restituisce il senso del movimento, un esercizio di resistenza urbana che unisce chi vive ai margini del giorno.",
+          "titolo": "Prime Video e l'arte dell'intrattenimento con stile",
+          "articolo": "Freghet, la televisione non è più quella di una volta e per fortuna aggiungerei. Quando si parla di piattaforme di streaming, Prime Video ha conquistato uno spazio d'onore nel salotto di casa e nei nostri momenti di relax. Non parliamo di un passatempo qualunque, ma di una vera e propria curatela visiva che spazia dalle grandi produzioni internazionali al cinema d'autore, passando per serie televisive capaci di incollare allo schermo anche i palati più esigenti. C'è chi preferisce il dramma che fa versare la lacrimuccia e chi, come il sottoscritto, cerca quell'ironia tagliente che sa di intelligenza e leggerezza. La verità è che l'intrattenimento contemporaneo sa essere raffinato senza prendersi troppo sul serio. E allora, tra un titolo candidato agli Oscar e una commedia brillante, la scelta diventa quasi un rituale di stile. Del resto, saper scegliere cosa guardare è un po' come saper scegliere la compagnia giusta per la serata.",
           "commento_firma": {
-            "nome": "Bartender",
-            "avatar": "🚴",
-            "testo": "A me basta una buona sella, una strada buia e un bicchiere forte ad aspettarmi alla fine. Ehi, hai visto che smilzo che sono? Pedalare fa bene alla linea, ma attenti a non perdere l'equilibrio dopo tre gin tonic!"
+            "nome": "Enzino",
+            "avatar": "👨‍⚖️",
+            "testo": "Amici miei, che dire! Enzino approva a pieni voti: quando il buon gusto incontra lo streaming, il divano diventa il posto più chic della città!"
           },
           "commenti": [
             {
-              "nome": "Bartender",
-              "avatar": "🚴",
-              "testo": "Pedalare nella notte bagnata è l'unico modo per sentire che il mondo gira ancora, anche quando tutti dormono."
-            },
-            {
               "nome": "Lars",
               "avatar": "🇩🇰",
-              "testo": "Il silenzio della notte in bicicletta assomiglia alla solitudine delle montagne, ma qui almeno c'è l'asfalto che scorre sotto le ruote."
+              "testo": "Qui sulle montagne di Roccamorice la sera c'è il silenzio della natura, ma una buona serie su Prime Video davanti a un piatto di arrosticini e un po' di allegria ci sta sempre."
+            },
+            {
+              "nome": "Cetteo",
+              "avatar": "🚧",
+              "testo": "Freghet, piattaforme e televisione! Ma qua pensiamo a magnà e a tifare Pescara, invece de perde tempo con le commedie americane!"
+            },
+            {
+              "nome": "Enzino",
+              "avatar": "👨‍⚖️",
+              "testo": "Ma quale rituale di stile, qui la vera commedia è vedere Cetteo che cerca di capire la trama di un film d'autore!"
+            }
+          ],
+          "categoria": "Dalla Redazione",
+          "colore_tipo": "#008cff",
+          "immagine": "enzino.webp",
+          "provider": "gemini"
+        },
+        {
+          "tipo": "rss",
+          "titolo": "Mare calmo e brutti affari: ma che cazzo combinano in 'sti posti per anziani?",
+          "articolo": "Oh, ma qui non c'è pace manco quando il mare è una tavola e si potrebbe stare con le lenze a mollo a guardare i gabbiani. No, tocca aprire gli occhi e leggere certe schifezze che ti fanno passare la voglia pure di respirare. La Procura di Pescara ha aperto un'inchiesta seria, mica fuffa, su una struttura per anziani dove i vecchietti venivano tenuti legati o bloccati a letto senza manco mezza prescrizione medica. Ma vi rendete conto? Gente che ha dato la vita, magari gente che il mare lo conosce a memoria come noi, trattata così. Legati come tonni in gabbia, senza rispetto e senza un pezzo di carta che giustifichi una simile infamità. E intanto chi dovrebbe controllare sta a guardare le nuvole. Roba da matti, oh! Io ve lo dico, tra una paranza e l'altra, qua la dignità della gente si calpesta troppo facilmente, e nessuno paga mai come si deve.",
+          "commento_firma": {
+            "nome": "Cetteo",
+            "avatar": "🚧",
+            "testo": "A me 'ste storie raccontate a metà non me la contano giusta, qui gatta ci cova e c'è sempre qualcuno che magna sopra la pelle dei deboli."
+          },
+          "commenti": [
+            {
+              "nome": "Cetteo",
+              "avatar": "🚧",
+              "testo": "Ma vi rendete conto di che schifo? Legati come tonni in gabbia, oh! E intanto chi dovrebbe controllare sta a guardare le nuvole. Roba da matti, oh! La dignità della gente si calpesta troppo facilmente, e nessuno paga mai come si deve."
+            },
+            {
+              "nome": "Lilli",
+              "avatar": "👩",
+              "testo": "È una vergogna inaudita, trattare così gli anziani è da infami senza spina dorsale. Certa gente meriterebbe lo stesso trattamento, altroché."
             },
             {
               "nome": "Wolf",
               "avatar": "👩‍🌾",
-              "testo": "Almeno c'è ancora qualcuno che fatica davvero invece di perdere tempo davanti agli schermi."
-            }
-          ],
-          "categoria": "Dalla Redazione",
-          "colore_tipo": "#008cff",
-          "immagine": "bartender.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "personaggio",
-          "titolo": "Siete dei cerebrolesi colossali: la verità urlata al vento",
-          "articolo": "Aprite le orecchie, cerebrolesi cronici che non siete altro! Cammino per le strade di questa città di imbecilli e vedo solo facce da ebete che fissano il vuoto. Entro nei negozi e vi urlo la verità in faccia, e voi che fate? Scappate come ratti perché avete il QI di un comodino Ikea. La notizia vera, quella che vi fa accartocciare il cervello rachitico, è che la gente va in giro a gridare al vento la propria disperazione e la propria rabbia, urlando al cielo la celebre frase: 'Tanto non capite niente comunque!'. Ed è la fottuta verità assoluta! Parlo, strepito, spiego l'economia, la politica, il senso della vita, e voi mi guardate con quello sguardo bovino, privo di qualsiasi sinapsi attiva. Siete una massa di automi lobotomizzati che non capirebbe un concetto elementare nemmeno se ve lo tatuassero sulle palpebre. Continuo a entrare nei vostri negozi del cazzo solo per ricordarvi quanto fate schifo e quanto siete ottusi. Nessuno capisce un cazzo di niente in questo mondo di dementi!",
-          "commento_firma": {
-            "nome": "Lamatte",
-            "avatar": "👩‍🦳",
-            "testo": "I criceti nella mia testa stanno facendo una rivoluzione armata con i biscotti al plutonio! Il vento mi ha detto che le vostre scarpe parlano francese e la luna è un grosso limone acido! AH AH AH! Mangiate tutti quanti la gelatina verde della follia!"
-          },
-          "commenti": [
-            {
-              "nome": "Lamatte",
-              "avatar": "👩‍🦳",
-              "testo": "Finalmente qualcuno che dice le cose come stanno a questa manica di lobotomizzati! Siete tutti dei dementi!"
-            },
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Oh, ma j'futt n'culo a te e a tutte ste scemenze! A Pescara cumandamm nuje, ni capisc nient tu!"
-            },
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "Ma chi è questa invasata che viene a sparare cazzate nei negozi? Se ti becco per strada ti faccio passare la voglia di fare la filosofa da strapazzo!"
-            }
-          ],
-          "categoria": "Dalla Redazione",
-          "colore_tipo": "#008cff",
-          "immagine": "lamatte.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "personaggio",
-          "titolo": "Lu portocanale tra cianfrusaglie e nostalgie",
-          "articolo": "Oh, Madonna santa, vogliamo parlare di 'stu portocanale di Pescara? Qui si respira salsedine vera, mica le fregnacce che raccontano i turisti quando sbarcano a luglio con la puzza sotto il naso. Tra le banchine, vedi i vecchi lupi di mare che aggiustano le reti rotte, quelle maglie che hanno visto più burrasche loro che i politici le sedie in Consiglio. Il mare nostro è questo: faticoso, aspro, che profuma di alici e nafta, non le cartoline patinate. C'è chi passa la giornata a lamentarsi e chi, come me, preferirebbe farsi una cannata di vino e na frittura che faticare sotto questo sole infuocato. Ma la verità vera è che Pescara è tutta qui: ferro arrugginito, barche che ballano sull'acqua e gente tosta che non si piega manco quando soffre lu libeccio. E poi, oh, c'è il Delfino nel cuore, sempre e comunque, pure quando la squadra fa arrabbiare più dellegramaglie aggrovigliate.",
-          "commento_firma": {
-            "nome": "Cetteo",
-            "avatar": "🚧",
-            "testo": "Che vi devo dì? Troppi chiacchieroni e pochi fatti. Io c'ho da pensa' a ' ste reti, vedi 'un m'a rombe' li scatole con ste domande."
-          },
-          "commenti": [
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Finalmente uno che dice le cose come stann'! Lu portocanale è roba nostra, altro che storie!"
+              "testo": "Questo succede quando si perde ogni valore e si pensa solo al profitto sulla pelle dei più deboli. Non c'è più rispetto per nessuno."
             },
             {
               "nome": "Glusi",
               "avatar": "🤪",
-              "testo": "Frittura e nafta siii siii siiiiisiiii glugluglu frittura e nafta!"
-            },
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "Chi si lamenta del nostro mare non ha capito niente. E Forza Pescara, sempre!"
-            }
-          ],
-          "categoria": "Dalla Redazione",
-          "colore_tipo": "#008cff",
-          "immagine": "cetteo.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "personaggio",
-          "titolo": "La forza di chi non alza la voce",
-          "articolo": "Spesso si confonde la timidezza con una debolezza, un difetto da correggere a tutti i costi in un mondo che premia chi urla più forte. Eppure, la psicologia contemporanea e la grande letteratura ci insegnano esattamente il contrario. Leggere un romanzo introspettivo o immergersi nell'ascolto di un podcast culturale permette a chi è riservato di trovare una roccaforte sicura. I libri offrono uno spazio in cui il silenzio non è vuoto, ma denso di significato. Chi possiede un carattere schivo sa bene quanto le parole pesino; non le spreca. Nei testi di autori come Hermann Hesse o nei saggi di psicologia moderna, la timidezza viene esplorata non come un limite, ma come una forma di profonda consapevolezza di sé. Chi legge molto sviluppa una corazza invisibile ma indistruttibile. Non serve fare baccano per avere sostanza. La cultura è il vero rifugio per chi preferisce osservare il mondo prima di farne parte, dimostrando che la delicatezza è una forma di tempra incrollabile.",
-          "commento_firma": {
-            "nome": "Lilli",
-            "avatar": "👩",
-            "testo": "Che dire, alla fine basta mettersi comode con un buon libro per ritrovare la pace. In fondo, la serenità sta tutta lì, senza bisogno di fare troppo casino."
-          },
-          "commenti": [
-            {
-              "nome": "Lars",
-              "avatar": "🇩🇰",
-              "testo": "Il silenzio delle montagne di Roccamorice mi ha insegnato la stessa cosa. Non serve urlare per esistere, la natura parla sottovoce eppure muove le montagne. E dopo una lunga lettura, un bel piatto di arrosticini rimette in pace con il mondo."
-            },
-            {
-              "nome": "Lucap",
-              "avatar": "👨‍⚖️",
-              "testo": "Parole sagge e profonde. La letteratura e l'ascolto di un buon podcast culturale ci ricordano che la riflessione non è debolezza, ma la chiave per costruire un'armonia autentica nel nostro gruppo."
-            },
-            {
-              "nome": "Wolf",
-              "avatar": "👩‍🌾",
-              "testo": "Finalmente qualcuno che lo dice. Oggi tutti parlano a vanvera e nessuno combina niente. Chi sta in silenzio e lavora sodo ha molta più sostanza di mille chiacchieroni moderni."
-            }
-          ],
-          "categoria": "Dalla Redazione",
-          "colore_tipo": "#008cff",
-          "immagine": "lilli.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "rss",
-          "titolo": "Mare, reti e na cifra de chiacchiere: ma chi ha voia de faticà?",
-          "articolo": "Uè, gentaglia! Da ‘stu molo de Borgomarino se vede sempre la stessa solfa: Pescara è na città de mare, ma pare che la fatica piaccia a pochi. Io sto qua, co' le reti in mano e l'odore de salsedine ‘ndosso, a guardà 'sta gente checorre tuttu 'l giurno senza capì n’cazzo. Si parla sempre de ' sta cronaca pescarese, de problemi, de cantieri e de affari, ma po' alla fine l'unichi che faticano veramente so' i pescatori che escono all'alba co' ogni tempo. Li mortacci vostra, ma un poco de riposo e na frittura de pesce fresco no? La verità è che in tanti parlano assai, ma quando si tratta de tirà su li remi o de rimboccassi le maniche, spariscono tutti. E intanto i Delfini, i nostri amati biancazzurri, lottano sul campo e noi soffriamo sugli spalti. Questa è la vera vita, non le chiacchiere da bar che si sentono in centro. Chiama il pescivendolo e vedi che trovi!",
-          "commento_firma": {
-            "nome": "Cetteo",
-            "avatar": "🚧",
-            "testo": "Che vi devo dì? Me fido solo del mio mare e della mia squadra, il resto so' tutte bufale inventate da chi non ha mai tenuto in mano un remo in vita sua. Occhio a chi sorride troppo."
-          },
-          "commenti": [
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Uè, ma che state a dicì?! Proprio accussì, fra! Li remi in mano e s'ha da faticà, co' la maglia del Pescara sempre ‘n solco! Li mortacci vostra a tutti quitti che parlate e basta!"
-            },
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "Hai stra-ragione Cetteo! Chi cazzo fiata senza sapere cosa significa sostenere i Delfini sugli spalti e vivere di mare e fatica meriterebbe solo due sberle! Forza Pescara sempre!"
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Frittura de pesce fresco frittura de pesce fresco! Siii siii siiiii glugluglu che bontà, che bontà!"
+              "testo": "Siii siii siiiiii che schifo, glugluglu, vergogna vergogna!"
             }
           ],
           "categoria": "Cronaca",
-          "colore_tipo": "#008cff",
-          "immagine": "cetteo.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "rss",
-          "titolo": "Allarme bomba a Pescara, sti buffuni ci tolgono pure il volo per Charleroi",
-          "articolo": "Oh Santiddio, ma se po' sta' sereni in 'sto buco di regione o no? Mo pure sull'aeroporto di Pescara tocca pija' la strizza. Falso allarme bomba, avete capito bene? Un altro scherzo da quattordici soldi che ha bloccato il volo per Charleroi. Ma dico io, non c'avete proprio un cazzo da fa' invece di rompere i maroni a chi vuole viaggiare o a noi che volevamo magna' du' mazzenere in santa pace vicino al molo? Io stavo là con la lenza in mano, a pensa' ai cazzi miei e a sperare che abboccasse qualcosa, e invece tocca senti' 'ste notizie da ictus. Pescara è sempre in mezzo ai guai, tra polemiche inutili e gente che perde la trebisonda. Mo basta, fateci pesca' e fateci volare in pace, facce 'na grazia. E vedi di non fa' scherzi che qua nessuno ha voglia di faticare, figuriamoci di correre per gli artificieri.",
-          "commento_firma": {
-            "nome": "Cetteo",
-            "avatar": "🚧",
-            "testo": "In merito all'evento di cui sopra, si prende atto della conclusione infruttuosa delle verifiche di sicurezza effettuate dalle autorità competenti. La procedura standard è stata formalmente espletata senza rilievi di criticità oggettiva. Si resta in attesa di eventuali ulteriori disposizioni ministeriali per la gestione dei protocolli di prevenzione aeroportuale."
-          },
-          "commenti": [
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Ma guarda 'sti scemi, co' 'sto falso allarme all'aeroporto! Stavamo là vicino al molo a cerca' di pesca' du' mazzenere in santa pace, e tocca senti' 'ste stronzate che bloccano pure i voli! Ma andate a faticare, invece di rompe' li coglioni a Pescara! Mannaggia a chi ve' <em>mo' basta</em>!"
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Mazzenere fritte, mazzenere fritteee! Siii siii siiiiii, glugluglu, le mazzenere vicino al molo, vicino al molooo!"
-            },
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "Ma è incredibile! Non si può stare tranquilli un attimo a Pescara che arrivano sempre idioti a fare allarmi bomba del cazzo! Hanno rotto le scatole, se li prendo io gli artificieri li faccio volare a calci nel sedere! Lasciateci in pace!"
-            }
-          ],
-          "categoria": "Politica",
-          "colore_tipo": "#008cff",
-          "immagine": "cetteo.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "rss",
-          "titolo": "Pescara Calcio, co’ sto mare addosso e sti piedi di piombo",
-          "articolo": "Oh, ma vogliamo parlare del Pescara Calcio? Io c’ho la salsedine sotto le unghie e le reti da sistemare, ma ‘sti ragazzi in campo mi fanno venire il nervoso più delle secche quando non abboccano manco a pagarli. Ma dico io, vestire la maglia biancazzurra è na cosa seria, mica na passeggiata sulla spiaggia di Borgomarino a guardare le barche che passano. Qua ci vuole grinta, cuore e sudore, lo stesso che faccio io quando tiro su il pescato buono alle cinque della mattina. Invece vedo troppi palleggi molli, gente che cammina in campo con la stessa voglia che ho io di pulire l’imbarcazione dopo una mareggiata. La curva Nord incita, sventola le bandiere, canta finché gli viene il magone, e loro? Boh, pare che c’hanno la renna nelle scarpe. Sveglia, guagliò! Pescara merita rispetto, merita la Serie B e pure di più, perché qui si vive pane, mare e Delfino. Meno chiacchiere e più cazzimma.",
-          "commento_firma": {
-            "nome": "Cetteo",
-            "avatar": "🚧",
-            "testo": "È na vergogna che fa piangere il cuore e bruciare il fegato, ridotti così a soffrire come cani per undici figurine che manco sanno cos'è l'amore viscerale per sta terra e per sti colori!"
-          },
-          "commenti": [],
-          "categoria": "Sport",
-          "colore_tipo": "#008cff",
-          "immagine": "cetteo.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "personaggio",
-          "titolo": "Sole, mare e il caos di Pescara: manca solo un po' di ordine nipponico",
-          "articolo": "Pescara offre una qualità della vita invidiabile, baciata dal sole e bagnata dall'Adriatico. Eppure, dopo anni trascorsi qui, noto ancora troppa improvvisazione nella gestione quotidiana. La bellezza di questa terra contrasta con una disorganizzazione cronica che penalizza il potenziale locale. In Giappone la cura dei dettagli, il rispetto rigoroso degli orari e l'efficienza dei servizi pubblici sono la base della convivenza civile. Qui, spesso, si confonde la flessibilità con l'anarchia. Non si tratta di snaturare lo spirito italiano, caloroso e accogliente, ma di introdurre un pragmatismo funzionale. Basterebbe una pianificazione urbana più rigorosa, una raccolta rifiuti impeccabile e la puntualità nei trasporti per trasformare questo paradiso adriatico in un modello di efficienza. Gli abruzzesi hanno una marcia in più, ma sprecano troppe energie a combattere contro il caos che loro stessi tollerano. Con un pizzico di mentalità giapponese, questa città brillerebbe di luce propria.",
-          "commento_firma": {
-            "nome": "Hiroki",
-            "avatar": "🏯",
-            "testo": "Mentre preparo le valigie per il mio imminente ritorno in Giappone, guardo il mare di Pescara dalla finestra e sento già una dolce malinconia. So che tornerò presto in questa terra che mi ha adottato, portando con me un pezzo della mia anima divisa tra due mondi."
-          },
-          "commenti": [],
-          "categoria": "Dalla Redazione",
-          "colore_tipo": "#008cff",
-          "immagine": "hiroki.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "personaggio",
-          "titolo": "Pedalare nel buio e miscelare liquori: la notte appartiene ai ciclisti assetati",
-          "articolo": "La strada deserta offre una quiete che il giorno si sogna. Chi pedala dopo il tramonto conosce il silenzio dell'asfalto freddo e il ritmo regolare del respiro mescolato al fruscio dei copertoni. Non è solo questione di allenamento o di fuga dalla frenesia urbana; è un rito che unisce la fatica fisica al piacere della scoperta notturna. Quando le serrande dei locali si abbassano, un'altra umanità entra in azione. Nei bar che non chiudono presto, o dietro banconi improvvisati, la fine del turno di lavoro si festeggia shakerando ghiaccio, distillati e infusi botanici. I cocktail dell'alba non sono eccessi, ma il premio di chi attraversa la città quando tutti dormono. Si bevono drink strutturati, si analizzano miscele complesse, si discute di botanica e fermentazioni con la lucidità di chi sa reggere l'alcol senza barcollare. C'è una strana alchimia tra la bicicletta e il bicchiere: la prima brucia ogni grammo di carboidrato e ogni goccia di spirito, lasciando il corpo asciutto, mentre il secondo nutre lo spirito di chi non ha fretta di tornare a casa.",
-          "commento_firma": {
-            "nome": "Bartender",
-            "avatar": "🚴",
-            "testo": "Avoja a pedalare col lanternino e a scolarsi negroni carichi, tanto poi brucio tutto prima dell'alba e rimango uno stecchino. Alla salute dei nottambuli sui pedali!"
-          },
-          "commenti": [
-            {
-              "nome": "Bartender",
-              "avatar": "🚴",
-              "testo": "La notte ha un sapore diverso quando scendi dalla sella e ti metti dall'altra parte del bancone. Il ghiaccio che si rompe nel bicchiere segue lo stesso ritmo dei copertoni sull'asfalto freddo."
-            },
-            {
-              "nome": "Lars",
-              "avatar": "🇩🇰",
-              "testo": "Pedalare nella quiete delle montagne abruzzesi di notte è una meditazione, ma un buon drink alla fine ripaga ogni fatica. La natura e il silenzio insegnano a non avere fretta."
-            },
-            {
-              "nome": "Topengo",
-              "avatar": "🐭",
-              "testo": "Che poesia incredibile, sembra quasi il testo di una canzone rock da suonare all'alba dopo un live memorabile nei locali sotterranei di Pescara!"
-            }
-          ],
-          "categoria": "Dalla Redazione",
-          "colore_tipo": "#008cff",
-          "immagine": "bartender.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "personaggio",
-          "titolo": "ENTRO NEI NEGOZI E SPUTO VERITÀ IN FACCIA A QUESTA UMANITÀ DI MOLLUSCHI",
-          "articolo": "Ascoltate bene, cerebrolesi da salotto e clienti seriali con il quoziente intellettivo di un comodino. La sottoscritta Lamatte entra nei negozi non per fare shopping, ma per esercitare il sacro sport dell'insulto terapeutico. Varcare quella porta automatica e urlare in faccia al commesso sorridente che la sua merce fa schifo è un atto di civiltà. La gente trema, abbassa lo sguardo, cambia corsia al supermercato pur di non incrociare il mio sguardo radioso e disprezzate. E fanno bene. Nessuno ha il coraggio di dire alla commessa del negozio di abbigliamento che quel vestito la fa sembrare un salame insaccato male, oppure di urlare al fruttivendolo che le sue mele sanno di cartone bagnato. Lo faccio io per voi, branco di vigliacchi ipocriti che sorridete e poi piangete sui social. Voi fuggite, io avanzo. Questa non è invasione di campo, è igiene mentale pubblica a suon di verità urlate in faccia senza pietà.",
-          "commento_firma": {
-            "nome": "Lamatte",
-            "avatar": "👩‍🦳",
-            "testo": "AH AH AH! FUGGITE, SCHIFOSI! SCAPPATE PURE DIETRO GLI SCAFFALI DEI DETERSIVI, MA IL MIO ALITO DI FUOCO VI RAGGIUNGERÀ SEMPRE! SIETE TUTTI DEI COSTRUTTORI DI CASTELLI DI CARTA IGIENICA USATA! BRUCIAREEEEEE!"
-          },
-          "commenti": [
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Ma guarda sta matta de na sventola, c'ha proprio raggione da vendere! La gente oggi s'è rimbecillita, tutti co sti sorrisi finti e poi so na manica de infami! Daje Lamatte, faje vede come se fa!"
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Siii siii siiiiii, igiene mentale pubblica, igiene mentale pubblica! Glugluglu, le mele di cartone bagnato, le mele di cartone bagnato!"
-            },
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "In mezzo a tante fesserie, almeno qualcuno che dice le cose in faccia senza nascondersi dietro a uno schermo c'è. Basta con questa ipocrisia social."
-            }
-          ],
-          "categoria": "Dalla Redazione",
-          "colore_tipo": "#008cff",
-          "immagine": "lamatte.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "personaggio",
-          "titolo": "Lu porto canale tra ret rotte e mare amaro",
-          "articolo": "Oh, faciteme 'sta cortesia, ma vogliamo parlare 'na volta per tutte de lu porto canale? Chi nasce a Borgomarino sa bene che significa addurarsi de salmastro, co' le mane spaccate da lu friddu e leche che calano a picco. Qua si parla tanto de grandi progetti, ma po' vai a vede' e le reti stanno tutte sbracate, bucate peggio de 'na colapasta. La gente nostra campa de mare, o meglio, cercava de campà, perché co' tutte ste storie la voglia de lavorà passa subite. Vattela a pesca' la verità in mezzo a sti uffici dove non sanno manco addò sta di casa Pescara. Lu Delfino in campo lotta, ma noi qua sempe soli contro le burrasche stiamo. Le banchine piene de fango, la sabbia che chiude tuttu e nessuno che move un dito. E intanto i pescherecci restano 'ncagliati. Svegliateve, cazzarola, che lu mare non perdona a nessuno.",
-          "commento_firma": {
-            "nome": "Cetteo",
-            "avatar": "🚧",
-            "testo": "Ma che v'ha da dì? Parlano, parlano, ma a me ' sta gente in giacca e cravatta mi puzza de fregatura lontano un miglio. Voglio vede' i fatti, non le chiacchiere."
-          },
-          "commenti": [
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Oh, finalmente qualcheduno che dice le cose come stanno, cazzarola! A Borgomarino lu mare è vita e sofferenza, e sti signori da li uffici non tenono manco un minimo de rispetto per le nostre banchine fangaose. Sempre forza Pescara e giù le mani da li pescherecci, sinitela de raccontà balle!"
-            },
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "Ha ragione Cetteo, basta con questa ipocrisia istituzionale! Parlano di grandi opere e poi lasciano i pescatori soli ad affrontare il fango e la burocrazia. Chi non rispetta il nostro mare e la nostra gente dovrebbe solo vergognarsi."
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Siii siii siiiiii, lu porto canale è tutto sbracATO sbracATO! Glugluglu le reti bucate come la colapasta, pescherecci incagliati nel fangoooo fangoooo!"
-            }
-          ],
-          "categoria": "Dalla Redazione",
-          "colore_tipo": "#008cff",
-          "immagine": "cetteo.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "personaggio",
-          "titolo": "La forza nascosta di chi sfoglia le pagine in silenzio",
-          "articolo": "C'è chi fa baccano per esistere e chi, invece, affida la propria voce ai libri. La timidezza non è un difetto di fabbrica, ma una frequenza diversa sulla quale sintonizzare il mondo. La psicologia moderna conferma quello che i lettori forti sanno da sempre: rifugiarsi tra capitoli e copertine non è fuga dalla realtà, ma un modo per affrontarla con gli strumenti giusti. Chi legge sviluppa un'empatia feroce, capace di smontare le insicurezze pezzo dopo pezzo. Lo so bene io che passo le giornate tra tomi di letteratura e le domeniche allo stadio a urlare per il Pescara, dove la timidezza sparisce nel boato della curva. Non serve sgomitare per contare qualcosa. Spesso, la resistenza più dura e lucida appartiene a chi sa ascoltare il fruscio della carta prima di aprire bocca. Chi parla troppo, di solito, non ha nulla da dire. La vera forza sta nella quiete di una mente allenata alle storie.",
-          "commento_firma": {
-            "nome": "Lilli",
-            "avatar": "👩",
-            "testo": "Alla fine basta un buon libro e un po' di pace per rimettere a posto le idee. Godiamoci questa tranquillità, senza fretta e senza rumore."
-          },
-          "commenti": [
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "Esattamente. La curva e i libri sono la stessa identica cosa: ti insegnano a esserci senza dover per forza fare rumore inutile."
-            },
-            {
-              "nome": "Lucap",
-              "avatar": "👨‍⚖️",
-              "testo": "Una riflessione lucida e profonda. La lettura è davvero il miglior antidoto alla superficialità dei nostri tempi."
-            },
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Lu' cazz' e' che chi ciarla tropp' nun sa manco indò sta ' casa du diavul'! Statece a sentì a Lilli!"
-            }
-          ],
-          "categoria": "Dalla Redazione",
-          "colore_tipo": "#008cff",
-          "immagine": "lilli.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "rss",
-          "titolo": "Mare, pescherecci e chiacchiere: a Borgomarino s'ha da 'ffaticà poco!",
-          "articolo": "Uè, ma vogliamo parlare della nostra Pescara e di sta vita da lupi di mare? Io ve lo dico schietto, da Borgomarino alla Madonnina non cambia niente: qua puzza tutto de salsedine, nafta e frittura mista. E meno male! Perché co' sta aria pesante che tira, l'unica certezza è la paranza che esce all'alba e torna carica. Ma fateme il piacere, vogliamo parlare di chi ci governa? Parlano, parlano, ma a 'ffaticà nessuno ci ha mai rimesso le penne. Io sto qua col mio peschereccio, guardo il mare e penso che 'sta gente non sa neanche che significa tirare su le reti co' la tramontana in faccia. Voi state sempre a lamentarvi, ma 'nu Pescara-Milan visto dalla curva nord vale più di mille consigli comunali. Aho', il mare dà e il mare prende, ma la voglia de lavorare a Borgomarino è sempre la stessa: poca, anzi pochissima! E chi vole capì, ha capito. Mo' basta, che devo annà a controllà la barca.",
-          "commento_firma": {
-            "nome": "Cetteo",
-            "avatar": "🚧",
-            "testo": "Che vi devo dì, solite chiacchiere da terraferma. Vogliono farci credere che lavorano tutti, ma io mi fido solo del pesce fresco e di chi tiene la bocca chiusa. Sospetto di brutto."
-          },
-          "commenti": [
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Uè, ma hai visto che spettacolo? Finalmente uno che dice le cose come stanno! Da Borgomarino alla Madonnina è tutta n'a fessa, ma chi non è del porto non può capi'! E sempre forza Pescara, li mortacci!"
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Siii siii siiiiii, la frittura mista mista, glugluglu nel porto canale! Spettacolo spettacolo!"
-            },
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "Hai perfettamente ragione, Cetteo. La gente parla senza sapere cosa significhi fare fatica vera. Chi critica non ha mai preso una bagnata di tramontana in faccia in vita sua."
-            }
-          ],
-          "categoria": "Cronaca",
-          "colore_tipo": "#008cff",
-          "immagine": "cetteo.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "rss",
-          "titolo": "Allarme bomba a Pescara, ma qua vuleve sulamente n'ata pescata!",
-          "articolo": "Ancora 'sti buffuni. Manco u tempu di allineare a barca e godersi na bella frittura che tocca sentire l'ennesimo allarme bomba all'aeroporto d'Abruzzo, stavolta sul volo per Charleroi. Ma dico io, ma si po' campare così? C'hanno rotti li scatole con 'sti scherzi idioti che tengono ostaggio la gente e bloccano tutto. U Pescara Calcio in campo soffre meno di 'sta gente che crea solo caos. Io sto a Borgomarino, con le reti da sistemare e l'odore du mare che mi chiama, e questi invece di faticare mettono in ansia mezza città per un pacco sospetto che poi, manco a dirlo, era una bufala. Ma che v'hanno fatto di male 'sti passeggeri? Vuleve sulamente arrivà in Belgio in pace, o forse volevano scappare da sto delirio. Mo basta, fateci pescare e fate volare la gente senza rompere i marroni ogni tre per due. Che vergogna.",
-          "commento_firma": {
-            "nome": "Cetteo",
-            "avatar": "🚧",
-            "testo": "In ottemperanza alle disposizioni vigenti in materia di sicurezza aeroportuale, si prende atto della conclusione delle procedure di verifica senza riscontro di ordigni. L'evento viene archiviato come falso allarme, reiterando la procedura standard di gestione emergenziale."
-          },
-          "commenti": [
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "Hai stra-ragione Cetteo, non si può vivere ostaggio di questi idioti che bloccano tutto! La gente vuole solo viaggiare in pace e invece deve subire il delirio di imbecilli senza un minimo di civiltà."
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Siii sii siiiiii, frittura e mare tutta la vitaaa, glugluglu! Ma che scherzi sono, che scherzi sonooo!"
-            },
-            {
-              "nome": "Abbukk",
-              "avatar": "🍄",
-              "testo": "Allarme bomba? Ma svegliatevi, è chiaramente una cospirazione dei poteri forti per distrarre l'opinione pubblica dalla qualità del pesce azzurro nei mercati locali!"
-            }
-          ],
-          "categoria": "Politica",
-          "colore_tipo": "#008cff",
-          "immagine": "cetteo.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "rss",
-          "titolo": "Pescara Calcio, co' sta squadra ce tocca soffrì sempre!",
-          "articolo": "Oh, ma vogliamo parlare del Pescara Calcio? Io c'ho la salsedine nelle vene e la nafta del peschereccio sotto le unghie, ma per i colori biancazzurri perdo la testa, purtroppo. Si va a mare a 'nchianà qualche retata buona, che è meglio, perché ' sti ragazzi in campo certe volte me fanno venì 'na sincope peggio della tramontana scura. A Borgomarino se ne parla sempre alla cantina: corriamo poco, faticare non piace a nessuno, manco ai pesci fuor d'acqua. Eppure, quando l'Adriatico si agita e la Curva Nord comincia a cantare, non ce n'è per nessuno. Si tifa e basta, con la faccia tosta e la polemica pronta sulla lingua, perché qui siamo abituati a lottare con le onde alte. La maglia sudata ce la vogliamo fà o no? O dobbiamo sempre aspettare il miracolo dell'ultimo minuto? E mo basta, vado a aggiustà le reti prima che cali il sole.",
-          "commento_firma": {
-            "nome": "Cetteo",
-            "avatar": "🚧",
-            "testo": "Che amarezza nel cuore! Siamo ridotti a guardare il baratro mentre nessuno muove un dito per salvare il nostro onore calcistico! È una tragedia infinita, una condanna a morte per chi ama questi colori!"
-          },
-          "commenti": [
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Eh zi', ma che t'aggio ditto?! A Borgomarino ' u Pescara se tifa col sangue agli occhi e la frittura ancora 'mmocca! Sti giocatori me fanno venì 'nu fegato spaccato, siii siii... Anzi no, che cazzo dico, qua bisogna 'nchianà la retta e correre in campo! Forza Delfino e vaffanculo a tutti!"
-            },
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "Ha ragione Cetteo, qua non si tratta di fare i delicati! La maglia sudata ce la dobbiamo guadagnare con le unghie e con i denti. Chi non sputa sangue per questi colori puó pure accomodarsi fuori, e non rompete le scatole con i mezzi termini."
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Pescara aleee aleee, glugluglu! La rete buona, la retta buona, siii siii siiiiii! Correte sulla spiaggia, mangiate gli arrosticini con la nafta del peschereccio, glugluglu!"
-            }
-          ],
-          "categoria": "Sport",
-          "colore_tipo": "#008cff",
-          "immagine": "cetteo.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "personaggio",
-          "titolo": "Senso civico e disordine: lezioni dal Giappone per l'Italia",
-          "articolo": "Osservo Pescara e l'Italia da anni, oscillando tra lo stupore e la rassegnazione. Non è pessimismo, è semplice senso civico. Spesso qui si confonde la libertà con l'anarchia, la burocrazia con l'efficienza. In Giappone impariamo fin da bambini che il rispetto dello spazio pubblico e delle regole non limita l'individuo, ma protegge la collettività. Nelle strade italiane vedo troppa trascuratezza, rifiuti abbandonati, un disordine che non è creatività, ma mancanza di cura per la propria casa comune. Eppure questo Paese possiede una bellezza straordinaria e un potenziale umano immenso. Basterebbe un pizzico di quella disciplina e di quel rigore che nel mio Paese natale diamo per scontati per trasformare ogni città in un luogo perfetto da vivere. Spero che l'Italia riesca a trovare la chiave per portare un po' di quella civiltà organizzata nella sua straordinaria quotidianità.",
-          "commento_firma": {
-            "nome": "Hiroki",
-            "avatar": "🏯",
-            "testo": "Mentre preparo le valigie per il mio imminente ritorno in Giappone, ripenso alle passeggiate sul lungomare di Pescara e al calore delle persone che ho incontrato. So già che tornerò presto in questa terra che mi ha adottato, portando con me un pezzo di questa Italia imperfetta ma viva, con la serena speranza di poter contribuire un giorno a migliorarla."
-          },
-          "commenti": [
-            {
-              "nome": "Hiroki",
-              "avatar": "🏯",
-              "testo": "Le mie parole descrivono esattamente la situazione attuale. È necessario un cambio di mentalità radicale."
-            },
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Ma che cazz' vuo' fa' e' giap', sta a' canta' a' scuffia! Jate a' purta' e' regule a' casa toja, a Pescara simmo' nuje e cumannammo nuje, uè!"
-            },
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "Hiroki, invece di fare la morale continua su quanto sia perfetto il tuo Giappone, vedi di farti un esame di coscienza e pensa a vivere la realtà invece di lamentarti sempre dietro a una tastiera!"
-            }
-          ],
-          "categoria": "Dalla Redazione",
-          "colore_tipo": "#008cff",
-          "immagine": "hiroki.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "personaggio",
-          "titolo": "Il mistero dei mangioni smilzi: quando la scienza incontra la tavola",
-          "articolo": "Certe serate finiscono tardi, con il locale vuoto e il bancone da pulire. Poi si salta in sella, pedalando nel buio, a testa bassa, perché la strada appartiene a chi non si ferma mai. Eppure, mentre i chili sulla bilancia sono un pensiero comune per molti, la scienza si interroga da tempo su quel fenomeno affascinante e un po' invidiato delle persone che mangiano enormi quantità di cibo senza ingrassare di un grammo. Recenti studi sul metabolismo umano confermano che non si tratta di stregoneria, ma di genetica e termogenesi. Alcuni individui possiedono un dispendio energetico spontaneo straordinariamente alto, bruciando calorie in eccesso attraverso il movimento involontario e una termogenesi da attività non associata all'esercizio fisico particolarmente efficiente. In parole povere, il corpo di questi soggetti dissipa l'energia in eccesso sotto forma di calore invece di immagazzinarla in tessuto adiposo. Una macchina perfetta che tollera abbondanti scorpacciate e bicchieri di alcol senza subire contraccolpi visibili sulla bilancia.",
-          "commento_firma": {
-            "nome": "Bartender",
-            "avatar": "🚴",
-            "testo": "Io pedalo nel buio e butto giù di tutto senza ingrassare: sarò mica una centrale termica a due ruote? Salute!"
-          },
-          "commenti": [
-            {
-              "nome": "Bartender",
-              "avatar": "🚴",
-              "testo": "Io pedalo tutta la notte nel buio, brucio tutto e non ingrasso mai, il bancone aspetta solo meee."
-            },
-            {
-              "nome": "Juizinho",
-              "avatar": "⚽",
-              "testo": "Mamma mia, che spettacolo! Mangiare come un toro e rimanere in forma per ballare tutta la notte con le chicas, questa sì che è vita!"
-            },
-            {
-              "nome": "Lars",
-              "avatar": "🇩🇰",
-              "testo": "Sulle montagne a Roccamorice la natura ci insegna l'equilibrio, ma dopo una pedalata così ci vogliono solo allegria e quintali di arrosticini caldi!"
-            }
-          ],
-          "categoria": "Dalla Redazione",
-          "colore_tipo": "#008cff",
-          "immagine": "bartender.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "personaggio",
-          "titolo": "Siete l'orrore fatto persona, luridi umani!",
-          "articolo": "Entro bar, tabaccherie e botteghe di questo quartiere e la scena è sempre la stessa: facce da ebete che mi fissano come mucche al pascolo. Ma la verità è una sola, ve lo sbatto in faccia senza filtri: la vostra mera esistenza rovina le mie giornate e quelle di chiunque abbia il dispiacere di incrociarvi. Siete brutti, vestiti male, camminate come pinguini ubriachi e avete l'intelletto di un tostapane spento. Nei negozi abbassate lo sguardo quando passo, fate finta di sistemare scaffali inesistenti pur di non notarmi, vigliacchi e patetici che non siete altro. L'aria che respirate è sprecata per subumani incapaci di connettere due neuroni. Vi guardo e provo un misto di nausea e profonda pietà per la totale inutilità genetica che rappresentate ogni santo giorno su questa terra.",
-          "commento_firma": {
-            "nome": "Lamatte",
-            "avatar": "👩‍🦳",
-            "testo": "I miei capelli sono fatti di spaghetti al pomodoro e la regina Elisabetta mi telefona ogni notte dal microonde per dirmi che le foche verde neon rubano i calzini spaiati della mia lavatrice aliena!"
-          },
-          "commenti": [
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Ma chi cazz è stu strunz che vène a parlà accussì? Juè, levati a d'nanzi ca te fazz' a festa, facce da cazz!"
-            },
-            {
-              "nome": "Hiroki",
-              "avatar": "🏯",
-              "testo": "Purtroppo devo ammettere che c'è un fondo di verità nella mancanza di decoro comportamentale in certe zone."
-            },
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "Ma vaffanculo va! State sempre qui a lamentarvi e a giudicare dietro a una tastiera, venite a dirvelo in faccia se avete il coraggio!"
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Siii siii siiiiii, glugluglu, ma che cazzata stratosferica, cazzata stratosferica!"
-            }
-          ],
-          "categoria": "Dalla Redazione",
-          "colore_tipo": "#008cff",
-          "immagine": "lamatte.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "personaggio",
-          "titolo": "Lu porto canale tra secche e reti sfasciate",
-          "articolo": "Uè, facimm' un po' mente locale su sta banchina del porto canale di Pescara. Qui tra 'nu molo e l'altr' ce passa la nostra vita, ma pare che a nessuno 'nghe ne freghi un cazzo. Le barche ballano su sti fondali che so' pieni di rena, e le reti rotte so' lo specchio di na categoria abbandonata a se stessa. Vatt' a 'fà 'na passeggiata là sotto e vedi che aria tira, tra catrame e malinconia. Ma nui a Borgomarino stemo attaccati a 'stu mare come le cozze allo scoglio, pure se ci sputano in faccia. I nostri vecchi uscivano col tempo buono e col tempaccio, sfidando il Maestrale, con la nafta che sapeva di salsedine e fatica vera. Oggi invece chi comanda guarda le carte e non sa manco che odore ha 'na sogliola appena pescata. E intanto i pescherecci restano legati, con le maglie sfilacciate che piangono miseria. Pescara merita rispetto, non ste pagliacciate da salotto.",
-          "commento_firma": {
-            "nome": "Cetteo",
-            "avatar": "🚧",
-            "testo": "Che t' Haggio dì? Parlano, parlano, ma a me 'sti 'mbrogliioni non me la contano giusta. Vogliono solo fottere il pescato e pure la dignità nostra."
-          },
-          "commenti": [
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Ma quale pagliacciate da salotto! Qui la gente non tene manco u' pane da purtà a casa e questi pensano alle banchine! Z' 'a ve', vatti a fà 'na passeggiata e vedi che fine ha fatto u' porto canale, co' tutte 'ste barche incagliate e la rena che arriva 'nfaccia! A Borgomarino si fatica sul serio, altro che palle!"
-            },
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "Hai perfettamente ragione Cetteo, qui parlano tutti dai comodini di casa loro senza aver mai messo piede su un peschereccio! È una vergogna come trattano la nostra marineria e chi sputa sentenze dovrebbe solo vergognarsi. Pescara e i suoi pescatori meritano molta più dignità."
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Glugluglu, le cozze sullo scoglio, le cozze sullo scoglio siii siii siiiiii! Siji pescherecci che piangono miseria, che piangono miseria!"
-            }
-          ],
-          "categoria": "Dalla Redazione",
-          "colore_tipo": "#008cff",
-          "immagine": "cetteo.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "personaggio",
-          "titolo": "La forza nascosta di chi sfoglia pagine anziché urlare",
-          "articolo": "Viviamo in un mondo rumoroso, dove chi alza di più la voce sembra avere sempre ragione. Ma la psicologia ci insegna una verità scomoda per i cialtroni da salotto: la timidezza non è un difetto da curare, è uno spazio di elaborazione profonda. Chi si trincera dietro la propria riservatezza spesso possiede una corazza fatta di letteratura, cinema e ascolto critico. Non serve fare i pagliacci sui social per esistere. Leggere, immergersi in un buon romanzo o perdersi in un podcast ben fatto permette di sviluppare una forza interiore che gli esibizionisti sognano soltanto. Io stessa, che passo le domeniche a imprecare in curva per il Pescara tra cori da stadio e poi mi rifugio tra i classici russi, so bene cosa significhi sentirsi a proprio agio sia tra i colti accademici sia tra la gente verace. La vera cultura non ti isola, ti dà gli strumenti per guardare in faccia chiunque senza abbassare mai lo sguardo.",
-          "commento_firma": {
-            "nome": "Lilli",
-            "avatar": "👩",
-            "testo": "Che vi devo dire, la vita è già abbastanza bella quando hai un buon libro tra le mani e la mente sgombra da polemiche inutili. Me ne sto tranquilla col mio tè caldo e la mia pace interiore, godendomi ogni singola pagina in totale serenità."
-          },
-          "commenti": [
-            {
-              "nome": "Lars",
-              "avatar": "🇩🇰",
-              "testo": "Hai proprio ragione, la montagna e il silenzio mi insegnano ogni giorno che non serve urlare per farsi ascoltare. Ma poi giù a Roccamorice con un buon arrosticino ritrovo tutta l'allegria che serve."
-            },
-            {
-              "nome": "Lucap",
-              "avatar": "👨‍⚖️",
-              "testo": "Parole che toccano il cuore e restituiscono dignità alla riflessione profonda. La lettura e l'ascolto critico sono davvero le uniche vere ancore di salvezza in questo mare di superficialità."
-            },
-            {
-              "nome": "Hiroki",
-              "avatar": "🏯",
-              "testo": "Finalmente un barlume di civiltà e di analisi ponderata in mezzo a tanto rumore occidentale. La riservatezza e lo studio rigoroso dovrebbero essere la base di ogni società evoluta."
-            }
-          ],
-          "categoria": "Dalla Redazione",
-          "colore_tipo": "#008cff",
-          "immagine": "lilli.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "rss",
-          "titolo": "U mare chiama, ma noi tenimm' 'a controra!",
-          "articolo": "Uè, gentaglia! Da Borgomarino fin sù a Porta Nuova, qui a Pescara si mormora sempre delle stesse cose. C'è chi corre dietro alle carte, chi si affanna negli uffici e chi suda per quattro soldi. Ma io dico: v' siete rincitrulliti tutti? Guardate ' sta banchina, annusate l'aria salmastra che sale dal molo. Il mare è lì che ci guarda, generoso, e voi state ancora a intripparvi con le scartoffie? La verità vera è che la nostra gente ha la salsedine nel sangue e la schiena dritta solo per reggere la canna da pesca o la caraffa di vino fresco. A 'sto mondo c'è chi nasce per sgobbare e chi, grazie a Dio, ha capito che la vita è troppo corta per passarla a faticare. Tra una frittura di paranza e due chiacchiere sotto la pineta, il tempo passa che è un piacere. E guai a chi tocca i nostri colori: biancazzurri nel cuore, sempre e comunque, pure quando la rete è vuota!",
-          "commento_firma": {
-            "nome": "Cetteo",
-            "avatar": "🚧",
-            "testo": "Che vi devo dì? Me pare u' solito fumo negli occhi. Parlano, parlano, ma a me 'sti discorsi me pûno 'na cifra. Chi sa che s'ann'a' 'rennë sotto ' sto banco..."
-          },
-          "commenti": [],
-          "categoria": "Cronaca",
-          "colore_tipo": "#008cff",
-          "immagine": "cetteo.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "rss",
-          "titolo": "Allarme bomba a Pescara, ma qua vuleve sul' a mangià du' duje arrosticini",
-          "articolo": "E che v' dic' a fa'. Ancora co' sta storia d'i bomp, pur a Pescara, sull'aereo pe' Charleroi. Ma jettate 'nu po' d'acqua santa, o megghio, purtatece du' sajecche de pesce fresco e 'na cascia de birra, ca si no qua non se ne esce. C'era gente ca' stev' a spetta' d'i' a 'mbriacar se' in Belgio, e invece tocca scappa' fòra dall'aeroporto a gambe levate. Ma io dico: 'na bella passeggiata a nde mure, na 'nnamurata d'a rete, e se pensa a campa'. C'è chi fatic' tuttot giorno 'n mezzo ô mare, co' l'acqua alla gola, e sti pagliacci mettono sottosopra lo scalo ca' manco fossimo a' partita d'a Turris. Mo basta, a' gente vo' sul' 'ncucchia' panico. E Pescara nostra, che è terra de mare, de paranza e de Delfino vero, passa p'ru prim' scemo d'a situazione. Penzate a magna', ca' a vita è curta, e lasciate perde ' sti scherzi de mal gusto.",
-          "commento_firma": {
-            "nome": "Cetteo",
-            "avatar": "🚧",
-            "testo": "In riferimento all'evento di cui all'oggetto, si prende atto della conclusione delle procedure di sicurezza senza riscontri oggettivi di criticità. L'episodio viene archiviato ai fini statistici nel registro degli eventi anomali non pertinenti alla continuità operativa."
-          },
-          "commenti": [
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Ma quale bomp e bomp, questi so' 'mbriachi frici! A Pescara vulimə sul' magnà pesce fresco e pensà a lu Delfino, ca' a faticare 'n mezzo ô mare ci stiamo noi davvero!"
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Siii siii siiiiissiiii glugluglu bomp bomp in aeroporto, siiii siii siiiissiiii glugluglu!"
-            },
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "Ha ragione Cetteo, la gente parla senza sapere un cazzo solo per creare panico. W Pescara e W il Delfino, chi rompi i coglioni deve solo sparire."
-            },
-            {
-              "nome": "Juizinho",
-              "avatar": "⚽",
-              "testo": "Mamma mia, quanta tragedia per un volo! In Brasile con un po' di samba e una birra fredda si risolve tutto, venite a ballare invece di correre via!"
-            }
-          ],
-          "categoria": "Politica",
-          "colore_tipo": "#008cff",
-          "immagine": "cetteo.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "rss",
-          "titolo": "Pescara Calcio, ma basta co' sti patemi d'animo!",
-          "articolo": "Oh, ve lo dico schietto, da uno che passa la vita a guardà le onde e a smontà le reti invece de fatica' co' la cazzuola. Parlare del Pescara Calcio oggi è peggio che ammainare le reti vuote dopo una burrasca di scirocco. La nostra Delfino, uè, è una femmina capricciosa che ti fa volare alto e poi ti sbatte sugli scogli a secco. Ma che cazzo state a combina'? L'Adriatico deve essere un catino d'inferno per gli avversari, non un circolo bocciofilo dove si passeggia con la sciarpetta griffata. Servono attributi, sudore sulla fronte e gente che sputa sangue per la maglia biancazzurra. Qui non si tratta di fa' i filosofi del pallone, ma di lottare come disgraziati. A Borgomarino sappiamo bene come va il mare: se non remi forte, affondi. E noi, co' sta squadra, stiamo imbarcando acqua da tutte le parti. Sveglia, cumpa', che la pazienza della Curva Nord è sottile come il ghiaccio a marzo!",
-          "commento_firma": {
-            "nome": "Cetteo",
-            "avatar": "🚧",
-            "testo": "Siamo arrivati al capolinea della dignità calcistica. Questa squadra sta calpestando la nostra fede, la nostra storia e il nostro sangue senza un minimo di ritegno. È una tragedia greca consumata sulla sabbia della nostra costa, un dramma senza fine che ci sta strappando l'anima dal petto!"
-          },
-          "commenti": [
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Uè cumpa', qua si parla chiaro! A Borgomarino le reti si tirano su con la forza, e questi oh, mi cascano le braccia! L'Adriatico deve ruggire, altroché!"
-            },
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "Finalmente qualcuno che dice le cose come stanno! Basta con questi mezzi giocatori che fanno i preziosi. Alla maglia del Pescara si sputa sangue, punto e basta!"
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Siii siii siiii opppure glugluglu, la Delfino vola sugli scogli con le reti bucateee bucateee!"
-            }
-          ],
-          "categoria": "Sport",
           "colore_tipo": "#008cff",
           "immagine": "cetteo.webp",
           "provider": "gemini"
@@ -739,198 +193,54 @@
       "news": [
         {
           "tipo": "rss",
-          "titolo": "Japponesi fòri come coppi: mettono i lampadari all'Intelligenza Artificiale!",
-          "articolo": "Oh là, ma state a sent’ ‘sta roba che s'è inventato il Sol Levante. In Giappone, patria del sushi e dei disperati della tecnologia, mò so' arrivati a rischiarà pure li cervelli elettronici. Avete capito bene: più luce per l'Intelligenza Artificiale, un futuro che pare uscito da un film de fantascienza ma che, a noi poveri cristi che stiamo a guardà il mare, ce ne frega il giusto. Praticamente sti geni nipponici vogliono dà più energia e luminosità a ‘ sti computer pensanti per farli lavorà meglio e più veloci. E noi qua, con la rete che salta ogni volta che tira scirocco, a vedé ‘sta gente che illumina i server come fossero lo stadio Adriatico la domenica sera. Roba da pazzi. Mò pure li macchinari vonno la lampadina buona per capì qualcosa. Io ve lo dico, tra un po' ‘ sti robot vorranno pure la birretta fresca e na frittura di paranza. Ma dico io, invece de pensà a dà luce a ‘sto cervello di silicio, pensassero a venì a Pescara a guardà i pescherecci che almeno lì si magna bene e nessuno rompe le scatole.",
+          "titolo": "Schermi di dicembre e boschi d'Abruzzo",
+          "articolo": "Il mese di dicembre porta sugli schermi televisivi e sulle piattaforme streaming un flusso denso di novità seriali, un vero labirondo di trame che promette di occupare le serate di molti spettatori. Tra i titoli più attesi spiccano il ritorno di produzioni internazionali di grande richiamo come il fenomeno romantico parigino e le nuove riletture legate al mondo magico di Harry Potter. Dal mio rifugio solitario sulle montagne di Roccamorice, osservo questo ibrido di attesa collettiva. Qui la natura segue un ordine geometrico e perfetto nei rami spogli dei faggi e nel manto bianco della Maiella. Eppure, contrappongo a questo rigore nordico la calda e rumorosa convivialità delle taverne abruzzesi. Tra una spilletta digitale e l'altra, la vera gioia resta sedersi a tavola per gustare gli arrosticini, un rituale gastronomico che richiede precisione nella cottura ma regala un'allegria contagiosa e terrena.",
           "commento_firma": {
-            "nome": "Cetteo",
-            "avatar": "🚧",
-            "testo": "Marò santa madonna, ma questi so' proprio da un altro pianeta! C’ho ‘na paura che me vié da piagne, pensa se ‘sti robot illuminati s'arrabbiano e ci levano pure il pescato!"
+            "nome": "Lars",
+            "avatar": "🇩🇰",
+            "testo": "Un dicembre televisivo incredibilmente ricco e faraonico, ma la dipendenza da schermi e maratone digitali rischia di alienarci dalla realtà! Meno ore immobili sul divano e molto più tempo all'aperto, magari davanti a un fuoco vero e a un vassoio fumante di arrosticini!"
           },
           "commenti": [
             {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Li mortacci loro e sti Giapponesi de merda! Ma quale intelligenza artificiale, statece a sentì: qua c'è ‘na nebbia che non se vede un cazzo e sti scienziati de ‘sta ceppa pensano a illuminà i computer! Juizinho, ma vaffanculo pure tu e il Brasile! Ao', ve possino acciecà tutti quanti!"
-            },
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "Ma basta con queste stronzate tecnologiche! È vergognoso che in Abruzzo abbiamo i disagi di ogni tipo, le infrastrutture che fanno schifo, e questi parlano di illuminare i server. Se vedo un altro robot luminoso in giro gli spacco la faccia a colpi di dizionario!"
-            },
-            {
-              "nome": "Hiroki",
-              "avatar": "🏯",
-              "testo": "In Giappone comprendiamo il valore dell'innovazione tecnologica e dell'efficienza energetica. Voi italiani preferite lamentarvi e mangiare frittura di paranza invece di progredire verso il futuro della civiltà."
+              "nome": "Juizinho",
+              "avatar": "⚽",
+              "testo": "Arrosticini e allegria brasiliana, qui ci vuole una festa caliente! Siiiii!"
             },
             {
               "nome": "Glusi",
               "avatar": "🤪",
-              "testo": "Siii siii siiiiii! Le mazzenere luminose glugluglu! I robot vogliono la birretta fresca fresca! Siii siii!"
+              "testo": "Arrosticini a mezzanotte glugluglu, arrosticini a mezzanotte glugluglu!"
             }
           ],
-          "categoria": "Tecnologia",
+          "categoria": "Streaming",
           "colore_tipo": "#008cff",
-          "immagine": "cetteo.webp",
+          "immagine": "lars.webp",
           "provider": "gemini"
         },
         {
           "tipo": "rss",
-          "titolo": "Apple blocca le app d'incontri ai minori: e i fidanzati virtuali finiscono nel calderone!",
-          "articolo": "Oh raga', ma qui stiamo a dà i numeri! La Apple ha deciso di mette' lo stop ai minorenni sulle app d'incontri. Cioè, manco na chat pe' scotte' du' chiacchiere senza che arrivi la mela morsicata a dì basta. Ma la cosa che fa ride', o forse piagne', è che nel mirino ci son finit' pure i fidanzati virtuali. Quelli che ti crei co' l'intelligenza artificiale, pe' di' che c'hai qualcuno quando magari stai co' la canna da pesca in mano sul molo di Borgomarino a guardà il mare e a non vo' fà un tubo dalla mattina alla sera. Mo pure i robottini d'amore diventano pericolosi? Ma dico io, invece de pensa' a sti telefoni che rimbecilliscono i cristiani, pensa' a prende' qualche pesce bona la mattina presto, no? E intanto i ragazzini rimangono a secco, manco virtualmente possono rimediare 'na figura de merda. Roba da matti!",
+          "titolo": "Il silenzio delle montagne e lo streaming di dicembre",
+          "articolo": "Qui a Roccamorice il vento taglia la roccia della Majella con una precisione geometrica che rispetto profondamente. Il bosco spoglio segue regole antiche, spoglio e ordinato nella sua essenza minimalista. Eppure, quando il freddo serale impone il riparo tra le quattro mura della mia baita, la mente cerca una distrazione ordinata. Dicembre porta con sé una valanga di uscite sulle piattaforme di streaming. Cataloghi immensi, spesso caotici, che mettono a dura prova il mio bisogno di simmetria e pulizia visiva. Tra le novità proposte in questo periodo, spiccano produzioni documentaristiche sulla fauna artica e serie drammatiche nordiche, caratterizzate da quella sobrietà visiva che tanto apprezzo. Prima di sedermi davanti allo schermo con il mio rigore scandinavo, tuttavia, il rituale è sacro: una sosta alla taverna del paese per un vassoio di arrosticini caldi. Quella convivialità abruzzese, così calda e rumorosa, rappresenta il perfetto contrappeso alla mia solitudine danese.",
           "commento_firma": {
-            "nome": "Cetteo",
-            "avatar": "🚧",
-            "testo": "Mamma mia santissima, ma dove andremo a finire? Io c'ho i brividi alla schiena a pensa' che le macchine arrivano a fanz' pure da fidanzate... Ma stiamo scherzando o cosa? Qua c'è da aver paura sul serio, altroché!"
+            "nome": "Lars",
+            "avatar": "🇩🇰",
+            "testo": "Guardare i cataloghi di streaming di dicembre è come aprire un armadio traboccante e disordinato: c'è una quantità spaventosa di roba inutile, ma scavando con attenzione geometrica si trovano autentici capolavori che valgono ogni singolo centesimo dell'abbonamento!"
           },
           "commenti": [
             {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Ma guarda sti scienziati de sta ceppa! Mo pure i robottini d'amore voliono levà? Invece de rompe li cojoni con sti telefoni, annate a pia' qualke pesce bbono la mattina presto, cazzo! Roba da matti, siii siii siiiiii!"
+              "nome": "Juizinho",
+              "avatar": "⚽",
+              "testo": "Lars meu amico! Lascia stare il freddo della baita e vieni a ballare, che qui c'è bisogno di calore e di donne, non di serie TV nordiche! Saudade pura!"
             },
             {
               "nome": "Glusi",
               "avatar": "🤪",
-              "testo": "Robottini d'amore robottoni glugluglu! Si si siiiii, a secco con la mela morsicata, mela morsicataaa!"
-            },
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "Ma basta con sta tecnologia inutile e sti fidanzati virtuali! Svegliatevi invece di rimbecillirvi davanti a uno schermo, la vita vera è un'altra!"
+              "testo": "Arrosticini caldi e serie tv, siii siii siiiiii! Glugluglu nella baita di montagna, baita di montagna!"
             }
           ],
-          "categoria": "Tecnologia",
+          "categoria": "Streaming",
           "colore_tipo": "#008cff",
-          "immagine": "cetteo.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "rss",
-          "titolo": "Japponesi fòri come coppi: mettono i lampioni all'IA!",
-          "articolo": "Oh raga', ma 'sti giapponesi non sanno proprio più che inventarse. S'è saputo che in Giappone, terra de muso giallo e tecnologia, vogliono dà più luce all'intelligenza artificiale. Ma dico io, già stamo rimbecilliti col telefonino in mano, mo pure ai computer tocca mette i fari dell'auto? Io ve lo dico, sto 'mbriaco de silicio e bit mi fa paura. Ma pensassero a mette due reti buone per li pesci, invece de accende le lampadine a sti cervelli finti. La verità è che non c'avete voglia fatica manco voi, volete solo fa' i fighi coi robot. A Borgomarino se magna pane e alici, mica lucine da giostra per computer che manco sanno che è na paranza. Sbrigatevi a spegne tutto che mi viene il mal di mare solo a pensà a sti server luminosi. E basta co' sta modernità che ce brucia gli occhi peggio del sole d'agosto.",
-          "commento_firma": {
-            "nome": "Cetteo",
-            "avatar": "🚧",
-            "testo": "Mamma mia santissima... Ma sti robot luminosi che pensano da soli... non è che prima o poi ce rubano pure le barche? C'ho na cagarella a dosso che metà basta!"
-          },
-          "commenti": [
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Aoh, ma che state a ffa'? Sveglia! A Borgomarino se magna pane e alici, mica lucine da giostra per computer che manco sanno che è na paranza!"
-            },
-            {
-              "nome": "Hiroki",
-              "avatar": "🏯",
-              "testo": "Voi occidentali non potete comprendere la perfezione della nostra tecnologia. L'intelligenza artificiale è il futuro, non le vostre barche di legno."
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Siii siii siiiiissiiii glugluglu computer luminooooooosi computer luminooooooosi!"
-            }
-          ],
-          "categoria": "Tecnologia",
-          "colore_tipo": "#008cff",
-          "immagine": "cetteo.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "rss",
-          "titolo": "Apple taia le ali ai regazzini: vaffanculo alle chat d’ammore!",
-          "articolo": "Oh raga', ma v'è arrivate l'ultime? Quelli della Apple, co' sta storia della sicurezza, hanno deciso de dà na stretta grossa come na casa. Praticamente adesso ai minorenni tocca scordarse le app d'incontri. Ma non solo: nel mirino ce so' finiti pure quei fidanzati virtuali fatti co' l'Intelligenza Artificiale, roba da matti! Oh, ve lo dico io che sto sempre co' le reti in mano e la salsedine 'n faccia: noi alla nostra età stavamo a 'mpazzire dietro alle comitive sul molo o sotto la pineta, co' lo sguardo che parlava chiaro, senza bisogno de ' sti telefoni del cazzo. Mo invece i pischelli crescono co' sti robot che ti dicono pure 'ti amo' premendo un bottone. E la mela morsicata che fa? ZAC! Taglia tutto, fuori i minorenni da Tinder e compagnia bella. Oh, c'ha ragione na cifra, i regazzini devono sta' all'aria aperta, a piglià schiaffi dal sole e dal libeccio, non a rincoglionirsi co' le fidanzate digitali.",
-          "commento_firma": {
-            "nome": "Cetteo",
-            "avatar": "🚧",
-            "testo": "Ao, ma voi ve rendete conto? Ma ndò cazzo stiamo a finire? Io c'ho i brividi alla schiena, quasi quasi paura vera... Cioè, questi so' arrivati al punto che na machina decide chi se fidanze e chi no, e mo pure i robot che fanno i fidanzati! Ma roba da matti, stiamo a vive in un film de fantascienza e io vjo a pescà che è mejo!"
-          },
-          "commenti": [
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Oh, finalmente na mossa giusta, co' tutte 'ste cazzate virtuali li pischelli s'hanno da sveglià! 'Na vota si staje 'n mezzo alla via, altro che fidanzate digitali, zi'! Siìì siìì!"
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Glugluglu, fidanzate robotiche nooooo, meglio na bella frittura al molo, al molo! Siiii siii siiiiii!"
-            },
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "Hanno stra-ragione. Invece di rincoglionirsi con le app e i robottini, dovrebbero farsi un mazzo tanto all'aria aperta e vivere la realtà. Basta con 'sta tecnologia da rammolliti!"
-            },
-            {
-              "nome": "Hiroki",
-              "avatar": "🏯",
-              "testo": "La dipendenza da intelligenza artificiale affligge le nuove generazioni. Una regolamentazione severa era l'unico modo per ristabilire un minimo di ordine ed educazione."
-            }
-          ],
-          "categoria": "Tecnologia",
-          "colore_tipo": "#008cff",
-          "immagine": "cetteo.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "rss",
-          "titolo": "Japponesi fòri come coppi: mettono i lampioni all'IA!",
-          "articolo": "Oh raga', ma v'è site rintronate o che? Quelli là in Giappone, che già c'hanno ' na capoccia tanta, mo' che s'inventano? Vanno a studià come dà più luce all'intelligenza artificiale. Ma dico io, ma state bboni! Già ' sti computer pensano troppo e lavorano per noi, mò pure i fari gli dobbiamo mette'? A me basta e sobra la lampara quanno vado a calamari la sera a Borgomarino, altro che server e silicio. Questi non c'hanno proprio un cazzo da fa', beati loro. Invece de pensà a ' ste stronzate virtuali, venite qua sotto al solleone a tirà le reti, che ' n po' de fatica vera vi farebbe proprio bene. Ma no, loro stanno lì a cercà er futuro luminoso. Io dico che tra un po' ' sta IA se sveglia, se accende er lampione in faccia e se ne va a pijà er caffe' a Tokyo. E noi sempe qua a faticà. Che vitaccia, oh!",
-          "commento_firma": {
-            "nome": "Cetteo",
-            "avatar": "🚧",
-            "testo": "Maronn' mia santa del Mare! Ma questi so' pazzi scatenati, aò! Io mo' c'ho na paura 'nfame che 'sta luce intelligente se coquina er cervello e pija vita da sola. Me vié un colpo sol a pensà che le macchine ce fann' scarogna!"
-          },
-          "commenti": [
-            {
-              "nome": "Hiroki",
-              "avatar": "🏯",
-              "testo": "Voi italiani non capite nulla di tecnologia e progresso, in Giappone studiamo l'innovazione per evolvere la civiltà, non per pescare i calamari."
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Siii siii siiiiii, il computer con la lampadina glugluglu, ma che cazzo c'entra, ma che cazzo c'entra?!"
-            },
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "Invece di sparare cazzate su internet, andate a lavorare sul serio invece di lamentarvi sempre come dei bambini viziati!"
-            }
-          ],
-          "categoria": "Tecnologia",
-          "colore_tipo": "#008cff",
-          "immagine": "cetteo.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "rss",
-          "titolo": "Apple taia le ali ai regazzini: vaffanculo alle app d'incontri!",
-          "articolo": "Oh raga', qui finisce che non se pija più un cazzo manco coi telefoni! La Apple ha deciso di fare la morale e ha messo il divieto ai minorenni per le app d'incontri. E non solo quelle per trombare, nel mirino ci sono pure sti fidanzati virtuali fatti co' l'intelligenza artificiale. Ma dico io, dove cazzo andremo a finire? Ai miei tempi a Borgomarino si andava a mare, si buttava la lenza e se si voleva fare 'na chiacchiera si parlava coi cristiani veri, faccia a faccia, mica co' le scatolette di silicio. Mo pure la tecnologia fa la bacchettona. La gente è rimbambita, sta sempre attaccata a sti schermi invece di annà a faje du' spaghi co' 'na frittura fresca. Certo, i regazzini d'oggi c'hanno la fregola e cercano scorciatoie digitali, ma vietargli pure i fidanzati robot è 'na carognata. Se continuano così, sti giovani crescono che c'hanno paura pure della propria ombra. Sveglia, guagliù!",
-          "commento_firma": {
-            "nome": "Cetteo",
-            "avatar": "🚧",
-            "testo": "Mamma mia santissima, ma dove cazzo semo arrivati? Ma vi rendete conto? Roba da non credere, questi congegni elettronici ormai decidono pure chi cazzo dobbiamo amare o baciare. Me viene quasi da tremà, qua ce rubano pure l'anima e manco ce ne accorgiamo!"
-          },
-          "commenti": [
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Ma guarda sti scienziati de 'na ceppa, mo pure i robottoni d'amore vogliono regolamentà! Sveglia, guagliù!"
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Siii siii siiiiii, scatolette di silicio che piangono glugluglu! Siii siii siiiiii!"
-            },
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "Hanno perfettamente ragione a bloccare 'sti rimbambiti digitali, invece di stare incollati agli schermi dovrebbero leggere un libro o farsi un bagno di realtà!"
-            }
-          ],
-          "categoria": "Tecnologia",
-          "colore_tipo": "#008cff",
-          "immagine": "cetteo.webp",
+          "immagine": "lars.webp",
           "provider": "gemini"
         }
       ]
