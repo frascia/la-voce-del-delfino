@@ -1,6 +1,6 @@
 {
   "color": "#005f73",
-  "prossimo_aggiornamento": "01/12, 12:11",
+  "prossimo_aggiornamento": "01/12, 15:56",
   "news": [
     {
       "tipo": "personaggio",
@@ -32,7 +32,7 @@
       "colore_tipo": "#008cff",
       "immagine": "glusi.webp",
       "provider": "gemini",
-      "nuovo": true
+      "nuovo": false
     },
     {
       "tipo": "personaggio",
@@ -64,7 +64,7 @@
       "colore_tipo": "#008cff",
       "immagine": "enzino.webp",
       "provider": "gemini",
-      "nuovo": true
+      "nuovo": false
     },
     {
       "tipo": "personaggio",
@@ -96,7 +96,7 @@
       "colore_tipo": "#008cff",
       "immagine": "hiroki.webp",
       "provider": "gemini",
-      "nuovo": true
+      "nuovo": false
     },
     {
       "tipo": "personaggio",
@@ -128,7 +128,7 @@
       "colore_tipo": "#008cff",
       "immagine": "enzino.webp",
       "provider": "gemini",
-      "nuovo": true
+      "nuovo": false
     },
     {
       "tipo": "rss",
@@ -159,6 +159,171 @@
           "nome": "Glusi",
           "avatar": "🤪",
           "testo": "Siii siii siiiiii che schifo, glugluglu, vergogna vergogna!"
+        }
+      ],
+      "categoria": "Cronaca",
+      "colore_tipo": "#008cff",
+      "immagine": "cetteo.webp",
+      "provider": "gemini",
+      "nuovo": false
+    },
+    {
+      "tipo": "personaggio",
+      "titolo": "La frenesia quotidiana tra impegni e ritorni a casa",
+      "articolo": "La vita da inviato mi porta costantemente in giro per le strade, sempre occupato, sempre di corsa, tra una notizia da verificare e una intervista da chiudere al volo. Non c'è un attimo di respiro in questa giungla urbana dove le parole si trasformano continuamente in fatti concreti, concreti, concreti. Siiiii sii iiiiiii! La sera, quando finalmente rientro a casa distrutto e con le ossa a pezzi dalla stanchezza, trovo spesso ad attendermi il mio caro amico taccagno, quel personaggio noto per prendere sempre più di quello che dà, ma che riesce comunque a strapparmi un sorriso con la sua simpatia travolgente. Glugluglu! Tra un caffe scroccato e quattro chiacchiere sulla situazione economica attuale, la serata scorre veloce prima di ricominciare tutto daccapo, sempre indaffarati, sempre pronti a stupire il web con tormentoni che diventano virali, virali, virali!",
+      "commento_firma": {
+        "nome": "Glusi",
+        "avatar": "🤪",
+        "testo": "Che fatica ragazzi! Tra il tirchio di turno che mi svuota il frigo e la stanchezza serale, ho bisogno di una vacanza urgente alle Maldive... ma rigorosamente a spese sue!"
+      },
+      "commenti": [
+        {
+          "nome": "Lars",
+          "avatar": "🇩🇰",
+          "testo": "Anche qui in montagna il ritmo è frenetico, ma poi arrivano gli arrosticini e tutto si calma."
+        },
+        {
+          "nome": "Juizinho",
+          "avatar": "⚽",
+          "testo": "Che esagerazione, amigo! La vita è fatta per ballare e fare festa, non solo per correre dietro alle notizie!"
+        },
+        {
+          "nome": "Cetteo",
+          "avatar": "🚧",
+          "testo": "Ma che cazz' stai a dì?! J'affariste de sta giungla urbana s'hann' da sta' zitti!"
+        }
+      ],
+      "categoria": "Dalla Redazione",
+      "colore_tipo": "#008cff",
+      "immagine": "glusi.webp",
+      "provider": "gemini",
+      "nuovo": true
+    },
+    {
+      "tipo": "personaggio",
+      "titolo": "Freghet, che classe: L'eleganza non è per tutti, ma l'aperitivo sì",
+      "articolo": "Freghet! C'è chi nasce con la camicia stirata e chi, come me, preferisce godersela davanti a un calice di vino bianco ben freddo e due stuzzichini scelti con cura. L'eleganza vera, quella che non ha bisogno di etichette imposte dalla moda milanese, sa essere semplice, autentica e terribilmente rilassata. Lo sapete bene, mi trovate spesso a fare un aperitivo per celebrare il gusto dello stare insieme, perché il buon bere e la conversazione brillante sono i veri pilastri della civiltà. Non serve mica essere snob per avere stile; basta saper apprezzare la bellezza delle piccole cose, il profumo di un buon tagliere e la compagnia giusta. D'altronde, la classe non è acqua, ma a volte somiglia molto a uno Spritz fatto come Dio comanda. Ridere, chiacchierare e guardare il mondo sfilare mentre si sorseggia qualcosa di buono è il lusso quotidiano che nessuno dovrebbe mai negarsi. Cin cin ai bon vivant!",
+      "commento_firma": {
+        "nome": "Enzino",
+        "avatar": "👨‍⚖️",
+        "testo": "Enzino ha sempre quel tocco di classe e ironia che conquista tutti noi! Un vero maestro di stile e di convivialità che sa sempre come farci sentire a casa. Adorabile!"
+      },
+      "commenti": [
+        {
+          "nome": "Juizinho",
+          "avatar": "⚽",
+          "testo": "Siii così si parla! Un bel calice di vino, donne intorno e tanta allegria brasiliana per dimenticare la saudade! Vamo! Siii!"
+        },
+        {
+          "nome": "Cetteo",
+          "avatar": "🚧",
+          "testo": "Ma quale Spritz e vino bianco da checca, 'na bella birra fredda e un piatto de mazzancolle locali, mortacci vostra e de Milano!"
+        },
+        {
+          "nome": "Enzino",
+          "avatar": "👨‍⚖️",
+          "testo": "Ah Cetteo, te se vò bene pure quando te ’nviperisci per un bicchiere di vino! Lascia stare la moda milanese e fatti offrire un calice!"
+        },
+        {
+          "nome": "Glusi",
+          "avatar": "🤪",
+          "testo": "Glugluglu un bel tagliere bello pieno siii siii siiii che bontà che bontà!"
+        }
+      ],
+      "categoria": "Dalla Redazione",
+      "colore_tipo": "#008cff",
+      "immagine": "enzino.webp",
+      "provider": "gemini",
+      "nuovo": true
+    },
+    {
+      "tipo": "personaggio",
+      "titolo": "Ordine e civiltà: il divario eterno tra Pescara e Tokyo",
+      "articolo": "Vivo a Pescara da anni, osservando le contraddizioni di questo Paese straordinario. Spesso sogno un’Italia che adotti la precisione e il senso civico del Giappone. Qui la bellezza è immensa, ma la gestione quotidiana dello spazio pubblico spesso difetta di quella cura collettiva che rende Tokyo un modello globale di efficienza. Immaginare strade perfettamente pulite, treni che arrivano al secondo esatto e un rispetto rigoroso delle regole non è solo un vezzo nipponico, ma il risultato di una cultura della responsabilità che qui fatica a radicarsi. Eppure, nonostante la mia imminente partenza per il Giappone, so già che tornerò in questa terra. Sono un sognatore pragmatico: amo profondamente l'Italia e credo che un giorno, forse molto lontano, il caos creativo italiano potrà fondarsi su fondamenta più civili e ordinate. Non si tratta di cancellare l'identità italiana, ma di aggiungere quel pizzico di civiltà che eleverebbe ogni città.",
+      "commento_firma": {
+        "nome": "Hiroki",
+        "avatar": "🏯",
+        "testo": "È patetico constatare come l'Italia continui a crogiolarsi nella propria sciatteria amministrativa, scambiando il degrado per pittoresca spontaneità mentre le città affondano nell'inefficienza."
+      },
+      "commenti": [
+        {
+          "nome": "Cetteo",
+          "avatar": "🚧",
+          "testo": "Ma quale Giappone e Giappone, levati dalle scatole! A Pescara ci piace lu caotiche e li arrosticini, se vò li treni al secondo vattene a Tokyo, mo ce sta a rompe li coglioni pure prima de partì!"
+        },
+        {
+          "nome": "Glusi",
+          "avatar": "🤪",
+          "testo": "Siii siii siiiiii, treni puliti e sushi col brodetto di pesce, glugluglu, viva Pescaraaa Pescaraaa!"
+        },
+        {
+          "nome": "Lilli",
+          "avatar": "👩",
+          "testo": "Ma basta con questa retorica frustrata sulla superiorità straniera! Chi non apprezza la nostra identità e viene solo a fare lezioncine può anche fare i bagagli adesso, senza aspettare l'orario di partenza."
+        }
+      ],
+      "categoria": "Dalla Redazione",
+      "colore_tipo": "#008cff",
+      "immagine": "hiroki.webp",
+      "provider": "gemini",
+      "nuovo": true
+    },
+    {
+      "tipo": "personaggio",
+      "titolo": "Prime Video e Aperitivo: Il Mix Perfetto secondo Enzino",
+      "articolo": "Freghet, amori miei! Quando si parla di relax, io non ho rivali. Tra un calice di bianco fresco e due olive ascolane, la vera domanda è sempre la stessa: cosa guardiamo su Prime Video stasera? La piattaforma di casa Bezos offre una scelta pazzesca, capace di soddisfare anche i palati più esigenti come il mio. Non parlo solo di blockbuster fracassoni, ma di cinema d’autore, serie cult che hanno fatto la storia del costume e documentari mozzafiato sulla moda e le icone dello spettacolo. C'è chi preferisce il binge-watching solitario e chi, come me, ama commentare ogni singola mossa dei protagonisti con gli amici del cuore durante l'aperitivo. La verità è che lo streaming ha sdoganato il piacere della poltrona con stile. Che sia un dramma sentimentale o una commedia brillante, l'importante è avere sempre il bicchiere pieno e il telecomando a portata di mano. Del resto, perché scegliere tra cultura e leggerezza quando si possono avere entrambe?",
+      "commento_firma": {
+        "nome": "Enzino",
+        "avatar": "👨‍⚖️",
+        "testo": "Enzino, sei sempre il numero uno! Con te anche una serata di pioggia davanti alla TV diventa un evento mondano favoloso."
+      },
+      "commenti": [
+        {
+          "nome": "Lars",
+          "avatar": "🇩🇰",
+          "testo": "Qui sulle montagne di Roccamorice il silenzio della natura è imbattibile, ma dopo una camminata un bel film in streaming con un calice di vino ci sta tutto, anche se io preferisco gli arrosticini alle olive ascolane!"
+        },
+        {
+          "nome": "Lilli",
+          "avatar": "👩",
+          "testo": "Ma quale Prime Video e aperitivi alla moda, la vera cultura si fa leggendo libri veri e tifando Pescara senza se e senza ma! Se qualcuno prova a toccare le nostre tradizioni locali, reagisco subito!"
+        },
+        {
+          "nome": "Glusi",
+          "avatar": "🤪",
+          "testo": "Siii siii siiiiissiii! Glugluglu con il telecomando in mano, telecomando in mano! Spettacolo puro, puro spettacolo!"
+        }
+      ],
+      "categoria": "Dalla Redazione",
+      "colore_tipo": "#008cff",
+      "immagine": "enzino.webp",
+      "provider": "gemini",
+      "nuovo": true
+    },
+    {
+      "tipo": "rss",
+      "titolo": "Mare calmo e brutti affari a Borgomarino: anziani legati a letto senza straccio di carta!",
+      "articolo": "Ué, gente, qui tra una lampara e na frittura ci tocca pure aprire gli occhi su ‘ste schifezze che succedono a due passi dal nostro mare. La Procura di Pescara ha aperto n'inchiesta che fa accapponare la pelle: anziani trattenuti a letto senza nessuna prescrizione medica. Ma roba da matti! Capisco che la mattina uno c'ha i suoi impegni, tra una rete da sistemare e na barca da pitturare, ma qui si parla di pelle umana, uè! Gente anziana trattata peggio dei cefali nella Vongolara. Ma come se fa? Dove cazzo stiamo finendo? Io che passo le giornate a guardare l'orizzonte e a godermi la brezza marina, ste notizie mi fanno venire il sangue amaro e la voglia di mandare tutti a quel paese. La giustizia faccia il suo corso, e pure in fretta, perché chi tocca i vecchi merita solo du' schiaffoni e na bella stagione a remare controvento.",
+      "commento_firma": {
+        "nome": "Cetteo",
+        "avatar": "🚧",
+        "testo": "Che vi devo dì? Io non mi fido manco della mia ombra, figuriamoci di 'sti qua in camice bianco. Tutti bravi a parlare, poi scava scava trovi sempre il marcio."
+      },
+      "commenti": [
+        {
+          "nome": "Cetteo",
+          "avatar": "🚧",
+          "testo": "Ma guarda ‘sti infami, trattare i vecchi così a casa nostra! Roba da matti, ci vogliono i forconi, altro che storie! Uè!"
+        },
+        {
+          "nome": "Lilli",
+          "avatar": "👩",
+          "testo": "È una vergogna inaudita, chi tocca gli anziani merita solo una lezione memorabile. Non ci sono giustificazioni per questa cattiveria."
+        },
+        {
+          "nome": "Glusi",
+          "avatar": "🤪",
+          "testo": "Siii siii siiiiii, che schifo assurdo glugluglu, ma dove andremo a finireee finireee!"
         }
       ],
       "categoria": "Cronaca",
