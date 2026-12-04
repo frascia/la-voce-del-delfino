@@ -1,8 +1,8 @@
 {
-  "oraAggiornamento": "03/12, 23:44",
+  "oraAggiornamento": "04/12, 12:23",
   "agenda": {
-    "timbro": "Edizione quotidiana",
-    "banner": "Default.webp"
+    "timbro": "Resistenza Adriatica",
+    "banner": "Mare.webp"
   },
   "impostazioni": {
     "header_fisso": "header.webp",
@@ -28,373 +28,90 @@
       "news": [
         {
           "tipo": "personaggio",
-          "titolo": "Zitto e rema, forestiero: Pescara non è Mirabilandia!",
-          "articolo": "Oh, sentite qua, ennesima sceneggiata dei turisti che arrivano a Borgomarino e pretendono il tappeto rosso. Ma la volete capire o no che qui Pescara non è un parco giochi? Arrivano questi coatti da nord col borsello, la puzza sotto il naso e la pretesa di trovare il mare piatto come una pozzanghera e i pescatori che fanno i pagliacci per le loro foto su Instagram. Ma via, levatevi! Il mare nostro c’ha carattere, la gente d’Abruzzo faticava sulle paranze quando voi stavate ancora a guardare i cartoni. Vuoi mangiare il pesce buono? E allora paga e rispetta la fatica, invece di lamentarti che la barca d'estate dondola. A noi la voglia di lavorare giustamente manca se ci tocca servire le vostre bizze da villeggianti viziati. Qui si suda, si suda salato e ci si fa il mazzo sulla rena. Zitto e rema, forestiero, che la pacchia è finita!",
+          "titolo": "Il silenzio non ha mai tradito nessuno",
+          "articolo": "Vivo quassù, su questo fottuto colle, lontano dal baccano inutile della pianura. Lavoro diciotto ore al giorno, chino su queste carte, mentre il mondo là fuori continua a urlare opinioni non richieste. La gente parla, pontifica, sputa sentenze digitali convinta che ogni pensiero meriti di essere pubblicato. Che illusione. La verità è che il silenzio non ha mai tradito nessuno. Chi sa tacere possiede una forza rara, un'autodifesa che la modernità ha dimenticato. Ho visto troppe carriere e troppe amicizie sbriciolate a causa della mania di dire sempre la propria. Qui, tra un pentolone che bolle per i pochi amici veri che salgono a trovarmi e il ticchettio della tastiera, ho imparato il valore dell'assenza di parole superflue. Meno si dice, meglio si vive. Ma provate a spiegarlo a questa umanità logorroica, incapace di sopportare un minuto di vuoto.",
           "commento_firma": {
-            "nome": "Cetteo",
-            "avatar": "🚧",
-            "testo": "Ma guarda sti sbarbati che vogliono pure insegnarci come si sta al mondo! Tornatevene a casa vostra a mangiare la cotoletta surgelata, ignoranti!"
-          },
-          "commenti": [],
-          "categoria": "Dalla Redazione",
-          "colore_tipo": "#008cff",
-          "immagine": "cetteo.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "personaggio",
-          "titolo": "L'algoritmo del citofono: sveglia, ce lo stanno dicendo in faccia",
-          "articolo": "Voi continuate a credere che sia solo una questione di pulsanti e cognomi sbiaditi sulla plastica. Sveglia! Dietro quel ronzio metallico che vi interrompe la pennichella pomeridiana c'è una matrice matematica che governa le nostre esistenze. Lo chiamano citofono, ma è solo un terminale di controllo remoto. Nessuno parla mai della frequenza di quel suono, tarata esattamente per attivare i recettori della rassegnazione. Io, nel dubbio, spengo tutto e vado a caccia di funghi nei boschi isolati, dove il segnale dei corrieri non arriva e la terra non mente. Se restate a casa a zappare l'orto, capirete la vera ciclicità delle cose, altro che la digitalizzazione dei campanelli. Chi controlla la pulsantiera, controlla il flusso dei pacchi e delle anime. Ma tanto voi capite solo quando arrivate a fine mese.",
-          "commento_firma": {
-            "nome": "Abbukk",
-            "avatar": "🍄",
-            "testo": "La notizia è tecnicamente fondata sui sistemi di smistamento logistico moderni, che utilizzano effettivamente logiche di instradamento automatizzato per la consegna urbana."
+            "nome": "Wolf",
+            "avatar": "👩‍🌾",
+            "testo": "Basta parlare, ho la gola secca e le palle piene. Vado a controllare l'arrosto, che almeno quello non racconta balle."
           },
           "commenti": [
-            {
-              "nome": "Abbukk",
-              "avatar": "🍄",
-              "testo": "Finalmente qualcuno che ha capito la verità sulle frequenze della pulsantiera! Svegliaaa!"
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Glugluglu, i funghi nel bosco, i funghi nel bosco! Siii siii siiiiii!"
-            },
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Ma quande si sceme, zi'! Pija 'na birra e statte zitte invece de di' ste strunzate!"
-            },
             {
               "nome": "Wolf",
               "avatar": "👩‍🌾",
-              "testo": "Ha ragione su una cosa: la terra non mente. Lasciate perdere la tecnologia e andate a lavorare nei campi."
-            }
-          ],
-          "categoria": "Dalla Redazione",
-          "colore_tipo": "#008cff",
-          "immagine": "abbukk.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "personaggio",
-          "titolo": "Il mistero dei mangioni smilzi",
-          "articolo": "La scienza bussa alla porta dei tavoli affollati, quelli dove siedono persone in grado di svuotare interi piatti di carboidrati e fritti senza mettere su un grammo. Nuovi studi sul metabolismo umano confermano che la genetica e il microbioma intestinale giocano un ruolo chiave nell'efficienza energetica. Non si tratta solo di calorie bruciate a riposo, ma di come il corpo gestisce i nutrienti, trasformandoli rapidamente in calore o energia cinetica anziché accumularli in tessuto adiposo. Chi possiede questo dono biologico spesso mostra livelli elevati di attività mitocondriale nei muscoli scheletrici. Significa che il motore interno gira sempre a pieno regime, anche da fermi. Tuttavia, i nutrizionisti ricordano che essere magri non equivale a essere sani: il colesterolo e la glicemia possono fare i capricci anche nei corpi più asciutti. Resta il fatto che osservare qualcuno divorare l'ennesimo dessert restando filiforme alimenta l'invidia universale dei tavoli vicini.",
-          "commento_firma": {
-            "nome": "Bartender",
-            "avatar": "🚴",
-            "testo": "Io mi sparo carbonara e negroni a mezzanotte, pedalo nel buio e resto uno stecchino. Misteri della scienza, o forse è solo colpa dei freni che non uso mai!"
-          },
-          "commenti": [
-            {
-              "nome": "Juizinho",
-              "avatar": "⚽",
-              "testo": "Fenomenale! Io mangio churrasco e bevo birra fino all'alba, il corpo mio brucia tutto col samba nel sangue! E poi con le donne non c'è genetica che tenga, ci vuole solo allegria, siii!"
+              "testo": "Finalmente qualcuno che ha capito come gira il mondo. Fatica, silenzio e zero chiacchiere inutili. Avanti così."
             },
             {
               "nome": "Glusi",
               "avatar": "🤪",
-              "testo": "I mitocondri fanno glugluglu nel pancino, fritti e carboidrati nel cestino! Nel cestinooo, nel cestinooo!"
+              "testo": "Siii siii siiii! Meno parole e più arrosticini sulla brace, brrrr, meno parole e più arrosticini sulla brace!"
             },
             {
               "nome": "Cetteo",
               "avatar": "🚧",
-              "testo": "Ma quale scienza e genetica, d'sci! Questi so' chiacchiere da dotti e professoroni. A Pescara se magna li arrosticini e se beve tre litri de vino, e vedi come gira il motore, testa di rapa!"
-            },
-            {
-              "nome": "Lars",
-              "avatar": "🇩🇰",
-              "testo": "Sulle montagne di Roccamorice il vento soffia freddo e la natura brucia calorie da sola, ma la vera pace si trova solo mangiando arrosticini in compagnia."
+              "testo": "Daje! La gente parla troppe cazzate e non sa fatica'. Venite a Borgomarino a magna' e sta' zitti!"
             }
           ],
           "categoria": "Dalla Redazione",
           "colore_tipo": "#008cff",
-          "immagine": "bartender.webp",
+          "immagine": "wolf.webp",
           "provider": "gemini"
         },
         {
           "tipo": "personaggio",
-          "titolo": "Note Legali sotto i Portici: Quando Pescara Sceglie il Silenzio al Posto del Rock",
-          "articolo": "Qui Topengo, il vostro legale di fiducia col basso sempre a portata di mano. Mi muovo per Pescara e non c'è vicolo, locale o lungomare che non conosca, ma ultimamente c'è qualcosa che non suona bene. Anzi, non suona proprio. Parliamo di note legali e di quel silenzio assordante che ogni tanto cala sulla nostra città, soffocando l'energia di chi fa musica. Tra permessi che ballano, burocrazia degna del peggior codice di procedura civile e ordinanze restrittive, i nostri artisti e gestori si ritrovano con le mani legate. Eppure Pescara ha il ritmo nel sangue, da Flaiano in poi sappiamo bene che la creatività ha bisogno di spazi vivi, non di aule sorde e grigie. Difendere il diritto al suono significa difendere l'anima di una comunità. Un bravo avvocato sa che le regole servono, ma non possono diventare una condanna all'ergastolo per la cultura underground e i live club.",
+          "titolo": "Il sorriso come antidoto al veleno: riflessioni dal Giappone",
+          "articolo": "Da Tokyo, dove cerco di ritrovare un po' di pace interiore dopo mesi di corse forsennate in redazione, mi capita di riflettere sulle dinamiche della nostra professione e sui rapporti umani. Negli ultimi tempi si è molto discusso del cosiddetto protocollo del sorriso, ovvero la scelta consapevole di non replicare alle provocazioni o agli insulti diretti, come quelli recentemente lanciati da Lamatte. La risposta al vetriolo spesso non fa che alimentare un cortocircuito di negatività che logora chi scrive e chi legge. Adottare un atteggiamento distaccato, basato sull'aplomb e sulla cortesia, non significa debolezza o sottomissione intellettuale. Al contrario, rappresenta una forma di superiore autocontrollo che disinnesca il conflitto sul nascere. La vera forza di una testata giornalistica risiede nella qualità dei contenuti e nella coerenza delle idee, non nella rissa verbale da cortile. Spero che questo spirito possa ispirare tutti noi a mantenere toni sempre costruttivi.",
           "commento_firma": {
-            "nome": "Topengo",
-            "avatar": "🐭",
-            "testo": "Ah, che pacchia! Tra una citazione in tribunale e un accordo di tre quarti, mi mancava solo il giudice che vieta le jam session. Ragazzi, se continuano così, dovrò iniziare a fare arringhe a suon di assoli di basso in piazza della Rinascita. Almeno lì la giuria batte il tempo!"
+            "nome": "Lucap",
+            "avatar": "👨‍⚖️",
+            "testo": "Ragazzi, vi voglio bene. Cerchiamo di respirare profondamente, godiamoci il confronto ma senza rancore. C'è spazio per la voce di tutti se lavoriamo insieme con il sorriso."
           },
           "commenti": [
-            {
-              "nome": "Lars",
-              "avatar": "🇩🇰",
-              "testo": "Anche sulle montagne a Roccamorice si sente la mancanza di un po' di musica viva, ma per fortuna ci sono gli arrosticini e l'allegria a scaldare l'atmosfera."
-            },
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Ma quale burocrazia e note legali, a Burgomarino se un locale non fa casino con la musica e le chitarre si chiude tutto! Pescara merita rispetto, mannaggia a chi sa solo mettere i bastoni tra le ruote!"
-            },
             {
               "nome": "Lucap",
               "avatar": "👨‍⚖️",
-              "testo": "Parole sagge, Topengo. Troviamo un punto d'incontro tra le giuste regole e la libertà di espressione dei nostri artisti, per mantenere l'armonia in città."
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Siii siii siiiiii, la musica suona e la chitarra balla, la chitarra balla! Glugluglu!"
-            }
-          ],
-          "categoria": "Dalla Redazione",
-          "colore_tipo": "#008cff",
-          "immagine": "topengo.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "personaggio",
-          "titolo": "Pedali, notti e miscele: il viaggio continua",
-          "articolo": "La strada di notte ha un profumo diverso, sa di asfalto bagnato e libertà. Finisco il turno al banco quando il silenzio avvolge la città, ma per me la giornata non è finita. Salgo in sella alla mia bicicletta, l'unica fedele compagna che non fa domande, e via, verso l'orizzonte buio. Pedalo forte, a volte cado, mi sbuccio le ginocchia, ma il giorno dopo sono di nuovo lì, a spingere sui pedali. C'è chi prende la macchina, io preferisco la fatica dei muscoli, lo sforzo che pulisce la mente dopo ore passate a tagliare lime, versare distillati e shakerare ghiaccio. Non mi ubriaco mai, conosco i miei limiti e rispetto troppo l'alcol per abusarne; lo studio, lo miscelo, lo vivo come un'arte chimica ed espressiva. E nonostante la cucina tardi, i panini mangiati di fretta e i cocktail assaggiati, resto inspiegabilmente uno smilzo, pelle e ossa, sempre pronto a ripartire.",
-          "commento_firma": {
-            "nome": "Bartender",
-            "avatar": "🚴",
-            "testo": "Se la panza non cresce nonostante i drink, o ho il metabolismo di un criceto o la bici brucia pure i peccati!"
-          },
-          "commenti": [
-            {
-              "nome": "Lars",
-              "avatar": "🇩🇰",
-              "testo": "L'asfalto bagnato ha il suo fascino, ma la vera pace si trova solo respirando l'aria pura delle montagne a Roccamorice. Però ti capisco, amico mio: dopo una giornata intensa, non c'è nulla come un buon arrosticino e un po' di movimento per rimettere in sesto l'anima."
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Pedalare nella notte buia, buia! Glugluglu, che spettacolo fantastico, fantastico! Siiii siii siiiiii!"
-            },
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "Questa sì che è vita vera! Niente auto, solo fatica, determinazione e due ruote per schiarirsi le idee. Chi non rispetta la fatica e la dedizione non ha capito niente."
-            }
-          ],
-          "categoria": "Dalla Redazione",
-          "colore_tipo": "#008cff",
-          "immagine": "bartender.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "personaggio",
-          "titolo": "Tra i sentori della Maiella: dove la birra artigianale incontra il rock",
-          "articolo": "La montagna madre d'Abruzzo non smette mai di sorprendere chi, come il sottoscritto, cerca il perfetto equilibrio tra fatica all'aperto e sano divertimento. Camminare lungo i sentieri della Maiella offre panorami che riconciliano con il mondo, ma la vera svolta arriva quando la natura si fonde con la tradizione brassicola locale. Qui, tra boschi secolari e rifugi accoglienti, la sosta non è un semplice riposo, ma un rito. Una buona birra artigianale abruzzese, prodotta con acqua di sorgente montana e ingredienti del territorio, ha il potere di cancellare chilometri di salite ripide. E siccome la musica scorre nelle mie vene quanto il luppolo, ogni escursione che si rispetti merita una colonna sonora adeguata. Imbracciare la chitarra acustica all'ombra delle faggete, con il panorama che sfuma nel tramonto, trasforma una normale camminata in un evento memorabile. La combinazione di panorami mozzafiato, ottima birra e note rock è la ricetta definitiva per la felicità.",
-          "commento_firma": {
-            "nome": "Topengo",
-            "avatar": "🐭",
-            "testo": "Ah, la Maiella! Cammini, sudi, poi ti siedi, stappi una birra gelata e tiri fuori la chitarra. Cosa c'è di meglio? Ho fatto tremare le rocce con un assolo che persino i camosci si sono fermati ad ascoltare (e forse a criticare, ma chi se ne importa!). La vita è troppo breve per non abbinare i trekking alla buona musica. Alla salute!"
-          },
-          "commenti": [
-            {
-              "nome": "Lars",
-              "avatar": "🇩🇰",
-              "testo": "La montagna qui in Abruzzo e i suoi rifugi offrono la pace che cercavo, ma con il cibo giusto e l'allegria la vita è perfetta."
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Birra e chitarra nei boschi, siii siii siiiiii glugluglu birra e chitarra nei boschi, siii siii siiiiii glugluglu!"
-            }
-          ],
-          "categoria": "Dalla Redazione",
-          "colore_tipo": "#008cff",
-          "immagine": "topengo.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "rss",
-          "titolo": "U mare chiama, ma noi 'un c'abbiamo voja de faticà!",
-          "articolo": "Oh, ma vogliamo parlare di sta città? Pescara è tutta un fermento, bar che aprono, gente che corre, traffico sul lungomare che levati. Ma dico io, ce vò pure un attimo de pace! Io sto qua a Borgomarino, col catamarano che dondola e l'odore de salsedine che ti entra dentro. Laziali e juventini rompono le scatole, ma qua si pensa solo a na cosa bbona: magnà pesce fresco e guardà l'orizzonte. Poi oh, se parla sempre de 'sto porto, de 'sta economia che gira, ma a me pare che l'única cosa che gira veramente è la testa a chi deve lavorà sul serio. La verità è che 'sta terra c'ha er mare d'oro, ma la gente c'ha troppa fretta. Bisogna rallentà, piglià na Peroni, guardà la Majella inneggiata e aspettà che cali la serata. E soprattutto, sempre forza Pescara, pure quando la palla non entra manco morta!",
-          "commento_firma": {
-            "nome": "Cetteo",
-            "avatar": "🚧",
-            "testo": "Che vi devo dì? V'ho raccontato pure troppo, adesso levatevi dai piedi che ho la lenza da sistemare e non ho tempo da perdere con le vostre chiacchiere."
-          },
-          "commenti": [
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Oh, finalmente uno che ce capisce qualcosa in sta gabbia de matti! A Borgomarino se sta dio, co la Peroni in mano e lu catamarano! E chi nun ce arriva, s'attacca! Sempre forza Pescara, cazzo!"
-            },
-            {
-              "nome": "Lars",
-              "avatar": "🇩🇰",
-              "testo": "Hai proprio ragione, Cetteo. La montagna e il mare qui in Abruzzo insegnano la pazienza. Io guardo la Maiella inneggiata e mi godo la pace, magari dopo un bel piatto di arrosticini."
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Siii siii siiiiii, birra e mare fresco, fresco e mare! Glugluglu, la Peroni vola alto, vola alto! Siii siii!"
-            }
-          ],
-          "categoria": "Cronaca",
-          "colore_tipo": "#008cff",
-          "immagine": "cetteo.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "personaggio",
-          "titolo": "Zitto e rema, forestiero: a Pescara nun si fatic.",
-          "articolo": "Uè, sentite qua, ennesima predica dai forestieri che sbarcano a Borgomarino convinti che il mare sia solo un parco giochi. Arrivano i turisti e pretendono i ritmi da banchina meneghina, dimenticandosi che qui la regola è una sola: pesce, mare e pochissima voglia di lavorare. Ma d'altronde, che ne sanno loro della salsedine sulla pelle e del sole che picchia forte sulla testa? Vogliono tutto pronto, ombrellone vista molo e frittura calda a mezzanotte esatta, manco fossimo a servizio loro. Lo sanno pure i muri che Pescara vive al ritmo della risacca, lenta e pesante. La verità è che non capiscono un tubo della nostra filosofia di vita. Qui ci si sveglia con calma, si guarda il mare e si pensa a come tirare a campare senza sprecare troppe energie. Ma niente, loro insistono con 'sta storia dell'efficienza e del correre. Ma correre dove, scusate? A Borgomarino il tempo si ferma, e chi non lo capisce può pure tornarsene da dove è venuto. Zitto e rema, forestiero!",
-          "commento_firma": {
-            "nome": "Cetteo",
-            "avatar": "🚧",
-            "testo": "Ma guarda sti fenomeno da baraccone che venono a insegnà a noi come si vive. Majate 'na bella frittura e state zitti, che se v'avessimo da aspettà a voi per lavorà, staremmo ancora a pescà con le mani bucate!"
-          },
-          "commenti": [
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Uè, ma vanda a cagà i milanesi! A Borgomarino cum št'eficiènz', ma jate a recujè i zzucchere! Pescara e u' mare non s' toccheno, capì? Zitto e rema, testina!"
-            },
-            {
-              "nome": "Hiroki",
-              "avatar": "🏰",
-              "testo": "Questa totale mancanza di organizzazione e il rifiuto della produttività sono la rovina del Paese. In Giappone un simile lassismo verrebbe sanzionato immediatamente."
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Siii siii siiiiii, frittura a mezzanotte, frittura a mezzanotte! Glugluglu!"
-            },
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "Hanno perfettamente ragione a lamentarsi dei turisti arroganti che pretendono tutto senza capire la nostra cultura. E forza Pescara, sempre!"
-            }
-          ],
-          "categoria": "Dalla Redazione",
-          "colore_tipo": "#008cff",
-          "immagine": "cetteo.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "personaggio",
-          "titolo": "Terrapiattisti e funghi velenosi: il grande complotto della geometria sferica",
-          "articolo": "Mentre la massa beve la tisana del sistema e guarda il soffitto convinta di girare su una trottola spaziale, c'è chi scende nei boschi a cercare la verità tra i funghi porcini, quelli veri, che non crescono mica sui mappamondi di plastica. La teoria della Terra piatta torna a far parlare di sé, scatenando risate amare nei salotti buoni della scienza ufficiale. Ma chi ci guadagna a farci credere che il pianeta sia una palla da biliardo? È chiaro, i poteri forti vogliono tenerci incollati agli schermi, impedendoci di zappare la terraferma e di guardare oltre la presunta curvatura dell'orizzonte. Certo, servirebbe più acume e meno ironia da bar sport. Chi sa, sa. Del resto, come dico sempre agli amici della bocciofila: se la Terra fosse tonda, l'acqua della falda acquifera finirebbe dritta nello scarico galattico. Sveglia, gente.",
-          "commento_firma": {
-            "nome": "Abbukk",
-            "avatar": "🍄",
-            "testo": "La diffusione di teorie pseudoscientifiche come quella della Terra piatta rappresenta una preoccupante deriva culturale, che mina la fiducia nel metodo scientifico e nella ricerca basata su prove verificabili, alimentando la disinformazione nell'era digitale."
-          },
-          "commenti": [
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Ma quale terra piatta e scarico galattico, via da qua! Siete tutti 'na manica de 'mbriachi che non tenete un cazzo da fa'! Pensa a zappa' la terra invece de di' scemenze, coetaneo de 'sto gran ca...!"
+              "testo": "Parole sante, bisogna mantenere l'armonia nel gruppo e puntare sempre sulla qualità dei contenuti senza scadere nella rissa."
             },
             {
               "nome": "Hiroki",
               "avatar": "🏯",
-              "testo": "In Giappone una simile ignoranza scientifica verrebbe punita con la rieducazione obbligatoria. Questa mancanza di rigore logico è il vero fallimento di questa società."
+              "testo": "Finalmente un barlume di civiltà e autocontrollo in mezzo a questa barbarie continua. L'aplomb giapponese dovrebbe essere d'esempio."
             },
             {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Siii siii siiiiii, la terra è una piadina, una piadinasorpresa glugluglu! Frittura spaziale per tutti, frittura spaziale!"
-            },
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "Ma certi soggetti non hanno proprio nient'altro da fare che sparare minchiate colossali tutto il giorno? Invece di blaterare dietro a una tastiera, andate a faticare sul serio!"
+              "nome": "Cetteo",
+              "avatar": "🚧",
+              "testo": "Ma quale aplomb e sorrisi, ji' so' pescatore e ultras del Pescara, si c'è da di' na polemica a Lamatte gliela dico 'n faccia senza tante storie, li mortacci!"
             }
           ],
           "categoria": "Dalla Redazione",
           "colore_tipo": "#008cff",
-          "immagine": "abbukk.webp",
+          "immagine": "lucap.webp",
           "provider": "gemini"
         },
         {
           "tipo": "personaggio",
-          "titolo": "Pedalare nel buio e miscelare spiriti",
-          "articolo": "La notte appartiene a chi non sa dormire. Finire il turno tardi significa trovarsi davanti a un bivio: la strada di casa o la sella della bicicletta. Optare per le due ruote sotto i lampioni spenti è un esercizio di resistenza e silenzio. L'aria fredda taglia la faccia, i copertoncini scorrono sull'asfalto deserto e la fatica scaccia i pensieri accumulati dietro al banco. Non c'è spazio per la paura dei pirati della strada, solo il ritmo regolare della catena. Poi si arriva nel locale, si accendono le luci e si torna a lavorare. Mescolare gin, vermouth e amari richiede precisione chirurgica, la stessa serve per affrontare le curve cieche in discesa. Il bicchiere si riempie, il ghiaccio suona e l'alcol scorre, senza mai offuscare la vista. La bilancia segna sempre lo stesso peso, nonostante i piatti di pasta notturni divorati all'alba. Chi vive di notte impara a bruciare tutto, calorie e pensieri, pedalando verso un nuovo giorno.",
-          "commento_firma": {
-            "nome": "Bartender",
-            "avatar": "🚴",
-            "testo": "Alla fine, tra una frisbeeata di gin tonic e una salita al buio, ho capito una cosa: l'unica cosa che si ubriaca davvero qui è la catena della bici quando salta un dente!"
-          },
-          "commenti": [
-            {
-              "nome": "Bartender",
-              "avatar": "🚴",
-              "testo": "La strada di notte non tradisce mai, i copertoncini sull'asfalto freddo sono l'unico vero battito che ascolto prima di tornare dietro al banco."
-            },
-            {
-              "nome": "Topengo",
-              "avatar": "🐭",
-              "testo": "Che pedalata epica! Tra una curva cieca e un gin tonic preparato a regola d'arte, quasi quasi ci compongo una marcia notturna per la band!"
-            },
-            {
-              "nome": "Lars",
-              "avatar": "🇩🇰",
-              "testo": "Il silenzio della notte ha qualcosa della mia Majella. Solo che qui, invece della brace, c'è una catena di bicicletta che gira."
-            }
-          ],
-          "categoria": "Dalla Redazione",
-          "colore_tipo": "#008cff",
-          "immagine": "bartender.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "personaggio",
-          "titolo": "La Legge del Ring: Quando la Stazza Incontra il Codice Penale",
-          "articolo": "Nel nostro mestiere di toghe vissute e palchi calcati con la stessa irriverenza, sappiamo bene che l'aula di tribunale ha molto in comune con unlive rock. Ci vuole ritmo, presenza scenica e una voce che non tremi quando attacchi l'assolo finale. La notizia che fa sorridere mezza città riguarda un collega che ha trasformato la propria imponente stazza e un carisma da frontman in un'arma di persuazione di massa davanti al giudice. Tra un'eccezione procedurale e una battuta fulminante, il nostro eroe in toga dimostra che la giustizia non è solo questione di codici polverosi, ma di energia pura. Del resto, amici miei, spiegare il diritto penale con la stessa cadenza di un riff di basso ben assestato è un'arte che richiede muscoli e cervello. Chi conosce ogni angolo di questo asfalto sa che la simpatia apre molte porte, ma una mole importante aiuta a non fartela sbattere in faccia mentre discuti la causa.",
+          "titolo": "La dura lex della simpatia: quando l'amicizia incontra il codice penale",
+          "articolo": "Nel grande palcoscenico della nostra metropoli, l'amico di tutti è una figura mitologica. Lo incontriamo al bancone del bar, pronto a offrirvi un caffè, a ricordarvi il testo di quell'assolo di chitarra rock o a darvi una pacca sulla spalla che vi sposta le vertebre. Eppure, ogni buon avvocato sa che l'empatia universale ha un perimetro ben delineato, tracciato nero su bianco dai codici. Essere amiconi non significa avere una procura speciale per invadere la sfera altrui. La giurisprudenza ci insegna quotidianamente che la confidenza non autorizza l'intrusione, e che il confine tra la bonaria cordialità e la molestia, se non addirittura il reato, è sottile come il mi cantino di una Stratocaster tirata al massimo. La simpatia è un dono prezioso, ma la legge richiede rigore. Si può voler bene alla città intera, suonare insieme la domenica e condividere la birra, ma quando cala il sipario, i diritti individuali tornano a regnare sovrani. La simpatia, insomma, è ottima per scaldare l'atmosfera, ma non costituisce esimente penale.",
           "commento_firma": {
             "nome": "Topengo",
             "avatar": "🐭",
-            "testo": "Che spettacolo! Quasi quasi gli chiedo di venire a suonare il basso nella mia band, almeno se il giudice fa storie abbiamo già il servizio d'ordine incorporato!"
+            "testo": "Che dire? A me piace volere bene a tutti, ma ricordatevi che la mia chitarra fa più rumore delle vostre querele! Divertitevi, ma tenetevi a distanza di sicurezza!"
           },
           "commenti": [
             {
               "nome": "Topengo",
               "avatar": "🐭",
-              "testo": "Eh beh, che dire! Palchi, aule di tribunale e riff di basso... qui si parla della mia essenza! La toga ha il suo stile, ma il groove non deve mai mancare, siii siii! 🎸"
-            },
-            {
-              "nome": "Enzino",
-              "avatar": "📆",
-              "testo": "Ahahah, caro Topengo, qui mi sa che parlano proprio di te e della tua inconfondibile stazza da rocker della giustizia! Che spettacolo! 🎤"
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Rock e codici penali, rock e codici penali, glugluglu! Una mole di energia pura, pura energia, siii siii siiiiii! 🎸🎸"
-            }
-          ],
-          "categoria": "Dalla Redazione",
-          "colore_tipo": "#008cff",
-          "immagine": "topengo.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "personaggio",
-          "titolo": "Il peso della legge: stazza e toga in tribunale",
-          "articolo": "Girare per i corridoi dei palazzi di giustizia con una mole importante e la toga sulle spalle offre una prospettiva unica sul mondo forense. Tra codici civili, penali e procedure complesse, la figura del legale imponente non passa inosservata davanti a giudici e clienti. La stazza fisica, unita a una voce baritonale, diventa spesso uno strumento retorico involontario nei momenti più caldi delle arringhe. Del resto, reggere il peso di fascicoli mastodontici e dibattimenti fiume richiede una resistenza fisica non comune, paragonabile a quella necessaria per un intero concerto rock sul palco. Spesso si scherza in pausa caffè sulle difficoltà di trovare abiti sartoriali adeguati o sedie comode nelle aule di udienza più vetuste, ma la sostanza professionale resta l'unico metro di giudizio reale. La giustizia richiede equilibrio, acume e la capacità di farsi rispettare, doti che fortunatamente non dipendono dai centimetri o dai chili, anche se un po' di presenza scenica non guasta mai quando bisogna convincere una giuria scettica.",
-          "commento_firma": {
-            "nome": "Topengo",
-            "avatar": "🐭",
-            "testo": "Ah, che spettacolo! Tra un accordo transattivo e un assolo di basso con la mia band, vi assicuro che difendere i clienti con questa stazza è puro rock and roll! Alla fine, la legge è come una partitura: basta non perdere il ritmo!"
-          },
-          "commenti": [
-            {
-              "nome": "Topengo",
-              "avatar": "🐭",
-              "testo": "Confermo in pieno! Tra un codice penale e un assolo di chitarra la differenza è solo il volume dell'amplificatore, ma la presenza scenica sul palco e in tribunale richiede la stessa identica energia rock!"
+              "testo": "Che arringa spettacolare! Praticamente hai trasformato il codice penale in un riff di Jimi Hendrix, avvocà! Però sui diritti individuali ci suono un assolo di chiusura, eh!"
             },
             {
               "nome": "Enzino",
               "avatar": "👨‍⚖️",
-              "testo": "Topengo, ti ci vedo troppo a scuotere la chioma mentre discuti una causa! Sei il nostro rocker della giurisprudenza, adorabile e inarrestabile!"
+              "testo": "Ma quale rockstar, Topengo! Tu sei solo un giudice travestito da groupie che vuole la sedia riservata in prima fila! Comunque hai ragione da vendere, si ride ma coi codici in mano!"
             },
             {
               "nome": "Glusi",
               "avatar": "🤪",
-              "testo": "Siii siii siiii siiii! Rock e giustizia, rock e giustizia, glugluglu che spettacolo, che spettacolo!"
+              "testo": "Siii siii siiiiii, la chitarra suona forte glugluglu! La birra e la legge, la birra e la legge siii siii!"
             }
           ],
           "categoria": "Dalla Redazione",
@@ -404,98 +121,180 @@
         },
         {
           "tipo": "personaggio",
-          "titolo": "Pedali, notti e miscele: il viaggio continua",
-          "articolo": "La strada di notte ha un profumo diverso, sa di asfalto bagnato e silenzio. Finire tardi il turno dietro il bancone non è una scusa per fermarsi, anzi. Salire in sella quando la città dorme è l'unico modo per rimettere in asse i pensieri dopo ore a shakerare bicchieri, versare spiriti e miscelare aromi complessi. Non mi ubriaco mai, il mio rapporto con l'alcol è professionale, fatto di precisione e rispetto per la materia prima. Eppure, pedalare nel buio più pesto, con la sola luce del fanale a tagliare l'oscurità, regala una libertà che nessun locale potrà mai offrire. Chilometri su chilometri, con il vento freddo che entra nei polmoni e le gambe che girano in automatico, seguendo un ritmo antico. Mangio molto, quantità che farebbero impallidire chiunque, eppure resto incredibilmente smilzo, forse perché brucio tutto tra una salita e l'altra, o forse perché la bicicletta è un'amante esigente che non ti permette di accumulare nulla se non ricordi di strade percorse.",
+          "titolo": "Freghet, che classe! L'aperitivo genovese tra stile e tradizione",
+          "articolo": "Freghet, non c'è niente da fare. Quando si parla di stile, la nostra Genova sa sempre come farsi notare con quella nonchalance che ci invidiano tutti. L'aperitivo non è semplicemente un bicchiere di vino bianco accompagnato da due focacce, ma un vero e proprio rito laico, un momento di incontro dove l'eleganza incontra il piacere della chiacchiera. Bicchieri cristallini, luci soffuse nei locali storici della Superba e quella capacità tutta nostra di goderci il bello della vita senza pretese di snobismo. L'eleganza vera, del resto, non ha bisogno di etichette rigide: sta nel modo in cui sorseggi il tuo drink, nella battuta pronta, nello sguardo che sa cogliere il dettaglio raffinato. Tra un calice e l'altro, la città si svela nei suoi angoli più chic, ricordandoci che il buon gusto è una questione di armonia e leggerezza. Cin cin, amori.",
           "commento_firma": {
-            "nome": "Bartender",
-            "avatar": "🚴",
-            "testo": "Se vi dico che un Negroni ben fatto dà la spinta giusta per scalare una montagna alle tre del mattino, mi credete o pensate che abbia sbattuto troppo la testa contro il manubrio? Alla salute, sempre sui pedali!"
-          },
-          "commenti": [
-            {
-              "nome": "Bartender",
-              "avatar": "🚴",
-              "testo": "La notte appartiene a chi pedala nel silenzio. Nessun cliente, solo la strada, il vento freddo e il battito regolare dei pedali che rimette in ordine ogni pensiero accumulato dietro al bancone."
-            },
-            {
-              "nome": "Lars",
-              "avatar": "🇩🇰",
-              "testo": "La montagna di notte ha lo stesso profumo di libertà e asfalto bagnato. Ti capisco, amico, pedalare nel buio è l'unico modo per sentire il respiro della terra e ritrovare la pace."
-            },
-            {
-              "nome": "Wolf",
-              "avatar": "👩‍🌾",
-              "testo": "Almeno c'è qualcuno che fatica davvero invece di perdere tempo a chiacchierare. Rispetto per chi lavora duro e poi trova la forza di farsi chilometri nel buio."
-            }
-          ],
-          "categoria": "Dalla Redazione",
-          "colore_tipo": "#008cff",
-          "immagine": "bartender.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "personaggio",
-          "titolo": "Tra i sentori della Maiella e le note della chitarra, la montagna madre suona rock",
-          "articolo": "La Maiella è quel massiccio calcareo in Abruzzo che sa di roccia antica, boschi profondi e libertà assoluta. Camminare lungo i suoi sentieri regala una pace che conosco bene, tra faggete maestose e panorami che aprono il petto. Ma la vera magia della montagna madre non è solo nella natura selvaggia; è nel rituale che si compie ogni volta che si raggiunge la vetta o il rifugio. Lì, lo zaino si apre per svelare una bottiglia di birra artigianale locale, fresca, brassata con l'orzo e l'acqua pura di queste altitudini. Un sorso ritempra dopo la salita, mentre il sole tramonta tingendo la valle di rosso. E siccome la musica è la mia seconda pelle, non può mancare la compagna di viaggio: la chitarra acustica legata allo zaino. Bastano due accordi nell'aria frizzante per far risuonare le pareti di roccia. La montagna diventa un amplificatore naturale e l'assolo finale chiude la giornata nel modo migliore.",
-          "commento_firma": {
-            "nome": "Topengo",
-            "avatar": "🐭",
-            "testo": "Amici miei, se non avete mai provato l'ebbrezza di suonare un bendings sulle corde mentre la birra si scalda nel boccale in cima alla Maiella, non sapete cosa vi perdete. La mia band farebbe carte false per un'acustica così! Alla salute e al rock d'alta quota!"
-          },
-          "commenti": [
-            {
-              "nome": "Lars",
-              "avatar": "🇩🇰",
-              "testo": "La Maiella è casa mia adesso. Tra questi boschi antichi e il silenzio della roccia ho trovato me stesso, e un buon bicchiere di birra artigianale dopo la salita vale più di mille parole. La montagna madre sa come accoglierti."
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Birra e chitarra acustica sulla montagna, chitarra acustica sulla montagna! Siiii siii siiiiii, gluglugluglu!"
-            },
-            {
-              "nome": "Bartender",
-              "avatar": "🚴",
-              "testo": "Ascoltare due accordi di chitarra tra i boschi mentre la valle si tinge di rosso... mi ricorda la pace che trovo pedalando di notte."
-            }
-          ],
-          "categoria": "Dalla Redazione",
-          "colore_tipo": "#008cff",
-          "immagine": "topengo.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "rss",
-          "titolo": "A Borgomarino se cammina lento e se pensa al mare",
-          "articolo": "Ué, ma che v'aggia dicere? A Borgomarino si campa tra 'na retat' a mare e n'affresco di salsedine, con la voglia di faticà che sta sempre a zero, oh! Qui la vita c'ha 'n altr'ritmo, guidata dal profumo del pesce fresco e dalle mareggiate che ti sbattono in faccia la verità. Pescara è na roba seria, non è 'na certosa di svago per gente che s'affanna dietro ai fogli bollati. Noi c'abbiamo il Delfino nel sangue, la nostra fede è biancazzurra e chi non tifa Pescara può pure levarsi d'attorno, senza se e senza ma. Il mare dà e il mare toglie, ma la fatica vera lasciamola fare a quelli che c'hanno il cervello fino. La verità è che qua si sta bene così: na frittura di paranza, na 'nzalatina e lo sguardo fisso sull'Adriatico. Il resto sono chiacchiere da salotto buono che a noi, francamente, ci fanno un baffo. Chi non capisce sta terra, non capisce un cazzo.",
-          "commento_firma": {
-            "nome": "Cetteo",
-            "avatar": "🚧",
-            "testo": "Che vi devo dì? Me pare 'na solita manfrina per riempì i giornali. Speriamo solo che non ci mettono le mani sopra i soliti noti, va'."
+            "nome": "Enzino",
+            "avatar": "👨‍⚖️",
+            "testo": "Adoro! Enzino vi abbraccia tutti con un calice in mano e tanta, tantissima classe!"
           },
           "commenti": [
             {
               "nome": "Cetteo",
               "avatar": "🚧",
-              "testo": "Uè, ma hai visto che spettacolo? Questa è la verità, mica le vostre chiacchiere da salotto! A Borgomarino si comanda così, e chi non è d'accordo può pure andarsene a quel paese, oh!"
+              "testo": "Ma quale Genova e focacce, lu Pescara non si batte e i nostri arrosticini fanno impallidire tutte le vostre eleganze da fighetti! Freghet!"
             },
             {
               "nome": "Glusi",
               "avatar": "🤪",
-              "testo": "Siii siii siiiiii, il mare dà e il mare toglie, il mare dà e il mare toglie! Glugluglu!"
+              "testo": "Siii siii siiiiii focaccia e vino glugluglu, che festa incredibile, che festa incredibile!"
+            },
+            {
+              "nome": "Enzino",
+              "avatar": "👨‍⚖️",
+              "testo": "Ma quale rito laico e bicchieri cristallini, tesoro! A noi basta un buon calice in compagnia e partono subito le danze!"
+            }
+          ],
+          "categoria": "Dalla Redazione",
+          "colore_tipo": "#008cff",
+          "immagine": "enzino.webp",
+          "provider": "gemini"
+        },
+        {
+          "tipo": "personaggio",
+          "titolo": "La maratona televisiva che conquista il web",
+          "articolo": "Il fenomeno delle piattaforme di streaming continua a dominare le abitudini digitali degli utenti, trasformando semplici serate casalinghe in vere e proprie maratone visive. Tra le tendenze più virali del momento, la ripetizione compulsiva degli episodi sta catturando l'attenzione di milioni di spettatori in tutto il mondo. Questo comportamento, che unisce la nostalgia al comfort visivo, spinge il pubblico a rivedere la stessa puntata decine di volte, catturando ogni minimo dettaglio nascosto nella scenografia o nei dialoghi. Gli esperti di comunicazione digitale parlano di un nuovo linguaggio virale, capace di generare meme, challenge e trend interattivi sui social network più famosi. Tra un impegno e l'altro, persino il mio amico taccagno è riuscito a scroccarmi l'abbonamento premium, guardando gratis la mia serie preferita e bevendo tutto il caffè che avevo in dispensa, la dispensa, la dispensa.",
+          "commento_firma": {
+            "nome": "Glusi",
+            "avatar": "🤪",
+            "testo": "Glugluglu, che fatica ragazzi! Tra la redazione e il taccagno che mi svuota il frigo gratis, la sera crollo sul divano come un sasso, un sasso, un sasso!"
+          },
+          "commenti": [
+            {
+              "nome": "Glusi",
+              "avatar": "🤪",
+              "testo": "Siii siii siiiiii, la dispensa la dispensa, glugluglu! Che maratona visiva, visiva, visiva!"
             },
             {
               "nome": "Lilli",
               "avatar": "👩",
-              "testo": "Finalmente qualcuno che dice le cose come stanno! Pescara nel sangue e chiacchiere a zero, non le sopporto le persone che parlano senza sapere niente di fatica e mare!"
+              "testo": "Se qualcuno mi tocca la mia serie preferita o mi si piazza in casa a scroccare il caffè mentre guardo un film, giuro che gli tiro il telecomando in faccia! Non tollero chi rovina il cinema con la sua pidocchieria."
             },
             {
-              "nome": "Juizinho",
-              "avatar": "⚽",
-              "testo": "Ma quale fatica e mare freddo, amico mio! Qua ci vuole una bella festa sulla spiaggia con musica a palla e mujeres brasiliane, che la vida è troppo corta per pensare solo al pesce! Siiii!"
+              "nome": "Cetteo",
+              "avatar": "🚧",
+              "testo": "Ma quale streaming e serie tv, lu mar' a Pescara è 'na serie che se guarda tutt' i juorne! Chi scrocca lu caffè e l'abbonamento merita a essè appendutu a lu molo!"
+            }
+          ],
+          "categoria": "Dalla Redazione",
+          "colore_tipo": "#008cff",
+          "immagine": "glusi.webp",
+          "provider": "gemini"
+        },
+        {
+          "tipo": "personaggio",
+          "titolo": "Passi d'Abruzzo: la montagna che unisce i cuori",
+          "articolo": "Camminare tra i sentieri d'Abruzzo regala una straordinaria sensazione di pace interiore, un antidoto naturale al caos quotidiano. Tra i parchi nazionali della regione, ogni passo diventa un'occasione per riconnettersi con la natura e ritrovare quell'equilibrio che spesso perdiamo nella frenesia della vita moderna. Le cime appenniniche, i boschi rigogliosi e i silenzi della quota offrono spazi ideali per la riflessione e il dialogo autentico con chi ci sta accanto. È un'esperienza che unisce le persone, azzerando le distanze e i conflitti attraverso la condivisione della fatica e la bellezza dei panorami. Anche da lontano, immersi in contesti culturali completamente differenti come quelli che sto vivendo io stesso in Giappone, il ricordo di questi sentieri abruzzesi resta un faro di serenità. La montagna insegna la pazienza, il rispetto dei ritmi naturali e l'importanza di procedere insieme verso una meta comune, senza fretta, cercando sempre quell'armonia preziosa che rende ogni gruppo veramente unito.",
+          "commento_firma": {
+            "nome": "Lucap",
+            "avatar": "👨‍⚖️",
+            "testo": "Amici miei, la vita ci mette a dura prova con ritmi impossibili, ma vi prego di fare un respirone profondo. Non serve scontrarsi o dividersi: cerchiamo di camminare uniti, un passo alla volta, proprio come sui sentieri d'Abruzzo. Pace e armonia per tutti."
+          },
+          "commenti": [
+            {
+              "nome": "Lars",
+              "avatar": "🇩🇰",
+              "testo": "La montagna qui sulla Maiella a Roccamorice ti insegna il vero silenzio, ma poi scendi e trovi l'allegria, gli arrosticini e la compagnia giusta. La natura unisce tutti, siii siii!"
+            },
+            {
+              "nome": "Hiroki",
+              "avatar": "🏯",
+              "testo": "Parole sagge e piene di un autocontrollo che purtroppo raramente vedo qui in Italia. La montagna giapponese o appenninica insegna lo stesso rispetto e la stessa educazione."
+            },
+            {
+              "nome": "Lucap",
+              "avatar": "👨‍⚖️",
+              "testo": "Ecco, questa è la sintesi perfetta! Abbiamo bisogno esattamente di questa armonia e di toni pacati per far crescere il nostro gruppo. Avanti così."
+            },
+            {
+              "nome": "Glusi",
+              "avatar": "🤪",
+              "testo": "La pace dei boschi e la pace dei boschi glugluglu! Che spettacolo incredibile, spettacolo incredibile!"
+            }
+          ],
+          "categoria": "Dalla Redazione",
+          "colore_tipo": "#008cff",
+          "immagine": "lucap.webp",
+          "provider": "gemini"
+        },
+        {
+          "tipo": "rss",
+          "titolo": "Pescara, tra mare e polemiche: ma chi ha voglia di fatica?",
+          "articolo": "Ué, gente di Borgomarino, qui la musica non cambia mai. Tra una barca tirata in secca e na retata di paranza, a Pescara se vive de salsedine e sole. Ma dico io, possibile che l'unica cosa che fissa la gente in sta città è ' sta mania de lavorà? Io nun ciò voia manco a pagarlo oro, e ve lo dico francamente, senza peli sulla lingua. Il mare dà, il mare toglie, e noi stiamo sempre qua, affacciati sul porto canale, a guardare i pescherecci che vanno e vengono mentre i politici parlano, parlano e non combinano un tubo. Ma qua l'aria sa de salsedine, non de scartoffie! La nostra Delfino merita ben altro, e pure la nostra gente. Invece de faticà ducento ore, bisognerebbe pijà esempio dai vecchi lupi di mare: na seggiola, na birretta fresca, e guardare l'orizzonte. E chi non è d'accordo, po' pure annà a farsi benedire.",
+          "commento_firma": {
+            "nome": "Cetteo",
+            "avatar": "🚧",
+            "testo": "Che vi devo dì, solite chiacchiere da terraferma. Vogliono tutti comandare ma nessuno che sa calare na rete. A me me par na farsa."
+          },
+          "commenti": [
+            {
+              "nome": "Cetteo",
+              "avatar": "🚧",
+              "testo": "Lu mare ha parlato, fratè! Birretta fresca e seggiola davanti al porto canale, altro che scartoffie! Chi s'indigna è perché c'ha u' scoglio 'n testa! Siii!"
+            },
+            {
+              "nome": "Lilli",
+              "avatar": "👩",
+              "testo": "Cetteo ha ragione da vendere. Chi rompe le scatole e vuole farci lavorare ducento ore si becca una sedia nei denti. Forza Pescara e mare aperto!"
+            },
+            {
+              "nome": "Glusi",
+              "avatar": "🤪",
+              "testo": "Birretta fresca e seggiola sul porto glugluglu, birretta fresca e seggiola sul porto glugluglu! Siii siii siiiiii!"
             }
           ],
           "categoria": "Cronaca",
+          "colore_tipo": "#008cff",
+          "immagine": "cetteo.webp",
+          "provider": "gemini"
+        },
+        {
+          "tipo": "rss",
+          "titolo": "Allarme bomba a Pescara, ma chitemmuort’ che sciabica!",
+          "articolo": "Uè, ma v’site rassegnati proprio o vi piace fa' i scemi? Un altro allarme bomba all'aeroporto d’Abruzzo, stavolta sul volo per Charleroi. Ma roba da matti! Io stevo là vicino al molo, con le mani intise di sale e la schiena rotta dalla salsedine, a sperà che calasse ‘sta marea di buffonate, e invece tocca sentì ‘ ste notizie che ti fanno passa' pure la voglia di mangià un buon piatto di sapore del mare. Hanno fatto i controlli, cani, carabinieri, artificieri, e alla fine? Gnente. Il solito bluff di qualche peracottaro che non c’ha un cazzo da fa'. Invece di pensa' a ‘ sti scherzi da preti, la gente dovrebbe venì a tirà le reti o a godersi una bella frittura. Ma qua Pescara pare diventata il set di un film comico, anzi tragico. E intanto i passeggeri bloccati, i disagi, e noi qua a guardà il cielo nuvoloso. Ma vaffan..., lasciatemi in pace a pensa' alla mia barca e ai Delfini!",
+          "commento_firma": {
+            "nome": "Cetteo",
+            "avatar": "🚧",
+            "testo": "In ottemperanza alle disposizioni vigenti in materia di gestione delle emergenze aeroportuali, si prende atto della conclusione delle procedure di verifica senza riscontro di ordigni esplosivi. L'evento viene catalogato come segnalazione a carattere infondato, con conseguente ripristino delle normali attività di scalo secondo protocollo standard."
+          },
+          "commenti": [
+            {
+              "nome": "Cetteo",
+              "avatar": "🚧",
+              "testo": "Ma guarda ‘ sti scienziati del menga, fanno solo perde' tempo alla gente onesta! Invece d'andà a piazzà bombe finte, venite a pija' le botte sul molo o a sbavà sopra ‘na frittura di paranza! Pescara mia deve pensa' al pallone e al mare, non a ‘ste pagliacciate! Mannaggia a chi ve muort'!"
+            },
+            {
+              "nome": "Lilli",
+              "avatar": "👩",
+              "testo": "Ma la gente non c'ha proprio un cazzo da fare nella vita? Io stavo comodamente a leggermi un libro e mi tocca leggere di sti ritardati mentali che procurano allarme all'aeroporto. Se li becco io gli faccio passare la voglia di fare scherzi, altroché!"
+            },
+            {
+              "nome": "Abbukk",
+              "avatar": "🍄",
+              "testo": "Svegliaaaa! Non è un semplice scherzo, lo capite o no?! È una chiara operazione di depistaggio dei poteri forti per coprire quello che succede davvero nei cieli d'Abruzzo! Svegliaaa, ve lo dicono i comitati segreti dei pescatori di frodo!"
+            },
+            {
+              "nome": "Glusi",
+              "avatar": "🤪",
+              "testo": "Siii siii siiiiii, allarme bomba sulla pistaaa glugluglu, ma quale bombaaa, era un petardo di Capodanno rimasto nella valigiaaa, valigiaaa! Si salvi chi può dal pesce spada volante, volanteeee!"
+            }
+          ],
+          "categoria": "Politica",
+          "colore_tipo": "#008cff",
+          "immagine": "cetteo.webp",
+          "provider": "gemini"
+        },
+        {
+          "tipo": "rss",
+          "titolo": "Sebastiani se ne va, era ora!",
+          "articolo": "Uè, qui a Borgomarino non si parla d'altro mentre si riparano le reti. Daniele Sebastiani ha deciso di mollare la presidenza del Pescara Calcio. Era pure ora, ve lo dico io che c'ho il Delfino tatuato sull'anima e le spine delle alici sotto le unghie. Anni di contestazioni, di stadi freddi, di delusioni cocenti che manco quando il mare è morto e non prendi un cefalo neanche a piangere in cinese. La decisione è arrivata dopo l'ennesima spaccatura con la piazza, una gestione che ha fatto acqua da tutte le parti, peggio di una barca sfondata. La tifoseria organizzata, gli ultras della Curva Nord, non hanno mai smesso di fargli sentire il fiato sul collo. Ora la domanda che tutti ci facciamo sugli scogli è: chi cazzo prende in mano questa baracca? Servono quattrini veri, amore per questi colori e rispetto per la nostra gente. Mo basta chiacchiere, tocca rimboccarsi le maniche.",
+          "commento_firma": {
+            "nome": "Cetteo",
+            "avatar": "🚧",
+            "testo": "È una tragedia greca, fratè! Hanno ridotto la nostra gloriosa maglia a un trofeo da bancarella e adesso chi cazzo ci rimette? Sempre noi poveri cristi che facciamo i turni al mare e spendiamo l'ultimo spiccio per l'abbonamento! Siamo finiti in mezzo a una tempesta perfetta senza comandante, è la fine di tutto!"
+          },
+          "commenti": [],
+          "categoria": "Sport",
           "colore_tipo": "#008cff",
           "immagine": "cetteo.webp",
           "provider": "gemini"
@@ -507,30 +306,14 @@
       "news": [
         {
           "tipo": "rss",
-          "titolo": "David Villa, la precisione silenziosa del Guaje",
-          "articolo": "Nel panorama del calcio europeo, poche figure incarnano la dedizione e la disciplina come David Villa. Soprannominato el Guaje, l'attaccante spagnolo ha scritto pagine indelebili della storia sportiva del suo paese, trascinando le Furie Rosse alla conquista di due Campionati Europei e di una storica Coppa del Mondo. A differenza di altri talenti esuberanti, la forza di Villa risiedeva in una letale combinazione di pragmatismo e visione tattica. Ogni suo movimento in campo era calcolato con la precisione di un ingegnere, ogni tiro frutto di ore di ripetizione e silenzioso perfezionamento. In Italia amiamo spesso il genio estemporaneo, l'intuizione del singolo che risolve la partita. Eppure, osservare la carriera di Villa insegna che i grandi risultati nascono solo dall'armonia tra talento naturale e rigore metodico. La Spagna ha vinto grazie a questo spirito collettivo e organizzato, una lezione di civiltà sportiva che noi dovremmo osservare con maggiore attenzione, abbandonando il caos emotivo che spesso penalizza il nostro modo di vivere e interpretare le sfide quotidiane.",
+          "titolo": "Yoko Taro e Takahisa Taura sbarcano al Comicon",
+          "articolo": "Il celebre festival internazionale Comicon Napoli ha svelato le prime straordinarie anticipazioni per l'edizione futura, confermando la presenza di due figure di spicco dell'intrattenimento nipponico: il visionario game director Yoko Taro e l'acclamato designer Takahisa Taura. Questa notizia rappresenta un ponte culturale di inestimabile valore tra il Giappone e l'Italia, celebrando l'eccellenza creativa di Tokyo nel cuore della Campania. Osservando questo entusiasmo, non posso fare a meno di notare il netto contrasto con la proverbiale disorganizzazione italiana. Spesso qui ci si perde in polemiche infinite, dimenticando il valore della pianificazione e del rispetto per i fan. Eppure, quando eventi di questa portata riescono a concretizzarsi, dimostrano che anche in questo Paese esiste la potenzialità per accogliere standard di civiltà ed efficienza degni della mia terra d'origine. Spero che manifestazioni simili possano finalmente spingere l'Italia a migliorare la propria infrastruttura culturale e logistica.",
           "commento_firma": {
             "nome": "Hiroki",
             "avatar": "🏯",
-            "testo": "Guardare il mare di Pescara al tramonto, mentre penso a campioni come Villa, mi fa credere che la bellezza e la precisione possano fondersi in un unico battito. Parto, ma il mio cuore resta legato a questo orizzonte infinito, certo che un giorno tornerò a respirare questa stessa poesia."
+            "testo": "Mentre mi preparo a fare ritorno nella mia amata terra d'origine, sapendo nel mio cuore che le mie radici ormai affondano anche qui tra le onde del mare di Pescara e la bellezza senza tempo di questo Paese, immagino già l'energia di quel festival. Sotto il cielo di Napoli, tra note di videogiochi e sguardi colmi di passione pura, la distanza tra Tokyo e l'Italia svanirà, cullata da un romantico sogno condiviso che supera ogni confine del mondo."
           },
-          "commenti": [
-            {
-              "nome": "Hiroki",
-              "avatar": "🏯",
-              "testo": "Finalmente un'analisi lucida. David Villa dimostra che la precisione, la disciplina e il rigore metodico battono sempre il caos emotivo. L'Italia dovrebbe prendere esempio da questa civiltà organizzata."
-            },
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "La dedizione e la fatica ripagano sempre, altroché chiacchiere. La determinazione di un campione come Villa è pura ispirazione, e la sua visione tattica è roba seria."
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Il rigore metodico siii siii siiiiii, precisione totale glugluglu!"
-            }
-          ],
+          "commenti": [],
           "categoria": "Giappone",
           "colore_tipo": "#008cff",
           "immagine": "hiroki.webp",
@@ -538,92 +321,14 @@
         },
         {
           "tipo": "rss",
-          "titolo": "Dall'Adriatico al Sol Levante: la scienza unisce Pescara e Tokyo",
-          "articolo": "La cooperazione scientifica tra Italia e Giappone compie un nuovo passo avanti con il lancio di due progetti congiunti dedicati alla ricerca sull'Alzheimer e allo sviluppo della robotica avanzata. Questa collaborazione unisce il rigore tecnologico nipponico alla creatività e alla profonda tradizione medica italiana. Vivere a Pescara mi ha permesso di osservare da vicino il talento e le potenzialità inespresse di questo Paese. Spesso qui ci si perde nella burocrazia e nei ritardi, dimenticando che le basi intellettuali sono straordinarie. L'alleanza con il Giappone rappresenta un modello virtuoso: unisce la precisione pragmatica asiatica alla genialità italiana. È la dimostrazione che quando la passione incontra la disciplina organizzativa, i risultati possono migliorare concretamente la vita delle persone, offrendo speranza nella cura delle malattie neurodegenerative e innovazione attraverso l'automazione intelligente. C'è ancora molto da imparare da entrambi i lati.",
+          "titolo": "Dalle lande nipponiche all'Adriatico: la mania dei Mirumi sfida Labubu",
+          "articolo": "Mentre l'Italia si accapiglia ancora per i popolari pupazzi Labubu, una nuova ondata di collezionismo sbarca dal Giappone per conquistare il cuore degli italiani. I Mirumi, creature minuscole e irresistibili progettate per aggrapparsi ai bordi di tazze, mensole e scrivanie, stanno già spopolando nei negozi di tendenza e sui social media. È il trionfo del design kawaii, l'estetica deliziosa che sa trasformare un oggetto inanimato in un compagno di vita quotidiana. A Pescara, dove vivo da anni osservando le contraddizioni di questo Paese, noto con quanta facilità le mode passino dalla curiosità all'ossessione collettiva. L'Italia possiede una bellezza monumentale e millenaria, eppure si lascia affascinare così rapidamente dalla leggerezza nipponica. Forse perché, in fondo, c'è bisogno di un tocco di ordine e grazia estetica in mezzo al caos quotidiano. I Mirumi non sono solo giocattoli, ma piccoli ambasciatori di una cultura che cura i dettagli. Forse, prima di partire definitivamente per il mio Giappone, lascerò anch'io un Mirumi sulla mia scrivania abruzzese.",
           "commento_firma": {
             "nome": "Hiroki",
             "avatar": "🏯",
-            "testo": "Guardando il mare di questa mia amata Pescara, immagino un futuro in cui le distanze svaniscono, cullate da un abbraccio silenzioso tra petali di ciliegio e onde dorate, dove ogni sofferenza trova finalmente la sua quiete."
+            "testo": "Osservo questi piccoli spiriti di plastica aggrappati al bordo del mondo e ripenso alle passeggiate sul molo di Pescara, quando la luce del tramonto si tinge di rosa confetto, esattamente come nei sogni più dolci che ancora custodisco nel cuore."
           },
-          "commenti": [
-            {
-              "nome": "Hiroki",
-              "avatar": "🏰",
-              "testo": "Finalmente un briciolo di civiltà e rigore metodico. La precisione giapponese applicata alla ricerca può solo fare bene, anche se l'Italia si perde sempre troppo spesso nella burocrazia."
-            },
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Ma quale rigore giapponese e cazzi mazzi! A Pescara semo i cchiù forti e nun ce serve nisciuno che ne mpara a campà! A Borgomarino si magna e si beve alla faccia vostra!"
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Robotica avanzata e arrosticini a volontà volontà, siii siii siiiiii glugluglu robotico!"
-            }
-          ],
-          "categoria": "Giappone",
-          "colore_tipo": "#008cff",
-          "immagine": "hiroki.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "rss",
-          "titolo": "Il fascino eterno del tratto giapponese conquista la Penisola",
-          "articolo": "Il mondo del fumetto celebra i suoi maestri e l'Estremo Oriente torna a essere protagonista culturale in Italia. Durante il prestigioso festival Comicon, la grande fumettista italiana Silvia Ziche riceve il titolo di magistra, un riconoscimento doveroso per una carriera che ha fatto la storia della nona arte nazionale. Accanto all'eccellenza nostrana, la manifestazione accoglie due straordinari ospiti dal Giappone: Junji Ito, maestro indiscusso dell'orrore psicologico e del brivido visivo, e Kamome Shirahama, raffinata autrice di capolavori fantasy come Atelier of Witch Hat. Questa convergenza artistica dimostra come la precisione estetica e la profondità narrativa giapponesi sappiano dialogare con la creatività occidentale. Osservando il pubblico entusiasta in fila per incontrare questi autori, rifletto su quanto l'arte grafica possa unire mondi apparentemente distanti, portando rigore e meraviglia anche qui, dove spesso regna la confusione organizzativa.",
-          "commento_firma": {
-            "nome": "Hiroki",
-            "avatar": "🏯",
-            "testo": "Guardando quei tratti di china che uniscono Tokyo e Pescara, sogno un futuro in cui la bellezza e la precisione del Sol Levante possano fondersi per sempre con la dolcezza e il romanticismo di questa terra che porto nel cuore."
-          },
-          "commenti": [
-            {
-              "nome": "Hiroki",
-              "avatar": "🏯",
-              "testo": "Finalmente un briciolo di civiltà e rigore nipponico che illumina questa vostra eterna confusione organizzativa. Junji Ito e Kamome Shirahama rappresentano l'eccellenza assoluta, la prova che la precisione estetica giapponese supera qualsiasi caos occidentale."
-            },
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "A me Junji Ito fa impazzire, adoro il suo modo di esplorare l'orrore psicologico. Però non venite a parlarmi di disorganizzazione italiana quando abbiamo menti geniali come Silvia Ziche che tengono alta la bandiera del fumetto nazionale!"
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Siii siii siiiiii, i fumetti giapponesi fanno glugluglu nel cervello, fumetti giapponesi fanno glugluglu nel cervello!"
-            }
-          ],
-          "categoria": "Giappone",
-          "colore_tipo": "#008cff",
-          "immagine": "hiroki.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "rss",
-          "titolo": "Dalle strade di Yokohama alle spiagge di Pescara, il valore delle cose",
-          "articolo": "Osservo spesso le abitudini qui in Italia, un Paese che amo profondamente pur criticandone la cronica disorganizzazione e la mancanza di rispetto per il valore del tempo e del denaro. Spesso la civiltà si misura nell'efficienza e nel rispetto per il consumatore, concetti che in Giappone sono sacri. Eppure, ogni tanto la tecnologia e il mercato globale riescono a sorprendere anche qui. È notizia di questi giorni che il celebre videogioco 'Like a Dragon: Infinite Wealth', ambientato tra le luci di Yokohama e le spiagge assolate delle Hawaii, sia acquistabile su Instant Gaming al prezzo incredibile di circa sei euro. Una cifra irrisoria per un'opera così vasta e curata, che normalmente richiederebbe una spesa ben superiore. Questo dimostra come la cultura digitale possa diventare accessibile, unendo idealmente la frenesia urbana nipponica al relax marittimo, offrendo a chiunque l'opportunità di viaggiare con la mente senza spendere una fortuna.",
-          "commento_firma": {
-            "nome": "Hiroki",
-            "avatar": "🏯",
-            "testo": "Mentre preparo le valigie per il mio imminente ritorno in Giappone, con la certezza nel cuore che le mie radici a Pescara torneranno a chiamarmi, penso a quanto sarebbe bello se la vita reale avesse la stessa magia dei videogiochi: poter viaggiare dall'altro capo del mondo, sentire il calore del sole hawaiiano e la brezza del mare, custodendo il biglietto di un ritorno che profuma sempre di casa e di infinito."
-          },
-          "commenti": [
-            {
-              "nome": "Hiroki",
-              "avatar": "🏯",
-              "testo": "Finalmente un barlume di civiltà e logica economica anche in questo Paese disorganizzato. Un'opera nipponica di tale livello a un prezzo così basso dimostra il valore della nostra cultura, anche se gli occidentali faticano a comprenderne la profondità."
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Siii siii siiiiissimoooo, Yokohama e arrosticini con i manga, glugluglu! Like a Dragon, like a Dragon!"
-            },
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Ma quale Giappone e Yokohama, li 'n du' cojoni! Vatt a fa' na passeggiata a Pescara vecchia, altro che videogiochi!"
-            }
-          ],
+          "commenti": [],
           "categoria": "Giappone",
           "colore_tipo": "#008cff",
           "immagine": "hiroki.webp",
@@ -636,128 +341,14 @@
       "news": [
         {
           "tipo": "rss",
-          "titolo": "Uagliù, a Sala buja è sempre ’na chiavica se nun se magna!",
-          "articolo": "Ascoltate ’na cosa, gente di Borgomarino e dintorni. V’arrubate sempre ’sta testa pè ì a vedé i film al cinema, ma dico io: ma che v’ie pigliato? Mo escono ’ sti tituli novi, grandi schermi, effetti speciali che manco a Hollywood, e tutti quanti ammucchiati sulle poltrone come sardine sott’olio. Ma ’ndò andate? Io ve lo dico schietto, sfacciato come ’na murena: ’o mare è ’n’altra cosa, e ’na bella frittura di paranza non la batte manco Spielberg con tutta la troupe. Però oh, bisogna di’ la verità, quando c’è da staccà la spina dalla fatica — che già lavorare è un peccato mortale — ’na buatta al fresco nel buio della sala ci può pure stà. Basta che non mi toccate la paranza prima dello spettacolo. Che poi, diciamocelo, tra un kolossal americano e una sofferenza del Pescara allo stadio, io scelgo sempre i biancazzurri. Però un salto al cinema, toh, ve lo perdonate.",
-          "commento_firma": {
-            "nome": "Cetteo",
-            "avatar": "🚧",
-            "testo": "Mamma mia che spettacolo, finalmente robba seria! Se continuano così, vado pure senza biglietto! Però pretendiamo qualità, non solite cartonate!"
-          },
-          "commenti": [
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Ma quale Hollywood e Spielberg, oh! Qui a Borgomarino ci abbiamo il nostro cinema all'aperto che è la salsedine sul muso! Però oh, la buatta al fresco nel buio ci sta tutta, basta che dopo non rompete le scatole e venite a tifare Pescara! Siiiii siiì!"
-            },
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "Ma quale paranza e paranza, qui si parla di cinema e di storie fatte bene! Però sul Pescara allo stadio ti do ragione, Cetteo, non si discute. Chi non salta biancazzurro è!"
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Frittura di paranza con Spielberg che gira il film al cinema glugluglu! Siii siii siiiiii, la frittura con gli effetti speciali, gli arrosticini volanti sulla poltrona della sala! Siiiii siii!"
-            }
-          ],
-          "categoria": "Da Vedere",
-          "colore_tipo": "#008cff",
-          "immagine": "cetteo.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "rss",
-          "titolo": "Silenzi nordici e braci abruzzesi: fuga tra i monti",
-          "articolo": "Dalle vaste lande scandinave alle pendici della Majella, il passo può sembrare lungo per chi cerca il caos. Eppure, Roccamorice mi ha accolto con il suo rigore di pietra e il verde intenso dei faggi. Qui, tra i boschi del Parco Nazionale, la natura detta regole precise, silenziose, ordinate. Un ordine geometrico che noi danesi amiamo, spoglio del superfluo, essenziale come il profilo di un eremo abruzzese aggrappato alla roccia. Ma a bilanciare la mia ossessione minimalista ci pensa lo spirito di questa terra. La gioia contagiosa della gente locale e il rituale antico degli arrosticini spezzano la malinconia nordica. Mangiare carne di pecora cotta sulla canalina di metallo, all'aperto, è un atto conviviale che scalda l'anima. Tra cime aspre e boschi infiniti, ho scoperto che la vera bellezza risiede nel perfetto equilibrio tra la solitudine contemplativa della montagna e il calore inaspettato di una brace accesa in compagnia.",
+          "titolo": "Il silenzio ordinato del nord incontra il calore d'Abruzzo",
+          "articolo": "Vivo tra i boschi silenziosi di Roccamorice, dove la natura segue una geometria perfetta, fatta di crinali aspri e faggete ordinate dal vento. Da danese minimalista, ho sempre cercato l'essenzialità: linee pulite, spazi sgombri, il silenzio assoluto delle montagne. Eppure, ho scelto di stabilirmi qui, in questo angolo d'Abruzzo, per un motivo che sorprende chi viene dal nord: la genuina allegria della gente e il rito antico degli arrosticini. La natura offre la stessa quiete scandinava, ma la cucina locale aggiunge una convivialità calorosa che scalda l'anima. Osservo i boschi del Parco Nazionale della Majella e ritrovo quella precisione geologica che amo, ma basta sedersi in una fraschetta per scoprire il valore della condivisione. Tra boschi incontaminati e muretti a secco disposti con rigore, ho trovato il perfetto equilibrio tra il mio bisogno di ordine nordico e la travolgente gioia di vivere abruzzese.",
           "commento_firma": {
             "nome": "Lars",
             "avatar": "🇩🇰",
-            "testo": "Sognare di viaggiare costa zero e riempie il cuore. Con poche monetine in tasca, basta un biglietto economico per perdersi nei boschi d'Abruzzo, respirare resina di pino e lasciarsi cullare dal vento della Majella, aspettando che il profumo degli arrosticini guidi i passi verso una piccola taverna accogliente."
+            "testo": "Ah, viaggiare leggeri è l'unica vera ricchezza. Con pochi spiccioli in tasca e lo zaino ridotto all'osso, cammino guardando le stelle sopra la Majella, sognando che il mondo intero possa rallentare e ridere attorno a un fuoco, senza bisogno di possedere nulla se non il vento."
           },
-          "commenti": [
-            {
-              "nome": "Lars",
-              "avatar": "🇩🇰",
-              "testo": "La montagna insegna il silenzio, ma la brace accesa unisce i cuori. Gli arrosticini sono la mia risposta alla malinconia nordica."
-            },
-            {
-              "nome": "Juizinho",
-              "avatar": "⚽",
-              "testo": "Siii Lars! La carne sulla brace e l'allegria! Mancano solo le donne brasiliane e facciamo la festa perfetta!"
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Arrosticini e boschi della Majella siii siii siiii glugluglu boschi e arrosticini!"
-            }
-          ],
-          "categoria": "Viaggi",
-          "colore_tipo": "#008cff",
-          "immagine": "lars.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "rss",
-          "titolo": "Uagliù, tutti a ‘mbusse al cinema ma a me me ‘n’importa un ca**o, io vado a pesch!",
-          "articolo": "Oh, ma vogliamo parlare di sta mania dei film al cinema? Ognuno che parla di ste pellicole, registi, Oscar e cazzi e mazzi. Ma dico io, con sto mare che abbiamo a Borgomarino, con l'odore di salsedine e la frittura pronta, voi vi chiudete in na sala buia a guardare lo schermo? Ma stitichezza mentale, oh! Vabbè, c'è chi paga il biglietto per vedé ‘sti capolavori. Per carità, c’è roba interessante, storie che ti prendono lo stomaco, tipo quando il Pescara perde all'ultimo minuto e ti viene un magone che levati. Ma la verità è na sola: la vita vera sta fuori. Tra una uscita in barca e na rete da sistemare, il tempo vola. Poi oh, se proprio devo spende sti soldi, preferisco una birretta fresca e na paranza. Il cinema è buono giusto d'inverno, quando piove e non si può uscire in mare. Per adesso, lasciatemi stare sulla mia banchina, che il pesce fresco non aspetta mica i vostri attori hollywoodiani.",
-          "commento_firma": {
-            "nome": "Cetteo",
-            "avatar": "🚧",
-            "testo": "Spettacolo puro! Finalmente qualcuno che la pensa come noi! Però pretendo sale cinematografiche con maxischermo pure allo stadio Adriatico, così mentre guardiamo il film possiamo pure gufare gli avversari e cantare per i nostri colori! Forza Pescara e mare aperto!"
-          },
-          "commenti": [
-            {
-              "nome": "Lilli",
-              "avatar": "👩",
-              "testo": "Cetteo, statte zitto! Capisco che per te la massima espressione artistica sia guardare i cefali che boccheggiano, ma un bel thriller psicologico ti farebbe bene per aprire quella zucca dura che te ritrovi. Il cinema è vita, ignorante!"
-            },
-            {
-              "nome": "Hiroki",
-              "avatar": "🏯",
-              "testo": "Questa totale avversione per la cultura visiva e cinematografica riflette una preoccupante superficialità e incapacità di elevarsi al di sopra della mera sussistenza biologica e della frittura di pesce."
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Siii siii siiiiissiii! Meglio la frittura sulla banchina, banchina dei pesci freschi freschi glugluglu glugluglu!"
-            },
-            {
-              "nome": "Lars",
-              "avatar": "🇩🇰",
-              "testo": "Il cinema ha il suo fascino, ma Cetè ha ragione su una cosa: la natura offre spettacoli che nessuna pellicola potrà mai eguagliare. Però ammetto che dopo una camminata sulle montagne, un bel film con gli arrosticini non è male."
-            }
-          ],
-          "categoria": "Da Vedere",
-          "colore_tipo": "#008cff",
-          "immagine": "cetteo.webp",
-          "provider": "gemini"
-        },
-        {
-          "tipo": "rss",
-          "titolo": "Silenzi nordici e braci d'Abruzzo",
-          "articolo": "Dalla fredda Danimarca alle aspre pendici della Maiella, il mio cammino mi ha condotto a Roccamorice. Amo la natura incontaminata, i boschi fitti e il silenzio che solo la montagna sa offrire. Eppure, contrariamente a chi mi immagina isolato nella mia rigida ricerca di ordine e minimalismo nordico, io ho scelto questo angolo d'Abruzzo per una ragione ben precisa: l'allegria contagiosa della sua gente e il profumo inconfondibile degli arrosticini cotti sulla canalina. C'è una geometria perfetta nella semplicità di questi spiedini di carne ovina, uniti al vino Montepulciano. Qui, tra eremi di pietra e cime sferzate dal vento, la natura dialoga con la convivialità. L'ordine geometrico dei miei pensieri scandinavi si dissolve davanti a una brace ardente e a un sorriso sincero. Questa terra insegna che la bellezza non risiede nella fredda perfezione, ma nel calore umano che sa accendersi anche nei luoghi più solitari e selvaggi d'Europa.",
-          "commento_firma": {
-            "nome": "Lars",
-            "avatar": "🇩🇰",
-            "testo": "Sognare di viaggiare costa zero, basta chiudere gli occhi e immaginare il profumo del fumo di legna tra i monti, con pochi spiccioli in tasca e tanta voglia di camminare verso il prossimo tramonto."
-          },
-          "commenti": [
-            {
-              "nome": "Juizinho",
-              "avatar": "⚽",
-              "testo": "Sììì Lars! Lascia stare il freddo danese, qui c'è il calore, c'è la festa e donne meravigliose! Una bella churrasco o i tuoi arrosticini e passa la paura! Saudade de voce!"
-            },
-            {
-              "nome": "Cetteo",
-              "avatar": "🚧",
-              "testo": "Finalmente uno che ha capito qualcosa! La Danimarca... ma che cazzo ne sanno della vita quelli! 'Na bella mandrata de arrosticini, un litro de Montepulciano e te passa 'sta malinconia scandinava, li mortacci!"
-            },
-            {
-              "nome": "Glusi",
-              "avatar": "🤪",
-              "testo": "Arrosticini sulla canalina e vino rosso, siii siii siiiiii! Glugluglu tra i monti della Maiella e la carne che frigge sulla brace, che spettacolo, che spettacolo!"
-            }
-          ],
+          "commenti": [],
           "categoria": "Viaggi",
           "colore_tipo": "#008cff",
           "immagine": "lars.webp",
