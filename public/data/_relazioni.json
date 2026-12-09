@@ -1,5 +1,5 @@
 {
-  "_runCount": 0,
+  "_runCount": 1,
   "Ernesto→Giovanni": {
     "score": -0.005,
     "label": "neutro",
@@ -81,9 +81,9 @@
     "ultimo_aggiornamento": "07/12/2026"
   },
   "Cetteo→Hiroki": {
-    "score": -0.81,
+    "score": -0.71,
     "label": "ostile",
-    "ultimo_aggiornamento": "08/12/2026"
+    "ultimo_aggiornamento": "09/12/2026"
   },
   "Lars→Juizinho": {
     "score": 0.9,
@@ -271,7 +271,7 @@
     "ultimo_aggiornamento": "12/04/2026"
   },
   "Hiroki→Glusi": {
-    "score": -0.8,
+    "score": -0.9,
     "label": "ostile",
     "ultimo_aggiornamento": "09/12/2026"
   },
@@ -291,7 +291,7 @@
     "ultimo_aggiornamento": "15/07/2026"
   },
   "Cetteo→Glusi": {
-    "score": 0.8,
+    "score": 1,
     "label": "amico",
     "ultimo_aggiornamento": "09/12/2026"
   },
@@ -346,9 +346,9 @@
     "ultimo_aggiornamento": "13/04/2026"
   },
   "Lilli→Glusi": {
-    "score": -0.069,
+    "score": 0.031,
     "label": "neutro",
-    "ultimo_aggiornamento": "06/12/2026"
+    "ultimo_aggiornamento": "09/12/2026"
   },
   "Abbukk→Hiroki": {
     "score": -0.273,
@@ -421,9 +421,9 @@
     "ultimo_aggiornamento": "09/12/2026"
   },
   "Hiroki→Abbukk": {
-    "score": -0.676,
+    "score": -0.876,
     "label": "ostile",
-    "ultimo_aggiornamento": "25/11/2026"
+    "ultimo_aggiornamento": "09/12/2026"
   },
   "Lars→barman": {
     "score": 0.005,
@@ -716,9 +716,9 @@
     "ultimo_aggiornamento": "17/04/2026"
   },
   "Wolf→Cetteo": {
-    "score": 0.9,
+    "score": 1,
     "label": "amico",
-    "ultimo_aggiornamento": "07/12/2026"
+    "ultimo_aggiornamento": "09/12/2026"
   },
   "Glusi→Pescatori": {
     "score": 0.005,
@@ -866,8 +866,8 @@
     "ultimo_aggiornamento": "17/04/2026"
   },
   "Wolf→Glusi": {
-    "score": 0.516,
-    "label": "simpatico",
+    "score": 0.716,
+    "label": "amico",
     "ultimo_aggiornamento": "09/12/2026"
   },
   "Glusi→Realtà": {
@@ -1431,9 +1431,9 @@
     "ultimo_aggiornamento": "04/12/2026"
   },
   "Lilli→Lucap": {
-    "score": 0.9,
+    "score": 0.8,
     "label": "amico",
-    "ultimo_aggiornamento": "07/12/2026"
+    "ultimo_aggiornamento": "09/12/2026"
   },
   "Autore Articolo→Lamatte": {
     "score": -0.005,
@@ -1516,9 +1516,9 @@
     "ultimo_aggiornamento": "06/07/2026"
   },
   "Lucap→Lilli": {
-    "score": 0.81,
+    "score": 0.91,
     "label": "amico",
-    "ultimo_aggiornamento": "07/12/2026"
+    "ultimo_aggiornamento": "09/12/2026"
   },
   "Hiroki→Borgo Marino": {
     "score": -0.005,
@@ -2181,9 +2181,9 @@
     "ultimo_aggiornamento": "11/06/2026"
   },
   "Cetteo→Giapponesi": {
-    "score": -0.005,
-    "label": "neutro",
-    "ultimo_aggiornamento": "02/05/2026"
+    "score": -0.205,
+    "label": "diffidente",
+    "ultimo_aggiornamento": "09/12/2026"
   },
   "Cetteo→Chanel Totti": {
     "score": -0.005,
@@ -5606,14 +5606,14 @@
     "ultimo_aggiornamento": "26/10/2026"
   },
   "Articolista→Cetteo": {
-    "score": -0.065,
-    "label": "neutro",
-    "ultimo_aggiornamento": "08/12/2026"
+    "score": -0.265,
+    "label": "diffidente",
+    "ultimo_aggiornamento": "09/12/2026"
   },
   "Articolista→Lilli": {
-    "score": -0.012,
-    "label": "neutro",
-    "ultimo_aggiornamento": "28/08/2026"
+    "score": -0.312,
+    "label": "diffidente",
+    "ultimo_aggiornamento": "09/12/2026"
   },
   "Hiroki→Sanae Takaichi": {
     "score": 0.005,
@@ -7579,5 +7579,10 @@
     "score": -0.09,
     "label": "neutro",
     "ultimo_aggiornamento": "08/12/2026"
+  },
+  "Articolista→Lamatte": {
+    "score": 0.2,
+    "label": "neutro",
+    "ultimo_aggiornamento": "09/12/2026"
   }
 }
