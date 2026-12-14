@@ -1,5 +1,5 @@
 {
-  "_runCount": 11,
+  "_runCount": 12,
   "Ernesto→Giovanni": {
     "score": -0.005,
     "label": "neutro",
@@ -236,9 +236,9 @@
     "ultimo_aggiornamento": "13/12/2026"
   },
   "Lilli→Lars": {
-    "score": 0.9,
+    "score": 1,
     "label": "amico",
-    "ultimo_aggiornamento": "08/12/2026"
+    "ultimo_aggiornamento": "14/12/2026"
   },
   "Enzo→Lars": {
     "score": -0.005,
@@ -278,7 +278,7 @@
   "Lars→Glusi": {
     "score": 1,
     "label": "amico",
-    "ultimo_aggiornamento": "12/12/2026"
+    "ultimo_aggiornamento": "14/12/2026"
   },
   "Juizinho→Glusi": {
     "score": 1,
@@ -303,7 +303,7 @@
   "Hiroki→Lilli": {
     "score": -1,
     "label": "ostile",
-    "ultimo_aggiornamento": "11/12/2026"
+    "ultimo_aggiornamento": "14/12/2026"
   },
   "Cetteo→Lilli": {
     "score": 1,
@@ -313,7 +313,7 @@
   "Lilli→Hiroki": {
     "score": -1,
     "label": "ostile",
-    "ultimo_aggiornamento": "11/12/2026"
+    "ultimo_aggiornamento": "14/12/2026"
   },
   "Wolf→Redazione": {
     "score": -0.005,
@@ -641,9 +641,9 @@
     "ultimo_aggiornamento": "13/12/2026"
   },
   "Lars→Wolf": {
-    "score": 0.81,
+    "score": 0.91,
     "label": "amico",
-    "ultimo_aggiornamento": "30/11/2026"
+    "ultimo_aggiornamento": "14/12/2026"
   },
   "Lilli→Autore": {
     "score": -0.92,
@@ -991,9 +991,9 @@
     "ultimo_aggiornamento": "18/04/2026"
   },
   "Wolf→Lilli": {
-    "score": 0.654,
-    "label": "simpatico",
-    "ultimo_aggiornamento": "28/11/2026"
+    "score": 0.754,
+    "label": "amico",
+    "ultimo_aggiornamento": "14/12/2026"
   },
   "Autore→Lilli": {
     "score": -0.9,
@@ -1148,7 +1148,7 @@
   "Glusi→Lamatte": {
     "score": 1,
     "label": "amico",
-    "ultimo_aggiornamento": "12/12/2026"
+    "ultimo_aggiornamento": "14/12/2026"
   },
   "Topengo→Hiroki": {
     "score": 0.16,
@@ -1248,7 +1248,7 @@
   "Bartender→Lars": {
     "score": 1,
     "label": "amico",
-    "ultimo_aggiornamento": "10/12/2026"
+    "ultimo_aggiornamento": "14/12/2026"
   },
   "Bartender→Cetteo": {
     "score": -0.01,
@@ -1433,7 +1433,7 @@
   "Lilli→Lucap": {
     "score": 1,
     "label": "amico",
-    "ultimo_aggiornamento": "12/12/2026"
+    "ultimo_aggiornamento": "14/12/2026"
   },
   "Autore Articolo→Lamatte": {
     "score": -0.005,
@@ -1451,14 +1451,14 @@
     "ultimo_aggiornamento": "19/09/2026"
   },
   "Hiroki→Autore articolo": {
-    "score": 0.288,
+    "score": 0.088,
     "label": "neutro",
-    "ultimo_aggiornamento": "27/10/2026"
+    "ultimo_aggiornamento": "14/12/2026"
   },
   "Cetteo→Autore articolo": {
-    "score": -0.9,
+    "score": -1,
     "label": "ostile",
-    "ultimo_aggiornamento": "07/12/2026"
+    "ultimo_aggiornamento": "14/12/2026"
   },
   "Glusi→Autore articolo": {
     "score": 0.713,
@@ -3488,7 +3488,7 @@
   "Bartender→Glusi": {
     "score": 1,
     "label": "amico",
-    "ultimo_aggiornamento": "10/12/2026"
+    "ultimo_aggiornamento": "14/12/2026"
   },
   "Wolf→Tutti": {
     "score": -0.005,
@@ -3751,9 +3751,9 @@
     "ultimo_aggiornamento": "05/06/2026"
   },
   "Lamatte→Autore articolo": {
-    "score": 0.756,
+    "score": 1,
     "label": "amico",
-    "ultimo_aggiornamento": "07/12/2026"
+    "ultimo_aggiornamento": "14/12/2026"
   },
   "Cetteo→Plastic Free": {
     "score": -0.005,
@@ -3881,9 +3881,9 @@
     "ultimo_aggiornamento": "10/06/2026"
   },
   "Hiroki→Politici Pescara": {
-    "score": -0.005,
-    "label": "neutro",
-    "ultimo_aggiornamento": "10/06/2026"
+    "score": -0.305,
+    "label": "diffidente",
+    "ultimo_aggiornamento": "14/12/2026"
   },
   "Cetteo→Cupertino": {
     "score": -0.005,
@@ -6251,9 +6251,9 @@
     "ultimo_aggiornamento": "21/08/2026"
   },
   "Cetteo→undefined": {
-    "score": 0.03,
+    "score": -0.17,
     "label": "neutro",
-    "ultimo_aggiornamento": "27/11/2026"
+    "ultimo_aggiornamento": "14/12/2026"
   },
   "Glusi→undefined": {
     "score": -0.291,
@@ -7616,6 +7616,16 @@
     "ultimo_aggiornamento": "13/12/2026"
   },
   "Articolo→Lucap": {
+    "score": -0.1,
+    "label": "neutro",
+    "ultimo_aggiornamento": "14/12/2026"
+  },
+  "Wolf→Politici Pescara": {
+    "score": -0.2,
+    "label": "neutro",
+    "ultimo_aggiornamento": "14/12/2026"
+  },
+  "Glusi→Politici Pescara": {
     "score": -0.1,
     "label": "neutro",
     "ultimo_aggiornamento": "14/12/2026"
