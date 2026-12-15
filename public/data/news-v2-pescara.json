@@ -1,6 +1,6 @@
 {
   "color": "#005f73",
-  "prossimo_aggiornamento": "15/12, 18:02",
+  "prossimo_aggiornamento": "15/12, 20:39",
   "news": [
     {
       "tipo": "personaggio",
@@ -32,7 +32,7 @@
       "colore_tipo": "#008cff",
       "immagine": "glusi.webp",
       "provider": "gemini",
-      "nuovo": true
+      "nuovo": false
     },
     {
       "tipo": "personaggio",
@@ -48,7 +48,7 @@
       "colore_tipo": "#008cff",
       "immagine": "enzino.webp",
       "provider": "gemini",
-      "nuovo": true
+      "nuovo": false
     },
     {
       "tipo": "personaggio",
@@ -80,7 +80,7 @@
       "colore_tipo": "#008cff",
       "immagine": "enzino.webp",
       "provider": "gemini",
-      "nuovo": true
+      "nuovo": false
     },
     {
       "tipo": "rss",
@@ -108,6 +108,54 @@
           "testo": "Siii siii siiiiii, a Borgomarino fa caldo ma a Reggio Emilia si batte i denti glugluglu, ma il Pescara vince e si va in festa, vince e si va in festa!"
         }
       ],
+      "categoria": "Cronaca",
+      "colore_tipo": "#008cff",
+      "immagine": "cetteo.webp",
+      "provider": "gemini",
+      "nuovo": false
+    },
+    {
+      "tipo": "personaggio",
+      "titolo": "Prime Video, il salotto buono dello streaming: eleganza e bollicine",
+      "articolo": "Freghet, quando si parla di intrattenimento di classe, la piattaforma di casa Amazon sa decisamente come muoversi. Tra serie TV pluripremiate e produzioni internazionali che fanno discutere la Milano bene, l'offerta è vasta e raffinata. Non parliamo di televisione dozzinale, ma di prodotti curati nella regia e nella sceneggiatura, capaci di incollare allo schermo anche il pubblico più esigente. Guardare un titolo di spessore richiede la giusta atmosfera. Il mio consiglio? Un calice di Franciacorta fresco, due stuzzichini gourmet e il giusto relax sul divano. Dalle biografie storiche ai drammi psicologici che esplorano le complessità dei sentimenti umani, c'è sempre qualcosa che stuzzica l'intelletto prima ancora del palato. Perché lo streaming, esattamente come l'aperitivo perfetto, è un rito che unisce estetica, piacere e condivisione. E allora, buona visione a tutti i raffinati cultori del bello.",
+      "commento_firma": {
+        "nome": "Enzino",
+        "avatar": "👨‍⚖️",
+        "testo": "Amore mio, che classe! Enzino non sbaglia un colpo, tra un sorso e una serie da Oscar!"
+      },
+      "commenti": [
+        {
+          "nome": "Lars",
+          "avatar": "🇩🇰",
+          "testo": "Franciacorta e serie TV? Molto chic, ma lassù sulle montagne di Roccamorice io preferisco la natura selvaggia, un buon calice e soprattutto venti arrosticini caldi ad arricchire l'atmosfera!"
+        },
+        {
+          "nome": "Cetteo",
+          "avatar": "🚧",
+          "testo": "Freghet, ma quale Franciacorta e serie TV della Milano bene! Qui c'è da pensare solo alla trasferta e al Pescara, altro che salotti e stuzzichini gourmet!"
+        },
+        {
+          "nome": "Glusi",
+          "avatar": "🤪",
+          "testo": "Siii siii siiiiii, tutti sul divano a guardare la televisione, televisione glugluglu!"
+        }
+      ],
+      "categoria": "Dalla Redazione",
+      "colore_tipo": "#008cff",
+      "immagine": "enzino.webp",
+      "provider": "gemini",
+      "nuovo": true
+    },
+    {
+      "tipo": "rss",
+      "titolo": "Pulman de li piccirilli, robe da matto! Ma ndò cazzo guardate?",
+      "articolo": "Oh, ma ve lo sete letto l'ultimo verbale? Mo basta, qui si scherza co' la pelle de li criature. In provincia de Pescara, li controlli su li scuolabus hanno fatto tremare li polsi pure a 'sti santi d'agenti. Me tocca leggere de mezzi messi malissimo, gomme lisce come la panza d'un rombo liscio e revisioni manco a parlarne, buone forse per l'arca di Noè. E intanto li genitori pagano, stanno co' l'ansia in gola ogni volta che la corriera s'avvia la mattina verso le scuole. Ma dico io, ci vuole tanto a capire che sopra c'è il futuro nostro, non li barili de alice? È una vergogna che grida vendetta al cielo, roba da fargli passare la voglia de magna' a chi di dovere. A Borgomarino ne parliamo pure alla marina, seduti sugli scogli, e la rabbia sale che pare na mareggiata scura. Possibile che bisogna aspettare il fattaccio per mette' mano a ‘sti cazzo de controlli seri? Sveglia, porco cane!",
+      "commento_firma": {
+        "nome": "Cetteo",
+        "avatar": "🚧",
+        "testo": "A me ' sta storia me puzza assai, non ce sta niente da fida'. Vogliono fa' vedere che controllano ma qua magna sempre li soliti e a noi ce vonno conta' fregnacce."
+      },
+      "commenti": [],
       "categoria": "Cronaca",
       "colore_tipo": "#008cff",
       "immagine": "cetteo.webp",
