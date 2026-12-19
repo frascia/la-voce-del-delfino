@@ -1,5 +1,5 @@
 {
-  "_runCount": 10,
+  "_runCount": 11,
   "Ernesto→Giovanni": {
     "score": -0.005,
     "label": "neutro",
@@ -46,8 +46,8 @@
     "ultimo_aggiornamento": "18/12/2026"
   },
   "Juizinho→Cetteo": {
-    "score": -0.134,
-    "label": "neutro",
+    "score": -0.434,
+    "label": "diffidente",
     "ultimo_aggiornamento": "19/12/2026"
   },
   "Lars→Hiroki": {
@@ -66,8 +66,8 @@
     "ultimo_aggiornamento": "18/12/2026"
   },
   "Cetteo→Juizinho": {
-    "score": -0.3,
-    "label": "diffidente",
+    "score": -0.7,
+    "label": "ostile",
     "ultimo_aggiornamento": "19/12/2026"
   },
   "Juizinho→Hiroki": {
@@ -76,9 +76,9 @@
     "ultimo_aggiornamento": "20/11/2026"
   },
   "Hiroki→Lars": {
-    "score": 0.9,
+    "score": 1,
     "label": "amico",
-    "ultimo_aggiornamento": "18/12/2026"
+    "ultimo_aggiornamento": "19/12/2026"
   },
   "Cetteo→Hiroki": {
     "score": -1,
@@ -116,7 +116,7 @@
     "ultimo_aggiornamento": "17/12/2026"
   },
   "Cetteo→Autore": {
-    "score": -0.9,
+    "score": -1,
     "label": "ostile",
     "ultimo_aggiornamento": "19/12/2026"
   },
@@ -211,12 +211,12 @@
     "ultimo_aggiornamento": "12/04/2026"
   },
   "Lilli→Cetteo": {
-    "score": 0.6,
+    "score": 0.5,
     "label": "simpatico",
     "ultimo_aggiornamento": "19/12/2026"
   },
   "Glusi→Cetteo": {
-    "score": 1,
+    "score": 0.8,
     "label": "amico",
     "ultimo_aggiornamento": "19/12/2026"
   },
@@ -296,7 +296,7 @@
     "ultimo_aggiornamento": "19/12/2026"
   },
   "Lars→Lilli": {
-    "score": 0.9,
+    "score": 1,
     "label": "amico",
     "ultimo_aggiornamento": "19/12/2026"
   },
@@ -311,8 +311,8 @@
     "ultimo_aggiornamento": "19/12/2026"
   },
   "Lilli→Hiroki": {
-    "score": -0.7,
-    "label": "ostile",
+    "score": -0.5,
+    "label": "diffidente",
     "ultimo_aggiornamento": "19/12/2026"
   },
   "Wolf→Redazione": {
@@ -346,7 +346,7 @@
     "ultimo_aggiornamento": "13/04/2026"
   },
   "Lilli→Glusi": {
-    "score": 0.638,
+    "score": 0.338,
     "label": "simpatico",
     "ultimo_aggiornamento": "19/12/2026"
   },
@@ -366,7 +366,7 @@
     "ultimo_aggiornamento": "13/04/2026"
   },
   "Juizinho→Lilli": {
-    "score": -0.9,
+    "score": -1,
     "label": "ostile",
     "ultimo_aggiornamento": "19/12/2026"
   },
@@ -1031,9 +1031,9 @@
     "ultimo_aggiornamento": "05/12/2026"
   },
   "Lilli→Lamatte": {
-    "score": -0.76,
+    "score": -1,
     "label": "ostile",
-    "ultimo_aggiornamento": "05/12/2026"
+    "ultimo_aggiornamento": "19/12/2026"
   },
   "Cetteo→Amministrazione Pescara": {
     "score": -0.005,
@@ -1136,7 +1136,7 @@
     "ultimo_aggiornamento": "18/04/2026"
   },
   "Cetteo→Lamatte": {
-    "score": -1,
+    "score": -0.8,
     "label": "ostile",
     "ultimo_aggiornamento": "19/12/2026"
   },
@@ -1146,9 +1146,9 @@
     "ultimo_aggiornamento": "12/12/2026"
   },
   "Glusi→Lamatte": {
-    "score": 0.9,
+    "score": 1,
     "label": "amico",
-    "ultimo_aggiornamento": "14/12/2026"
+    "ultimo_aggiornamento": "19/12/2026"
   },
   "Topengo→Hiroki": {
     "score": 0.144,
@@ -1161,9 +1161,9 @@
     "ultimo_aggiornamento": "19/12/2026"
   },
   "Lamatte→Cetteo": {
-    "score": -0.11,
+    "score": 0.09,
     "label": "neutro",
-    "ultimo_aggiornamento": "16/12/2026"
+    "ultimo_aggiornamento": "19/12/2026"
   },
   "Lilli→Squadra Pescara": {
     "score": -0.005,
@@ -1366,9 +1366,9 @@
     "ultimo_aggiornamento": "20/04/2026"
   },
   "Lamatte→Glusi": {
-    "score": 0.308,
+    "score": 0.508,
     "label": "simpatico",
-    "ultimo_aggiornamento": "12/12/2026"
+    "ultimo_aggiornamento": "19/12/2026"
   },
   "Lars→Politici": {
     "score": -0.005,
@@ -1471,9 +1471,9 @@
     "ultimo_aggiornamento": "22/04/2026"
   },
   "Lucap→Cetteo": {
-    "score": 0.399,
-    "label": "simpatico",
-    "ultimo_aggiornamento": "18/12/2026"
+    "score": 0.299,
+    "label": "neutro",
+    "ultimo_aggiornamento": "19/12/2026"
   },
   "Lucap→Hiroki": {
     "score": 1,
@@ -1483,7 +1483,7 @@
   "Glusi→Lucap": {
     "score": 1,
     "label": "amico",
-    "ultimo_aggiornamento": "18/12/2026"
+    "ultimo_aggiornamento": "19/12/2026"
   },
   "Wolf→Amministrazione": {
     "score": -0.008,
@@ -1516,9 +1516,9 @@
     "ultimo_aggiornamento": "06/07/2026"
   },
   "Lucap→Lilli": {
-    "score": 0.9,
+    "score": 0.8,
     "label": "amico",
-    "ultimo_aggiornamento": "12/12/2026"
+    "ultimo_aggiornamento": "19/12/2026"
   },
   "Hiroki→Borgo Marino": {
     "score": -0.005,
@@ -1666,9 +1666,9 @@
     "ultimo_aggiornamento": "23/04/2026"
   },
   "Lucap→Topengo": {
-    "score": 0.9,
+    "score": 1,
     "label": "amico",
-    "ultimo_aggiornamento": "11/12/2026"
+    "ultimo_aggiornamento": "19/12/2026"
   },
   "Lars→Abruzzo": {
     "score": 0.005,
@@ -2793,7 +2793,7 @@
   "Topengo→Lucap": {
     "score": 1,
     "label": "amico",
-    "ultimo_aggiornamento": "18/12/2026"
+    "ultimo_aggiornamento": "19/12/2026"
   },
   "Wolf→Comunità": {
     "score": -0.005,
