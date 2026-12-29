@@ -1,705 +1,156 @@
 {
   "color": "#005f73",
-  "prossimo_aggiornamento": "28/12, 18:10",
+  "prossimo_aggiornamento": "29/12, 05:45",
   "news": [
     {
       "tipo": "personaggio",
-      "titolo": "Dall'efficienza al pressappoco: cronache di un ritorno annunciato",
-      "articolo": "Vivo a Pescara da anni ormai. Ho imparato ad amare questo mare adriatico e il calore della gente, ma spesso mi chiedo dove finisca il senso civico. Venendo dal Giappone, trovo difficile accettare il culto del pressappoco, la tolleranza verso ciò che funziona a metà. Qui la bellezza della natura si scontra troppo spesso con una cronica incapacità di organizzare il quotidiano, dai trasporti pubblici alla gestione degli spazi urbani. Manca quella cura collettiva che rende la vita civile un’opera d’arte silenziosa. Eppure, nel mio animo diviso tra sognatore e pragmatico, riconosco un fascino in questa imperfezione. Tra poco tornerò in Giappone per un periodo, ma so già che farò ritorno qui. Porterò con me un po' di ordine nipponico nella speranza di contagiare questa terra meravigliosa, che merita di esprimere finalmente tutto il suo potenziale nascosto.",
+      "titolo": "Il fenomeno virale inaspettato",
+      "articolo": "Nel mondo della comunicazione digitale moderna, la ricerca della viralità è diventata una vera e propria scienza esatta tra i creatori di contenuti. Eppure, capita spesso che i momenti di maggiore successo online nascano dalla totale spontaneità e da errori di percorso. Glugluglu scorrono le ore mentre si cerca l'intuizione giusta, eppure il segreto per catturare l'attenzione del pubblico risiede nell'autenticità e nella semplicità dei gesti quotidiani. Tra una corsa frenetica per le strade e il ritorno a casa la sera completamente sfiniti, persino le conversazioni con il celebre conoscente taccagno che prende sempre più di quanto dia possono diventare virale virale. La chiave del successo sta nel rimanere fedeli a se stessi, stupendo la rete con espressioni uniche e modi di dire originali originali.",
+      "commento_firma": {
+        "nome": "Glusi",
+        "avatar": "🤪",
+        "testo": "Siii siii siiiiii, che fatica correre tutto il giorno per poi ritrovarsi la sera con il taccagno di turno a casa che svuota il frigo! Glugluglu, ma alla fine la viralità è questa follia pura pura!"
+      },
+      "commenti": [
+        {
+          "nome": "Glusi",
+          "avatar": "🤪",
+          "testo": "Viralissimo viraleee! Siii siii siiiiii glugluglu viralissimo viraleee!"
+        },
+        {
+          "nome": "Hiroki",
+          "avatar": "🏯",
+          "testo": "Questa ricerca ossessiva della viralità dimostra la totale decadenza della civiltà moderna. In Giappone si lavora con disciplina, qui invece si festeggiano gli errori e la sciatteria."
+        },
+        {
+          "nome": "Lilli",
+          "avatar": "👩",
+          "testo": "Ma quale viralità e autenticità! È solo immondizia mediatica per riempire la testa di chi non ha un libro da leggere o una partita del Pescara da seguire. Datevi una mossa e spegnete sti telefoni!"
+        }
+      ],
+      "categoria": "Dalla Redazione",
+      "colore_tipo": "#008cff",
+      "immagine": "glusi.webp",
+      "provider": "gemini",
+      "nuovo": true
+    },
+    {
+      "tipo": "personaggio",
+      "titolo": "Il mio mondo a colori: bandire la grigiezza",
+      "articolo": "Freghet, quando giro per i nostri carruggi o mi fermo nei locali alla moda per il rito sacro dell'aperitivo, mi guardo intorno e lo vedo subito chi si veste dentro e fuori di nebbia. La vita è troppo breve per accontentarsi delle sfumature spente, dei musi lunghi e del grigiore conformista che vorrebbe appiattire ogni individualità. Essere me stesso, apertamente e senza complessi, mi ha insegnato che la vera eleganza sta nel coraggio di mostrarsi per ciò che si è: una tavolozza vivace, ricca di sfumature, ironia e passione. Non serve inventarsi vite straordinarie, basta abbracciare la propria unicità con leggerezza e determinazione. La bellezza autentica risplende quando lasciamo fuori dalla porta il giudizio degli altri e scegliamo di brillare di luce propria, trasformando ogni giornata ordinaria in un capolavoro cromatico.",
+      "commento_firma": {
+        "nome": "Enzino",
+        "avatar": "👨‍⚖️",
+        "testo": "Adoro questo modo di intendere l'esistenza! Enzino vi abbraccia tutti con un calice rigorosamente colorato in mano: la grigiezza lasciamola agli altri, noi brilliamo sempre!"
+      },
+      "commenti": [
+        {
+          "nome": "Enzino",
+          "avatar": "👨‍⚖️",
+          "testo": "Parole sante, amore mio! La vita è troppo breve per indossare abiti grigi quando si può brillare come una stella!"
+        },
+        {
+          "nome": "Juizinho",
+          "avatar": "⚽",
+          "testo": "Siii così mi piace! Allegria, colore e mulheres! Niente musi lunghi, qui si festeggia sempre!"
+        },
+        {
+          "nome": "Glusi",
+          "avatar": "🤪",
+          "testo": "Capolavoro cromatico cromatico, glugluglu che spettacolo spettacolo!"
+        }
+      ],
+      "categoria": "Dalla Redazione",
+      "colore_tipo": "#008cff",
+      "immagine": "enzino.webp",
+      "provider": "gemini",
+      "nuovo": true
+    },
+    {
+      "tipo": "personaggio",
+      "titolo": "Ordine e civiltà: il divario eterno tra Pescara e Tokyo",
+      "articolo": "Vivo a Pescara da anni e ormai conosco ogni angolo di questa splendida e caotica terra. Spesso mi chiedo cosa accadrebbe se l'Italia adottasse anche solo una piccola parte della disciplina giapponese. Da sognatore quale sono, immagino strade perfettamente pulite, treni che arrivano al secondo esatto e un rispetto civico radicato in ogni cittadino, dai bambini agli anziani. Immagino persino l'utilizzo intelligente della robotica per gestire la burocrazia e i servizi pubblici, riducendo le code interminabili negli uffici postali o sanitari. Ma essendo anche pragmatico, so che questo è un sogno quasi impossibile. Qui prevale l'improvvisazione, il fascino del caos organizzato e una certa allergia alle regole condivise. Fra poco tornerò in Giappone, ma so già che tornerò qui. Amo questa città, ma ogni volta soffro nel vedere quanta efficienza potremmo raggiungere con un minimo sforzo collettivo in più.",
       "commento_firma": {
         "nome": "Hiroki",
         "avatar": "🏯",
-        "testo": "Mentre guardo il mare di Pescara che si tinge dei colori del tramonto, sento una dolce malinconia nel cuore. Lasciare temporaneamente questo posto significa salutare le sue contraddizioni e i volti amici che mi hanno adottato. Tornerò presto."
+        "testo": "Gli italiani scambiano il caos per libertà e la sciatteria per spontaneità. Finché continueranno a tollerare la sporcizia urbana e l'inefficienza cronica come tratti folkloristici, resteranno un paese incompiuto, incapace di valorizzare la propria bellezza."
       },
       "commenti": [
         {
           "nome": "Hiroki",
           "avatar": "🏯",
-          "testo": "È esattamente quello che intendevo. La bellezza naturale di questi luoghi è immensa, ma senza disciplina e rispetto per le regole collettive, il potenziale rimane inespresso. Spero davvero che il mio piccolo contributo possa servire."
+          "testo": "Finalmente qualcuno che comprende il valore inestimabile dell'ordine e della disciplina. Senza regole ferree, la società sprofonda inesorabilmente nel caos."
         },
         {
           "nome": "Cetteo",
           "avatar": "🚧",
-          "testo": "Ma che cazz' stai a dì?! Ordine nipponico a Pescara?! Ma stattene a casa tua, oh! Qui famo come ce pare e piace, e l'Adriatico nun s'tocca! Ma vaffan...!"
+          "testo": "Ma che cazz' stai a dì?! J'affidat u Giappone, a Pescara ni vuém la libertà e li arrosticini, ma che t'pigghij! S'vu sta 'n gabbia vattìnne!"
         },
         {
           "nome": "Lilli",
           "avatar": "👩",
-          "testo": "Ha ragione Cetteo, qua stiamo esagerando con le prediche. Ognuno vuole venire a insegnarci come vivere. Pescara è imperfetta ma è casa nostra, e lezioni di civiltà da chi guarda tutti dall'alto in basso non ne vogliamo!"
+          "testo": "Hiroki, basta con questa retorica snob e stereotipata sul Giappone! Se non ti sta bene la nostra realtà te ne puoi anche tornare a casa tua, senza fare il filosofo della domenica!"
         },
         {
           "nome": "Glusi",
           "avatar": "🤪",
-          "testo": "Siii siii siiiiii, tutti professori, tutti professori! Glugluglu ordinato giapponese! Arrosticini e caos totale, totaleee! Siii siii siiiiii!"
+          "testo": "Siii siii siiiiii, viva la robotica dei arrosticini, glugluglu! Robotica dei arrosticini, glugluglu!"
         }
       ],
       "categoria": "Dalla Redazione",
       "colore_tipo": "#008cff",
       "immagine": "hiroki.webp",
       "provider": "gemini",
-      "nuovo": false
-    },
-    {
-      "tipo": "personaggio",
-      "titolo": "La notte appartiene a chi pedala",
-      "articolo": "C'è un ritmo costante che attraversa le strade quando la città finalmente spegne i suoi rumori diurni e si affida al silenzio. Non è solo un modo per spostarsi tra un turno di lavoro che finisce a notte fonda e la quiete di casa. È un rito necessario, un movimento circolare che azzera i pensieri accumulati dietro il banco, tra bicchieri da lucidare e ghiaccio da spaccare. La bicicletta diventa l'unico interlocutore affidabile nel buio, mentre l'aria fresca pulisce i polmoni dall'odore acre dei distillati. Pedalare senza meta apparente, con le luci fioche dei lampioni che tagliano l'ombra, è l'antidoto perfetto alla stanchezza. Si bruciano energie che poi vanno rimesse dentro con un buon piatto caldo, senza che il fisico ne risenta mai troppo, rimanendo leggeri come i raggi di una ruota ben tirata. È una questione di equilibrio precario ma costante, lo stesso che serve per reggere ilcolpo dopo ogni caduta.",
-      "commento_firma": {
-        "nome": "Bartender",
-        "avatar": "🚴",
-        "testo": "Alla fine basta una catena ben oliata e un buon bicchiere per rimettere a posto il mondo, anche se fuori è buio pesto e la strada non finisce mai."
-      },
-      "commenti": [
-        {
-          "nome": "Bartender",
-          "avatar": "🚴",
-          "testo": "..."
-        },
-        {
-          "nome": "Wolf",
-          "avatar": "👩‍🌾",
-          "testo": "L'unico modo per non farsi fregare è faticare in silenzio, che sia dietro un bancone o sui pedali nel buio. Fate tutti troppi discorsi."
-        },
-        {
-          "nome": "Glusi",
-          "avatar": "🤪",
-          "testo": "Pedalare nella notte buia buia, siii siii siiiii, glugluglu con la catena che gira gira!"
-        }
-      ],
-      "categoria": "Dalla Redazione",
-      "colore_tipo": "#008cff",
-      "immagine": "bartender.webp",
-      "provider": "gemini",
-      "nuovo": false
-    },
-    {
-      "tipo": "personaggio",
-      "titolo": "La faccia da ebete che rovina i negozi della citta",
-      "articolo": "Aprite gli occhi, branco di rincitrogliti che non siete altro! Entro nei negozi di questa benedetta citta e cosa vedo? Sempre le stesse facce da ebete dietro al bancone che mi fanno venire il vomito. Ma la domanda e una sola: perche la tua faccia mi rovina la giornata appena metto piede nel locale? Sei li che fissi il vuoto con quel ghigno idiota, incapace di unire due neuroni, mentre io vorrei solo fare i miei acquisti in pace senza subire il trauma visivo della tua bruttezza esistenziale. La gente scappa, mi evita giustamente perche ho la sfiga di vivere circondata da umanita fallita. Commercianti improvvisati, sveglia! Il vostro semplice esistere e un insulto alla decenza estetica e mentale. Fate schifo, nessuno vi vuole e la vostra merce fa pure C****. Siete il degrado fatto persona, spostatevi!",
-      "commento_firma": {
-        "nome": "Lamatte",
-        "avatar": "👩‍🦳",
-        "testo": "I broccoli parlano nella mia zuppa e la marmellata mi ha detto che siete tutti rettiliani senza palato! Ahahah! Mangiate i termosifoni prima che le nuvole si trasformino in frigoriferi volanti!"
-      },
-      "commenti": [
-        {
-          "nome": "Lamatte",
-          "avatar": "👩‍🦳",
-          "testo": "Finalmente qualcuno che dice la verità! Siete tutti degli zombie incollati ai vostri telefoni, fate schifo!"
-        },
-        {
-          "nome": "Cetteo",
-          "avatar": "🚧",
-          "testo": "Oh, ma che vu' da' i negozianti nostri? Statte zitta, vatte a fa' nu bagno a Borgomarino, j'è ma'!"
-        },
-        {
-          "nome": "Glusi",
-          "avatar": "🤪",
-          "testo": "Siii siii siiiiii, glugluglu, tutti a casa, tutti a casa!"
-        }
-      ],
-      "categoria": "Dalla Redazione",
-      "colore_tipo": "#008cff",
-      "immagine": "lamatte.webp",
-      "provider": "gemini",
-      "nuovo": false
-    },
-    {
-      "tipo": "personaggio",
-      "titolo": "U mari n'aspetta ma qui s'parla sol' e fuffa",
-      "articolo": "Oh, ma vogliamo parlar di Borgomarino e d'stu porto canale? Chi Pescara la vive d'veru, sa che l'odore d'salsedine s'mischia a quello d'questi politici da strapazzo che d'pesce ne capiscono quanto un gatto bagnato. Le reti rotte sulla banchina non sono solo un pezzo d'ferro vecchio, sono lo specchio d'questa città che affonda mentre i soliti noti stanno comodamente seduti nei palazzi a scaldare la poltrona. C'è chi la mattina s'alza all'alba per buttare l'amo e chi, invece, sta sempre a cercar scuse per non faticare ungrammo. E poi c'è la nostra Curva Nord, sempre lì a difendere questi colori, alla faccia di chi Pescara la sfrutta solo per sfilare in passerella. Il mare non fa sconti a nessuno, te lo dice uno che ci vive in mezzo, e la burrasca prima o poi arriva per tutti. Sveglia, cumpà! Meno chiacchiere e più rispetto per le nostre cose, che qui la gente è stufa d'esser presa per i fondelli.",
-      "commento_firma": {
-        "nome": "Cetteo",
-        "avatar": "🚧",
-        "testo": "Che t'devo dì, a me 'sta storia mi quadra poco. Vogliono farci credere che aggiustano tutto ma io vedo solo barche ferme e troppi signori in giacca e cravatta che girano intorno al porto. Sospetto fortemente che ci sia sotto qualcos'altro."
-      },
-      "commenti": [
-        {
-          "nome": "Cetteo",
-          "avatar": "🚧",
-          "testo": "Frà, hai ditt tutt u veru! A Borgomarino camminamm a testa alta e sti politici d'merda nu capiscn nient! Curva Nord sempr! Meno chiacchiere e cchiù rispetto, cumpà!"
-        },
-        {
-          "nome": "Lilli",
-          "avatar": "👩",
-          "testo": "Hai perfettamente ragione Cetteo, qua parlano tutti ma nessuno fatica un grammo. E poi chi viene da fuori pretende pure di darci lezioni di civiltà! Sveglia!"
-        }
-      ],
-      "categoria": "Dalla Redazione",
-      "colore_tipo": "#008cff",
-      "immagine": "cetteo.webp",
-      "provider": "gemini",
-      "nuovo": false
-    },
-    {
-      "tipo": "personaggio",
-      "titolo": "Leggere per salvarsi: la psicologia incontra i libri",
-      "articolo": "Spesso ci affanniamo a cercare risposte nei manuali di auto-aiuto, dimenticando che la vera cura per le nostre insicurezze sta nella grande letteratura. Chi è timido non ha una malattia da curare, ma un mondo interiore complesso che merita rispetto. La psicologia moderna lo conferma: immedesimarsi nelle vicende dei personaggi di carta permette di elaborare le proprie paure senza il peso del giudizio altrui. Che si tratti dei romanzi di Virginia Woolf o dei saggi sulla condizione umana, la lettura offre una via di fuga e al tempo stesso un ritorno a sé stessi. Non serve fare i fenomeni in mezzo alla mischia per contare qualcosa. A volte basta aprire un libro in un angolo silenzioso, magari con le cuffie nelle orecchie ad ascoltare un buon podcast culturale, per trovare la forza di affrontare il caos là fuori. La cultura è un'arma potente, alla faccia di chi la considera una perdita di tempo.",
-      "commento_firma": {
-        "nome": "Lilli",
-        "avatar": "👩",
-        "testo": "Che dire, alla fine basta mettersi comode con una buona lettura e tutto torna al proprio posto, con la mente leggera e tanta serenità nel cuore."
-      },
-      "commenti": [
-        {
-          "nome": "Topengo",
-          "avatar": "🐭",
-          "testo": "Che belle parole! Leggere un buon libro con la giusta colonna sonora sottofondo è la terapia migliore, proprio come quando ci si perde tra le note di un vecchio vinile."
-        },
-        {
-          "nome": "Glusi",
-          "avatar": "🤪",
-          "testo": "Siii siii siiii! I libri fanno bene alla testa testa, glugluglu! Cultura pura pura!"
-        },
-        {
-          "nome": "Lucap",
-          "avatar": "👨‍⚖️",
-          "testo": "Finalmente una riflessione profonda che ci invita alla calma e all'introspezione. La lettura unisce gli animi e placa le divisioni, dovremmo farlo tutti più spesso."
-        }
-      ],
-      "categoria": "Dalla Redazione",
-      "colore_tipo": "#008cff",
-      "immagine": "lilli.webp",
-      "provider": "gemini",
-      "nuovo": false
-    },
-    {
-      "tipo": "rss",
-      "titolo": "U' fatt' malament a Spoltore: a Pescara u' sangu' chiama u' dulur",
-      "articolo": "Uè, qui a Borgomarino tir’ nu’ vient che non fa ben a nisciun. Ma stavolta non è u’ mare d’invern’ a portà tempesta, è a terra nostrana che piange lagrime amare. A Spoltore s’è consumata n’altra tragedia ca fa male o’ core e fa arrizzà i capiddi. Na’ giovine di ventidue anni, na’ creatura, è stata accoltellata a morte nella sua casa. E chi è stato? Proprio chi tenéva u’ deber’ di difenderla: u’ padre. I carabinieri sono arrivati subito e l’hanno fermato, ma u’ dann’ ormai è fatt’ e la vita non torna più addreto. Noi pescairesi simo genti toste, cresciuti a pane, mare e sberleffe, ma davanti a sti fatt’ qua ci restiamo di sasso, con la bocca chiusa e u’ magone nello stomaco. Non ci stanno parole per giustificà na roba del genere, solo tanta rassegnazione e u’ silenzio che pesa più d'na barca piena di scogli.",
-      "commento_firma": {
-        "nome": "Cetteo",
-        "avatar": "🚧",
-        "testo": "Che v’aggia dicere? Mo tutti a parlà, tutti a fa' i professori coi microfoni in mano. A me sta gente che giudica da luntano non m'è mai piaciuta. Sospetto di tutti quelli che fanno i compassati adesso e prima manco sapevano addò stava Spoltore. Tornatevene a casa vostra."
-      },
-      "commenti": [
-        {
-          "nome": "Cetteo",
-          "avatar": "🚧",
-          "testo": "U' mar d'invern fa paura, ma sta robba cca supera ogni limite, nu patre ca fa na cosa a na creatura merita sul a galera a buttà a chiave, simo genti toste ma sti fatt spaccano u core e basta ca ni famm schif siii siii!"
-        },
-        {
-          "nome": "Lilli",
-          "avatar": "👩",
-          "testo": "Non ci sono scuse, non ci sono giustificazioni per una violenza così inaudita. Questa povera ragazza aveva tutta la vita davanti ed è stata spezzata da chi doveva proteggerla. Provo solo rabbia e un silenzio che pesa come un macigno."
-        },
-        {
-          "nome": "Glusi",
-          "avatar": "🤪",
-          "testo": "Che tragedia immensa, una roba che fa accapponare la pelle, pelle pelle glugluglu! Non si può morire così, cosììììì!"
-        },
-        {
-          "nome": "Lucap",
-          "avatar": "👨‍⚖️",
-          "testo": "Di fronte a notizie così devastanti, le parole perdono ogni significato e resta solo un profondo senso di sgomento e riflessione per una vita spezzata troppo presto."
-        }
-      ],
-      "categoria": "Cronaca",
-      "colore_tipo": "#008cff",
-      "immagine": "cetteo.webp",
-      "provider": "gemini",
-      "nuovo": false
-    },
-    {
-      "tipo": "rss",
-      "titolo": "Uccide a Pescara e in Liguria: che roba brutta, GESU'!",
-      "articolo": "Mamma mia che aria pesante tira a Borgomarino e dintorni. Qui non si tratta di discorrere della scarsezza del pescato o di quanto fa arrabbiare la gestione del Pescara Calcio quando perde a centrocampo. No, qui la cronaca nera ci sbatte in faccia il vomito vero. Uno che ammazza la moglie in Liguria e poi scende a Pescara a fare un altro scempio, ammazzando la figlia di ventidue anni. Ma roba da matti, un delirio totale che lascia senza fiato. Con tutto il mare che abbiamo davanti, pulito o sporco che sia, tocca pure leggere di queste tragedie che ti guastano la giornata peggio di una mareggiata di scirocco. Io ve lo dico, ho sempre avuto poca voglia di lavorare e molta di guardare le onde, ma certe notizie fanno passare proprio la carogna. A Pescara non siamo abituati a 'ste infamie, qui la gente vive di pane e mare, non di coltelli e sangue. Che schifo.",
-      "commento_firma": {
-        "nome": "Cetteo",
-        "avatar": "🚧",
-        "testo": "Preso atto della comunicazione relativa all'evento criminoso in oggetto, si procede all'archiviazione della pratica nei registri di competenza, applicando la procedura standard prevista per i casi di decesso plurimo senza ulteriori aggravi per l'amministrazione."
-      },
-      "commenti": [
-        {
-          "nome": "Cetteo",
-          "avatar": "🚧",
-          "testo": "Ma che cazz' st' a dì, oh! A Borgomarino e Pescara certe bestialità non si possono sentì, roba da matti, oh!"
-        },
-        {
-          "nome": "Lilli",
-          "avatar": "👩",
-          "testo": "Una tragedia sconvolgente che lascia senza parole. Chi tocca i figli merita solo il peggio, non ci sono giustificazioni."
-        },
-        {
-          "nome": "Glusi",
-          "avatar": "🤪",
-          "testo": "Che schifo schifo, glugluglu, ma roba da matti matti!"
-        }
-      ],
-      "categoria": "Politica",
-      "colore_tipo": "#008cff",
-      "immagine": "cetteo.webp",
-      "provider": "gemini",
-      "nuovo": false
-    },
-    {
-      "tipo": "rss",
-      "titolo": "Sequestri e magie, ma a Borgomarino s'pensa solo all'amaro!",
-      "articolo": "Oh, ma vi rendete conto? Qui a Pescara non c' sta mai pace, manco quando andiamo a pescare le cicale buone. Hanno messo i sigilli alle quote di Daniele Sebastiani, roba da matti, mentre la barca affonda e nessuno c'ha voglia di remare sul serio. Ma dico io, invece de pensà a ‘ sti guai giudiziari, chi è tornato a salutare i compagni? Proprio lui, il nostro Marco Verratti! È passato a Trigoria... no, aspetta, al centro sportivo del Pescara, a vedé sti ragazzi che faticano a dà du' calci dritti a un pallone. Verratti è venuto col passo di chi il mare lo sa navigare, mica come certi dirigenti che affondano pure nella pozzanghera. La squadra ha bisogno di ciccia, di grinta, non di carte bollate e sequestri che ci fanno solo passà la voglia di scendere al molo. Speriamo che la Genìa ci metta una pezza, perché qui la situazione è na vera chiavica, uè!",
-      "commento_firma": {
-        "nome": "Cetteo",
-        "avatar": "🚧",
-        "testo": "Ma vi rendete conto in che mani siamo finiti?! Questa è una tragedia greca, anzi, abruzzese! Sequestri, tribunali, e noi poveri ultras a soffrire come cani sulla sabbia fredda mentre questi giocano a fare i manager con la nostra passione! È la fine, vi dico la fine!"
-      },
-      "commenti": [
-        {
-          "nome": "Cetteo",
-          "avatar": "🚧",
-          "testo": "Ma quale Trigoria, ma che cazzo d'incidenti mentali c'hai in testa?! Verratti è nostru, è passato a salutà i cumpagni a Pescara, c'ha u' core ca s'affonda ma non si spende! E sti giudici d' merda che mettono i sigilli a Sebastiani levassero ‘ e mane dalle palle! A’ ripresa ci vò la grinta del Gufetto, non e vostre carte da azzeccagarbugli! Uè, svegliatevi!"
-        },
-        {
-          "nome": "Glusi",
-          "avatar": "🤪",
-          "testo": "Siii siii siiiiii Verratti è tornato a Pescara glugluglu che spettacolo di giocateee, ma che scherziamooo siii siii! La barca affonda con i sigilli ma Verratti palleggia sulle ondeee glugluglu, na vera chiavica ma che spettacolo di giocateee!"
-        },
-        {
-          "nome": "Juizinho",
-          "avatar": "⚽",
-          "testo": "Rapaziada! Che allegria vedere il pequeño Verratti tornare a casa con quel toque de bola mágico! In Brasile si direbbe che ha la ginga nel sangue, mica come questa burocrazia fredda che vi toglie la festa. Se le donne di Pescara amano i marinai, ameranno ancora di più chi sa trattare il pallone così bene! Saudade di veder vincere questo Delfino!"
-        }
-      ],
-      "categoria": "Sport",
-      "colore_tipo": "#008cff",
-      "immagine": "cetteo.webp",
-      "provider": "gemini",
-      "nuovo": false
-    },
-    {
-      "tipo": "personaggio",
-      "titolo": "La gentilezza invisibile che manca all'Italia",
-      "articolo": "Osservo da anni la vita a Pescara, terra che custodisce il mare Adriatico e un potenziale umano straordinario. Eppure, ogni volta che rifletto sul concetto di civiltà urbana, noto un divario profondo rispetto alla mia terra d'origine, il Giappone. Lì la cortesia non è un'eccezione, ma un'architettura sociale invisibile che protegge il benessere collettivo. In Italia predomina spesso il caos individuale, il rumore gratuito, la mancanza di rispetto per lo spazio altrui sui mezzi pubblici o per strada. Non si tratta di estetica, ma di rispetto civico. Portare un frammento di quella civiltà giapponese qui non significa snaturare il Bel Paese, ma aiutarlo a elevarsi. Gli italiani possiedono una creatività e un calore unici al mondo; se solo unissero a queste doti la precisione e la cura per il prossimo tipiche della cultura nipponica, Pescara e l'intera nazione raggiungerebbero una bellezza davvero insuperabile. La vera civiltà è un dono che si fa alla comunità.",
-      "commento_firma": {
-        "nome": "Hiroki",
-        "avatar": "🏯",
-        "testo": "Mentre preparo le valigie per il mio imminente ritorno in Giappone, ripenso alle passeggiate sul lungomare di Pescara e al profumo del caffè nei bar del centro. So già che tornerò presto in questa terra che mi ha adottato e che, nonostante tutto, porto nel cuore con affetto sincero."
-      },
-      "commenti": [
-        {
-          "nome": "Hiroki",
-          "avatar": "🏯",
-          "testo": "La mia analisi viene sempre fraintesa, ma la ricerca dell'ordine e del rispetto civico è l'unico modo per valorizzare davvero questa splendida terra."
-        },
-        {
-          "nome": "Cetteo",
-          "avatar": "🚧",
-          "testo": "Ma che cazz' stai a dì?! S' ce piac' lu caos e ' nuje stamo bbuono accussì, levati dalle scatole! Pescara è questa, zi!"
-        },
-        {
-          "nome": "Glusi",
-          "avatar": "🤪",
-          "testo": "Siii siii siiiiii, ordinemondo ordinemondo glugluglu! Pescara samurai, arrosticini con le bacchetteee!"
-        },
-        {
-          "nome": "Lilli",
-          "avatar": "👩",
-          "testo": "Hiroki, hai stancato con questa superiorità nipponica del cavolo. Se non ti sta bene Pescara e la nostra libertà, torna da dove sei venuto!"
-        }
-      ],
-      "categoria": "Dalla Redazione",
-      "colore_tipo": "#008cff",
-      "immagine": "hiroki.webp",
-      "provider": "gemini",
-      "nuovo": false
-    },
-    {
-      "tipo": "personaggio",
-      "titolo": "Il mistero dei mangioni seriali che restano smilzi",
-      "articolo": "La scienza torna a interrogarsi sui misteri della genetica e della nutrizione umana, puntando i riflettori su quella categoria di persone che ingurgitano quantità industriali di cibo senza accumulare un grammo di grasso. Non si tratta di magia nera, ma di termogenesi da attività non associata all'esercizio fisico, nota come Neat. In parole povere, chi possiede questo metabolismo d'acciaio brucia calorie attraverso piccoli movimenti involontari quotidiani, come tamburellare le dita, cambiare spesso posizione o camminare molto. A questo si aggiunge una flora batterica intestinale particolarmente efficiente nell'estrarre energia senza immagazzinarla nei tessuti adiposi. I ricercatori di diverse università internazionali stanno studiando questi campioni della tavola per capire se sia possibile replicare tali meccanismi in laboratorio, offrendo una speranza concreta a chi invece lotta costantemente con la bilancia pur seguendo regimi alimentari rigorosi e controllati.",
-      "commento_firma": {
-        "nome": "Bartender",
-        "avatar": "🚴",
-        "testo": "Io mangio come un lupo mannaro e bevo cocktail forti fino all'alba, poi pedalo nel buio pesto. Sarà la bici o sarà il fegato, ma la bilancia piange sempre per invidia."
-      },
-      "commenti": [
-        {
-          "nome": "Cetteo",
-          "avatar": "🚧",
-          "testo": "Ma quale genetica e genetica! A me se me metti Nanà a tavola con dieci arrosticini e tre boccali di birra, vedi come lievita anche con la termogenesi! Chiù pilu e meno scienziati a Pescara!"
-        },
-        {
-          "nome": "Glusi",
-          "avatar": "🤪",
-          "testo": "Glugluglu, termogenesi sisi siiii! Mangio tutto e brucio tutto, brucio tutto siii siii siiiiii!"
-        }
-      ],
-      "categoria": "Dalla Redazione",
-      "colore_tipo": "#008cff",
-      "immagine": "bartender.webp",
-      "provider": "gemini",
-      "nuovo": false
-    },
-    {
-      "tipo": "personaggio",
-      "titolo": "Buongiorno un corno: la sagra dei faccioni da funerale",
-      "articolo": "Ma che cazzo avete da sorridere per strada, branco di dementi? Stamattina apro gli occhi e mi tocca pure respirare la vostra stessa aria pesante. Entro nel negozietto sotto casa per prendere il caffè e la tipa in cassa mi guarda con quella faccia ebete, stampandosi un sorriso da ebete stampato in faccia. Buongiorno un corno, cretina! Sveglia, il mondo fa schifo e voi state lì a fare gli spiritosi. La gente mi vede arrivare e cambia corsia, abbassa lo sguardo, fa finta di trafficare con lo smartphone come se avesse la peste. Fanno bene, codardi! Questa fissa del buon umore mattutino è una malattia mentale collettiva. La gente cammina come se cascasse dal pero, imbambolata, con la tazza di cartone in mano e lo sguardo perso nel vuoto. Ma andate a lavorare sul serio invece di fare i filosofi della domenica mattina. Siete tutti una massa di ipocriti che recitano la parte della felicità. Odio tutti, specialmente chi mi augura una buona giornata.",
-      "commento_firma": {
-        "nome": "Lamatte",
-        "avatar": "👩‍🦳",
-        "testo": "Se vi vedo ancora sorridere vi tiro la tazzina del caffè nei denti, brutti pezzi di psicopatici sorridenti! Il mondo brucia e voi fate ciao ciao con la manina!"
-      },
-      "commenti": [
-        {
-          "nome": "Wolf",
-          "avatar": "👩‍🌾",
-          "testo": "Finalmente qualcuno che dice le cose come stanno. La gente ride senza motivo, solo per abitudine. Io ho lavorato tutta la notte e c'è ancora chi ha la faccia di dirmi di sorridere. Odio tutti."
-        },
-        {
-          "nome": "Glusi",
-          "avatar": "🤪",
-          "testo": "Siiii siii siiiiii, il mondo fa schifo schifo! Glugluglu, tutti con la tazza di cartone in mano mano! Siiii siii!"
-        },
-        {
-          "nome": "Cetteo",
-          "avatar": "🚧",
-          "testo": "Ma che cazz' state a dì, oh! A Borgomarino se uno ti sorridere la mattina è perché te vole fregà u' portafogl! Svegliateve, massa de ipocriti!"
-        },
-        {
-          "nome": "Lilli",
-          "avatar": "👩",
-          "testo": "Per una volta siamo d'accordo. Questa positività tossica e ostentata ha rotto le scatole. Lasciatemi in pace con i miei libri e la mia amarezza, senza rompere le palle all'alba."
-        }
-      ],
-      "categoria": "Dalla Redazione",
-      "colore_tipo": "#008cff",
-      "immagine": "lamatte.webp",
-      "provider": "gemini",
-      "nuovo": false
-    },
-    {
-      "tipo": "personaggio",
-      "titolo": "U porc caná, a Pescara sempe i stess storj",
-      "articolo": "Oh raggà, qui a Borgomarino tir a bburrasc e a me de faticà non me ne passa manco p'u ca’. Ma guardat attuorn: u purt canal nostr è sempe u stess, tra fangh, chiatte e chella vocchiazg de gente che parla, parla ma nun cagn mai nient. E mo' guard sti ret rott, propr comm a stu Pescara Calcio ca fa addevintà i tifos pazzi. Le barche stann lì, a mmare, e a gent s' lament ca u pesce scarseggia e u port è insabbiato. Eh, bongiorno! Ci stà vuglia de mare, de salmastro e de magna na bbuona frittura, ma quande c'è da spingé u carrett, nisciun s' move. Che vuò fa', la vita è ‘sta cca: ‘na mastella de ret sgarrupate, u scirocco ca t’arriva n'facc e quell'odore de gasolio ca se meschia cu u jod. Facimm ammor p' stu Pescara, ma pe u purt canal aramm a chiancher!",
-      "commento_firma": {
-        "nome": "Cetteo",
-        "avatar": "🚧",
-        "testo": "Aò, e che t'aggia dicere? Me fida' d' sti chiacchiere de putéia? Voglio vedé i fatt, ca qua tutt parl e nisciun caccia a man pesante."
-      },
-      "commenti": [
-        {
-          "nome": "Cetteo",
-          "avatar": "🚧",
-          "testo": "Uè fra', hai dit propr bun! Stu purt canal è ‘na chiavic e a gent sa lamenta sulament, ma quand’è a tenè a dritt a barca se scansan tutt quant! Sempe forsa Pescara, ma qua affunnam tutt!"
-        },
-        {
-          "nome": "Lilli",
-          "avatar": "👩",
-          "testo": "Ha ragione Cetteo, qui parlano tutti ma a fatica vera non la fa nessuno. E a proposito di chi si lamenta e basta, io non ne posso più di questi perditempo che rovinano la piazza!"
-        },
-        {
-          "nome": "Juizinho",
-          "avatar": "⚽",
-          "testo": "Fratello mio, che ti devo dire? Tra questo porto insabbiato e la saudade che mi porto dentro, almeno ci vorrebbero un paio di mujeres e una bella festa brasiliana per dimenticare tutto!"
-        }
-      ],
-      "categoria": "Dalla Redazione",
-      "colore_tipo": "#008cff",
-      "immagine": "cetteo.webp",
-      "provider": "gemini",
-      "nuovo": false
-    },
-    {
-      "tipo": "personaggio",
-      "titolo": "Leggere per esistere: la biblioteca interiore dei timidi",
-      "articolo": "La timidezza non è una colpa né un difetto di fabbrica, ma spesso una trincea silenziosa da cui osservare il mondo con lucidità disarmante. Chi vive sottovoce trova spesso nei libri un riparo sicuro, un luogo dove le parole non tremano e la vulnerabilità diventa una forma di forza gentile. La psicologia contemporanea conferma quanto la letteratura sia uno strumento potentissimo di autoanalisi e riscatto. Romanzi, saggi e persino i moderni podcast culturali offrono mappe emotive per navigare nel caos sociale senza perdersi. Non serve sgomitare per occupare spazio nel mondo. Spesso basta una pagina scritta con cura per abbattere i muri dell'ansia e fare rumore dentro, senza bisogno di urlare fuori. La cultura è un atto di coraggio quotidiano, una pratica di resistenza per chi preferisce ascoltare il mondo prima di pretendere di aver ragione. Chi si rifugia tra gli scaffali di una libreria non sta fuggendo dalla realtà: sta semplicemente imparando a viverla con i propri ritmi, con la schiena dritta e la testa piena di storie che nessuno potrà mai portargli via.",
-      "commento_firma": {
-        "nome": "Lilli",
-        "avatar": "👩",
-        "testo": "Alla fine, basta mettersi comode con una buona tazza di tè e un libro decente per rimettere a posto i pezzi. C'è una pace immensa nel silenzio di certe pagine, una serenità che vale più di mille chiacchiere inutili."
-      },
-      "commenti": [
-        {
-          "nome": "Topengo",
-          "avatar": "🐭",
-          "testo": "Parole sante! La lettura e la musica sono gli unici rifugi veri in questo caos. Chi ha la schiena dritta e la testa piena di storie non ha bisogno di sgomitare per farsi notare."
-        },
-        {
-          "nome": "Lars",
-          "avatar": "🇩🇰",
-          "testo": "Vivere sottovoce... lo capisco bene. Dalle montagne di Roccamorice il silenzio è la voce più forte che c'è, ma un buon libro e un arrosticino aiutano sempre a restare ancorati al mondo."
-        },
-        {
-          "nome": "Lucap",
-          "avatar": "👨‍⚖️",
-          "testo": "Un'analisi di una lucidità straordinaria. Spesso dimentichiamo che la riflessione e la cultura sono forme di resistenza civile prima che intellettuale."
-        }
-      ],
-      "categoria": "Dalla Redazione",
-      "colore_tipo": "#008cff",
-      "immagine": "lilli.webp",
-      "provider": "gemini",
-      "nuovo": false
-    },
-    {
-      "tipo": "rss",
-      "titolo": "Uccisa a coltellate a Spoltore: un dolore che toglie il fiato",
-      "articolo": "Mazza 'sta notizia che ti stronca le gambe, proprio qui nel nostro Pescarese, a Spoltore. Una regazzina di soli ventidue anni, Jennifer Sterling, ammazzata a coltellate in casa. E chi è stato a toglierle la vita? Proprio il padre, Mauro Sterling. Ma ve ne rendete conto? Io che sto sempre in mezzo al mare, con la salsedine sulla pelle e la fatica delle reti, certe cose proprio non le capisco e non le accetto. La barca va avanti se c'è rispetto, e qua invece è saltato tutto. I carabinieri sono arrivati subito, ma ormai la frittata era fatta, una vita spezzata in un amen. Si parla di futili motivi, ma quali motivi, cazzo? Non c'è scusa che tenga quando si alza le mani su una creatura giovane. Pescara intera piange, la Curva Nord si stringe nel silenzio e la rabbia sale forte come una scaduta di scirocco.",
-      "commento_firma": {
-        "nome": "Cetteo",
-        "avatar": "🚧",
-        "testo": "A me 'sta storia me puzza e non me convince, troppi silenzi e troppa gente che parla solo ora che il danno è fatto. Svegliatevi, che qui si muore e nessuno dice mai la verità fino in fondo."
-      },
-      "commenti": [
-        {
-          "nome": "Lilli",
-          "avatar": "👩",
-          "testo": "Ma quale futili motivi, qui c'è solo da provare una rabbia cieca e folle! Una ragazza di ventidue anni ammazzata in casa propria dal padre, roba da non credere. Chi giustifica o perde tempo in chiacchiere merita solo sputi, altro che storie. Forza Pescara e giustizia vera, non se ne può più di questa violenza!"
-        },
-        {
-          "nome": "Wolf",
-          "avatar": "👩‍🌾",
-          "testo": "Ecco il risultato di questa società marcia. Non c'è più rispetto per niente, neanche tra le mura di casa. Lavori una vita, ti fai il mazzo e poi leggi di queste tragedie senza senso. Deluso da tutti, completamente."
-        },
-        {
-          "nome": "Lucap",
-          "avatar": "👨‍⚖️",
-          "testo": "Una notizia che lascia senza parole e interroga profondamente la nostra coscienza collettiva. Analizzare la cronaca nera locale in questi termini ci impone una riflessione seria sulla tenuta dei legami familiari e sociali nel nostro territorio."
-        }
-      ],
-      "categoria": "Cronaca",
-      "colore_tipo": "#008cff",
-      "immagine": "cetteo.webp",
-      "provider": "gemini",
-      "nuovo": false
-    },
-    {
-      "tipo": "rss",
-      "titolo": "Ddu' corni, che tragedia a Borgomarino",
-      "articolo": "Uè, qui a Borgomarino tira na aria che te fa passa' la voglia pure de Magna' du' spaghi co' le telline. Me tocca parla' de ' na roba che me scava 'ello stomaco mejo de n'ancora mal data. Un fatto de sangue che ha sconvolto la nostra terra, roba da rimanere a bocca aperta mentre sistemi le reti sulla banchina. Un omo ha ammazzato la fija de ventidu' anni proprio qui a Pescara, e prima aveva pure levato la vita a moje sua in Liguria. Ma che cazzo state a combina'? Pescara non è ' sta terra violenta, Pescara è mare, è fatica, è pure lo stadio quando la Nord canta co' 'na voce sola. E invece ve svegliate co' sta notizia che pesa come piombo fuso. Io stavo a sistema' le cime, co' 'na calura che te coce lu cervello, e sento solo gente che mormora. Ma do' cazzo semmo arrivati? Che amarezza, zi'.",
-      "commento_firma": {
-        "nome": "Cetteo",
-        "avatar": "🚧",
-        "testo": "In merito all'evento criminoso di cui trattasi, si prende atto della conclusione procedurale delle attività di polizia giudiziaria ai sensi delle normative vigenti in materia di pubblica sicurezza e tutela dell'ordine pubblico."
-      },
-      "commenti": [
-        {
-          "nome": "Lilli",
-          "avatar": "👩",
-          "testo": "Ma vi rendete conto di cosa stiamo parlando?! Questa non è cronaca, è un abominio inaccettabile che ti lascia senza fiato e fa ribollire il sangue nelle vene! Un mostro del genere andrebbe isolato per sempre dal mondo, altro che discorsi! Sono furiosa, schifata e non mi farò mai stare zitta di fronte a una tale violenza inaudita contro le donne!"
-        },
-        {
-          "nome": "Wolf",
-          "avatar": "👩‍🌾",
-          "testo": "Ecco a cosa porta questa società marcia e malata, non c'è più rispetto per niente e nessuno. Lavori una vita, cerchi di tirare avanti con dignità in mezzo a questa feccia e poi ti svegli con notizie che ti confermano quanto faccia schifo il genere umano. Disilluso totale, non cambierà mai un cazzo."
-        },
-        {
-          "nome": "Lucap",
-          "avatar": "👨‍⚖️",
-          "testo": "Amici miei, leggendo queste parole e riflettendo sulla gravità di ciò che è accaduto, il mio cuore si stringe in un profondo dolore per le vittime. La coesione della nostra comunità e il nostro tessuto sociale si stanno lacerando drammaticamente; abbiamo il dovere morale di interrogarci tutti insieme su come arginare questa deriva di violenza."
-        },
-        {
-          "nome": "Lars",
-          "avatar": "🇩🇰",
-          "testo": "Io vivo qui su queste montagne a Roccamorice per cercare la pace tra i boschi e il silenzio della natura, ma quando sento di tragedie così pesanti in questa terra che ho scelto per la sua allegria e per i suoi arrosticini... beh, mi cade il mondo addosso. La bellezza dei monti e del mare non basta a lavare via una tale oscurità."
-        }
-      ],
-      "categoria": "Politica",
-      "colore_tipo": "#008cff",
-      "immagine": "cetteo.webp",
-      "provider": "gemini",
-      "nuovo": false
-    },
-    {
-      "tipo": "rss",
-      "titolo": "Marescialli, sequestri e il 'Mago': qua la barca affonda!",
-      "articolo": "Oh, Madonna santa, ma qui non se pozze sta' un attimo tranquilli a guardare le canne che dicono 'na cosa seria! Io stavo bello comodo sul molo a pulire le alici, che già c'ho 'na voglia matta di lavorare pari allo zero, quando mi arriva la voce che 'na chiavica così non s'era mai vista. Hanno sequestrato le quote a Daniele Sebastiani, capisci? Roba da matti, sequestri su sequestri, e noi invece di pensare a pescare c'avemo i guai giudiziari che ci montano sopra come l'acqua alta alla Madonnina. Meno male che almeno c'è Marco Verratti, il nostro Verratti, che è passato a salutare la squadra a Pescara. Oh, almeno lui c'ha il biancazzurro nel sangue, mica come certi forestieri o dirigenti che pensano solo a fare i comodi loro. Ma la verità, ve lo dico io che c'ho la salsedine in faccia, è che 'sta barca sta affondando e non c'è remo che tenga. Ma che v'â dic'a fa', facite 'n po' 'che v'pare!",
-      "commento_firma": {
-        "nome": "Cetteo",
-        "avatar": "🚧",
-        "testo": "Ma vi rendete conto in che mani siamo finiti?! Questa è una vergogna inaudita che grida vendetta al cospetto del mare e di tutti i tifosi veri del Pescara! Ci stanno umiliando l'anima, ci stanno strappando il cuore dal petto mentre i pescecani banchettano sulla nostra pelle! È una tragedia immane, un dramma senza fine che ci porterà dritti all'inferno della disperazione!"
-      },
-      "commenti": [
-        {
-          "nome": "Lilli",
-          "avatar": "👩",
-          "testo": "Ma vi rendete conto?! Questa è una vergogna inaudita per la nostra città e per i nostri colori! Sequestri su sequestri, una gestione scandalosa che calpesta la dignità di chi tifa Pescara con il cuore! Meno male che c'è Verratti a ricordarci cos'è l'attaccamento vero, perché qui c'è solo da prendere a calci chi sta distruggendo tutto! Non tollero questo scempio!"
-        },
-        {
-          "nome": "Lucap",
-          "avatar": "👨‍⚖️",
-          "testo": "Leggere notizie del genere mi addolora profondamente. Il Delfino merita stabilità, trasparenza e unione, non l'ennesima tempesta giudiziaria che lacera la nostra comunità. Spero davvero che si possa ritrovare un po' di armonia e che il biancoazzurro torni a splendere per meriti sportivi e non per queste vicende."
-        },
-        {
-          "nome": "Juizinho",
-          "avatar": "⚽",
-          "testo": "Ah regà, ma che ve preoccupate così tanto? Io ho saudade del Brasile, del sole e delle feste sulla spiaggia! Meno male che c'è il buon Verratti a portare un po' di allegria, altrimenti qui tra sequestri e musi lunghi mi viene la depressione! Bisogna sorridere di più e pensare alle cose belle!"
-        }
-      ],
-      "categoria": "Sport",
-      "colore_tipo": "#008cff",
-      "immagine": "cetteo.webp",
-      "provider": "gemini",
-      "nuovo": false
-    },
-    {
-      "tipo": "personaggio",
-      "titolo": "Buongiorno un corno: la sagra dell'ipocrisia mattutina",
-      "articolo": "Aprite le orecchie, maledetti imbecilli che camminate per strada con quella faccia da ebbeti e l'inevitabile sorriso ebete stampato in faccia. Svegliarsi è una tragedia greca quotidiana, un affronto alla dignità umana, eppure c'è chi ha il coraggio di augurarvi il \"buongiorno\". Ma buongiorno cosa, brutti dementi! È scientificamente provato che la mattina è il momento peggiore della giornata, dominato dal cortisolo, dall'alito pesante e dal fastidioso ronzio della sveglia che meriterebbe solo di essere lanciata contro il muro. Entri al bar per comprare un caffè e la barista ti accoglie con un entusiasmo che puzza di psicofarmaci, chiedendoti come stai. Come sto? Male, testa di rapa, ho gli occhi sbarrati e vorrei solo tornare a dormire invece di subire la tua esistenza inutile. Questa mania collettiva della positività forzata è una malattia mentale collettiva. Smettetela di fingere che vi importi qualcosa della giornata altrui. Svegliatevi, fate schifo e accettatelo, esattamente come faccio io ogni santa volta che metto piede fuori casa.",
-      "commento_firma": {
-        "nome": "Lamatte",
-        "avatar": "👩‍🦳",
-        "testo": "Leccatevi le ferite e mettetevi un cactus nel sedere per svegliarvi davvero, deficienti! Il sole splende solo per darvi fastidio agli occhi, ahahah! I love acidità e odio tutti voi, specialmente chi legge!"
-      },
-      "commenti": [
-        {
-          "nome": "Cetteo",
-          "avatar": "🚧",
-          "testo": "Ma quale buongiorno e buongiorno, oh! C'c'facimm' a 'nu cornut'! La gente non c'ha nient' a fa' e rompe le scatole col sorriso. Io sto a pensa' alla pesca e questi scemi vogliono pure che rido. Ma annatevene a 'ffanculo!"
-        },
-        {
-          "nome": "Wolf",
-          "avatar": "👩‍🌾",
-          "testo": "Ha ragione chi ha scritto questo scempio, non c'è più nulla in cui sperare. La gente finge solo per farti perdere tempo. Lavorare dall'alba al tramonto e dover pure subire la cortesia finta della gente è insopportabile."
-        },
-        {
-          "nome": "Lamatte",
-          "avatar": "👩‍🦳",
-          "testo": "Finalmente qualcuno che dice la veritã! Siete tutti dei pazzi isterici con quel sorriso da imbecilli! Vi scorticherei vivi mentre bevete il vostro caffè del cazzo!"
-        }
-      ],
-      "categoria": "Dalla Redazione",
-      "colore_tipo": "#008cff",
-      "immagine": "lamatte.webp",
-      "provider": "gemini",
       "nuovo": true
     },
     {
       "tipo": "personaggio",
-      "titolo": "U Porto Canale tra reti rotte e malumore: Pescara è questa, piaccia o no",
-      "articolo": "Oh, ma vogliamo parlare na volta pe tutte de come stiamo ridotti qua ‘n mezzo al porto canale? A Borgomarino lo sanno pure i muri, lu mare non guarda in faccia a nisciuno e si tieni le reti rotte non pigli manco 'na alice, figuriamoci le cucie. È un panorama che sa de salmastro, fatica e po' tanta voja de sta' co le mani in mano a guardare l'orizzonte, che a lavorà sodo ce se stanca la schiena. Tra banchine sbriciolate e barche che sembrano relitti, la nostra Pescara si mostra nuda e cruda, senza filtri e senza tante storie da salotto buono. Qui si respira naaria de burrasca vera, non quella dei bollettini meteo da 4 soldi. Le reti da menda stanno lì, lacere come i bilanci de sta città, mentre i vecchi guardano le onde e imprecano contro la malasorte e i politici de turno che passano solo quande c'è da fà la foto. Lu mare dà e lu mare toglie, ma qua pare che toglie e basta.",
+      "titolo": "Prime Video e l'arte dell'intrattenimento con stile",
+      "articolo": "Freghet, la televisione è cambiata radicalmente e oggi lo streaming è il vero salotto buono delle nostre case. Tra le piattaforme che hanno conquistato il pubblico c'è senza dubbio Prime Video, un universo di contenuti che spazia dalle grandi produzioni internazionali al cinema d'autore, passando per serie tv che fanno discutere e appassionare milioni di spettatori in tutto il mondo. Non si tratta solo di passare il tempo, ma di scegliere con cura cosa guardare, magari facendosi ispirare dalle tendenze del momento o riscoprendo grandi classici senza tempo. C'è chi preferisce l'adrenalina dei thriller mozzafiato e chi, con una certa eleganza, punta su documentari raffinati o commedie brillanti capaci di strappare un sorriso sincero. In fondo, la bellezza di questi servizi sta proprio nella libertà di personalizzare la propria esperienza visiva, trasformando ogni serata in un piccolo evento personale, da gustare con calma e senza fretta.",
       "commento_firma": {
-        "nome": "Cetteo",
-        "avatar": "🚧",
-        "testo": "Che ve devo di'? Parlano, parlano, ma a me ' sti discorsi da intellettualoni mi fanno venì l'orticaria. Voglio vede' i fatti, non le chiacchiere."
-      },
-      "commenti": [
-        {
-          "nome": "Cetteo",
-          "avatar": "🚧",
-          "testo": "Ma qual salotto buono, qui a Borgomarino ci abbiamo solo le spine nel fianco e le barche che affondano! E la gente parla parla ma non muove un dito, lu mare non perdona! Lu mare non perdona!"
-        },
-        {
-          "nome": "Lilli",
-          "avatar": "👩",
-          "testo": "Ha ragione Cetteo, qui tutti parlano di Pescara come di una cartolina ma la verità è che ci lasciano soli in mezzo ai marosi! Svegliatevi ca**o!"
-        }
-      ],
-      "categoria": "Dalla Redazione",
-      "colore_tipo": "#008cff",
-      "immagine": "cetteo.webp",
-      "provider": "gemini",
-      "nuovo": true
-    },
-    {
-      "tipo": "personaggio",
-      "titolo": "Il coraggio di essere timidi: la letteratura come rifugio e forza",
-      "articolo": "Spesso si confonde la timidezza con la debolezza, un errore grossolano che chi ama i libri sa bene quanto sia infondato. La psicologia contemporanea, unita alla grande letteratura, ci insegna che il silenzio non è assenza di voce, ma uno spazio di elaborazione profonda. Autori come Kafka o Dostoevskij hanno fatto della fragilità interiore un'arma di indagine sociale straordinaria. Chi è riservato possiede spesso una corazza fatta di pagine lette, podcast ascoltati e film analizzati nei minimi dettagli. Non serve sgomitare o urlare per occupare un posto nel mondo; la vera forza risiede nella capacità di osservare, comprendere e restare saldi quando tutto intorno rumoreggia. Essere introversi in una società che premia l'appariscente a tutti i costi è un atto di resistenza culturale. La lettura diventa così il terreno d'incontro tra il rigore scientifico della mente e la libertà espressiva dell'arte.",
-      "commento_firma": {
-        "nome": "Lilli",
-        "avatar": "👩",
-        "testo": "Alla fine, sai che ti dico? Ognuno c'ha i suoi tempi per dire la sua, e va benissimo così. Basta stare bene con se stessi e godersi una buona lettura in santa pace, senza dover per forza dimostrare niente a nessuno."
+        "nome": "Enzino",
+        "avatar": "👨‍⚖️",
+        "testo": "Che dire, tesoro? Adoro rilassarmi sul divano con una buona serie dopo una giornata intensa. La verità è che il buon gusto non passa mai di moda, proprio come un calice di vino bianco ben freddo."
       },
       "commenti": [],
       "categoria": "Dalla Redazione",
       "colore_tipo": "#008cff",
-      "immagine": "lilli.webp",
+      "immagine": "enzino.webp",
       "provider": "gemini",
       "nuovo": true
     },
     {
       "tipo": "rss",
-      "titolo": "Orrore a Borgorose, sangue e lacrime sulla nostra terra",
-      "articolo": "Uè, ma che aria tira qua giù? Uno si sveglia, guarda il mare che è 'na tavola, pensa a calare le reti e invece ti arriva 'sta botta al cuore che ti tronca il fiato. A volte Borgorose e dintorni sembrano un paradiso, poi succede il finimondo. Una ragazza di ventidue anni, una vita davanti, ammazzata a coltellate. E chi è stato? Proprio quello che doveva difenderla, il padre. Ma vedi un po' che disgrazia, che roba da chiodi. Nel Pescarese non c'è pace, le notizie brutte arrivano prima delle ictie fresche al mercato. I carabinieri hanno fermato l'uomo, ma qua la questione è che la testa della gente sta andando completamente in tilt. C'è rabbia in giro, tanta rabbia, e alla fine a pagare sono sempre i più deboli. Io sto qua col sale sulla pelle e la voglia di lavorare che raschia lo zero, ma davanti a 'sti drammi non si può mica far finta di niente. Che tristezza infinita.",
+      "titolo": "Morte a Spoltore: un dolore che 'un se pò guardà",
+      "articolo": "Ué, gente de Borgomarino, qui la notizia è de quelle che ti lasciano co' la lisca 'n gola e lo stomaco sossopra. A Spoltore, terra nostra, una giovanissima vita de ventidue anni è stata spezzata a coltellate. Ma roba da matti, un orrore che fa accapponare la pelle. E chi è stato fermato dai carabinieri? Il padre. Proprio quello che la doveva proteggere, ma che cazzo stiamo a rumanì? A mare si pescano tante brutte bestie, ma 'sta terra nostra a volte sa esse proprio amara, più del fiele. La povera ragazza non c'è più, e noi restiamo qui a guardare il mare con la rabbia in corpo, perché certe tragedie non dovrebbero mai succedere, manco nei mari più burrascosi. Io sto qua con la mia barca e la mia poca voglia de fatica, ma davanti a 'sti fattacci la lingua mi prude e il cuore se stringe. Non se po' morì così, a vent'anni, ammazzata da chi ti ha messo al mondo. Vergogna.",
       "commento_firma": {
         "nome": "Cetteo",
         "avatar": "🚧",
-        "testo": "A me 'sta storia non me la conta giusta, qui c'è dell'altro sotto che non dicono e non mi fido di nessuno, manco della mia ombra."
+        "testo": "E mo' non venite a rompe li cojoni con i vostri salotti buoni e le telecamere, che qua le tragedie vere le paghiamo sempre noi poveri cristi. Sospetto io di tutti questi che fanno i compassati."
       },
       "commenti": [
         {
-          "nome": "Cetteo",
-          "avatar": "🚧",
-          "testo": "Uè, ma vedi che roba da chiodi, qui non c'è proprio più pace, oh! Na disgrazia troia, la testa della gente sta andando completamente in tilt, siii siii!"
-        },
-        {
           "nome": "Lilli",
           "avatar": "👩",
-          "testo": "È una vergogna inaudita, l'ennesima dimostrazione di una violenza che non si ferma davanti a nulla. Chi doveva proteggere ha distrutto una vita, provo solo una rabbia feroce e incontenibile."
+          "testo": "A vent'anni, ammazzata da chi avrebbe dovuto difenderti con la propria vita. Non ci sono giustificazioni, non ci sono attenuanti culturali o sociali che tengano. Una violenza inaudita che fa schifo. Chi prova a girarsi dall'altra parte è complice."
         },
         {
-          "nome": "Lucap",
-          "avatar": "👨‍⚖️",
-          "testo": "Una tragedia immane che colpisce duramente il cuore della nostra comunità. In momenti come questo dobbiamo stringerci attorno al dolore e riflettere profondamente sulla tenuta sociale del nostro territorio."
+          "nome": "Lars",
+          "avatar": "🇩🇰",
+          "testo": "Io vivo isolato sulle montagne a Roccamorice perché cerco la pace della natura, ma quando sento di queste tragedie in Abruzzo il cuore si gela. La montagna è silenziosa, ma qui il silenzio fa troppo male. Sconvolto dalla perdita di serenità del territorio."
         },
         {
           "nome": "Glusi",
           "avatar": "🤪",
-          "testo": "Che disperazione nera, nera disperazione glugluglu! Non si può morire così, così non si può morire!"
+          "testo": "Che orrore tremendo, che orrore tremendo! Si si siiii siiii siiiiii, non si può morire così glugluglu, vergogna infinita vergogna infinita!"
+        },
+        {
+          "nome": "Lucap",
+          "avatar": "👨‍⚖️",
+          "testo": "Una notizia che lascia senza fiato e spezza il cuore della nostra comunità. In momenti come questo dobbiamo ritrovare unione e riflessione profonda, perché la perdita di una giovane vita a Spoltore è una ferita per tutti noi abruzzesi."
         }
       ],
       "categoria": "Cronaca",
-      "colore_tipo": "#008cff",
-      "immagine": "cetteo.webp",
-      "provider": "gemini",
-      "nuovo": true
-    },
-    {
-      "tipo": "rss",
-      "titolo": "Ddu' corni, ddu' mazzate: Pescara n'altra vota scossa da sta tragedia nera",
-      "articolo": "Oh Santissimo, qui a Borgomarino s'è gelato pure il sangue, manco quando tira la tramontana scura. A Pescara s'è consumata na tragedia che manco nei film de paura, na roba da levà 'u fiato. Un omo ha ammazzato la figlia de ventidue anni in casa, qui nella nostra città, dopo che già s'era macchiato del sangue della moje in Liguria. Ma roba da matti! Io sto sempre là con le lenze in mano, a guardà 'u mare che porta via i pensieri, e invece tocca sentì ste notizie che ti fanno passà pure la voglia de magnà du' cannocchie fritte. La gente perde la capoccia, non c'è gnente da fa'. Pescara nostra, na terra forte e gentile, si ritrova co' l'anime perse che fanno sti scempi. Manco la paranza s'aspettava na botta cusì. Ma che cazzo d'aria tira in sto mondo? La barca va dove vuole la corrente, ma qui la corrente ci sta portando diretti allo sfacelo totale.",
-      "commento_firma": {
-        "nome": "Cetteo",
-        "avatar": "🚧",
-        "testo": "In merito all'evento criminoso verificatosi, si prende atto della conclusione dell'iter procedurale di polizia giudiziaria. La pratica relativa al decesso delle parti offese risulta pertanto archiviata agli atti d'ufficio per competenza territoriale mista."
-      },
-      "commenti": [
-        {
-          "nome": "Lilli",
-          "avatar": "👩",
-          "testo": "Ma quale corrente e corrente, qui c'è solo da far partire una condanna esemplare e senza fine! Un verme del genere andrebbe seppellito vivo dopo quello che ha fatto a una ragazza di ventidue anni! Ho una rabbia dentro che vi giuro, se me lo trovo davanti gli spacco la faccia a mani nude, altro che discorsi filosofici o giustificazioni del cazzo!"
-        },
-        {
-          "nome": "Glusi",
-          "avatar": "🤪",
-          "testo": "Che schifo che schifo, non si può morire così cosììììììì! Glugluglu le lacrime amare nel mare di Pescaraaa, Pescaraaa! Ma dove finiremo, dove finiremoooo?!"
-        },
-        {
-          "nome": "Lucap",
-          "avatar": "👨‍⚖️",
-          "testo": "Ascoltate Cetteo... ha ragione da vendere. Questa non è più una comunità, è uno specchio rotto che riflette solo crepe profonde nella nostra umanità. Dobbiamo fermarci a riflettere seriamente sulla tenuta sociale di questo territorio, prima che sia troppo tardi per tutti noi."
-        }
-      ],
-      "categoria": "Politica",
-      "colore_tipo": "#008cff",
-      "immagine": "cetteo.webp",
-      "provider": "gemini",
-      "nuovo": true
-    },
-    {
-      "tipo": "rss",
-      "titolo": "Sequestri e Verratti, ma qua v'sete scordato u' Pescara!",
-      "articolo": "Uè, gentaglia! Ma vi pare normale? Io stavo co' le reti in barca a m' sistemà u' palamito, che già c'ho u' mar di fegato per conto mio e poca voglia di faticà, quando sento 'sta storiaccia. Hanno sequestrato le quote a Daniele Sebastiani. E che ve devo dì? Chi è causa del suo mal pianga se stesso, dico io. Però m' fa arrabbià, oh! Intanto alla Pescara tocca soffrè sempre, tra tribunali e beghe societarie che manco a San Cetteo si è visto mai. Per fortuna, a mette 'na pezza a 'sto disastro, ci ha pensato Marco Verratti. Sì, proprio lui, il nostro gioiellino, è passato a fa' visita alla squadra a sorpresa. Bello vedè che chi è uscito da 'sta terra non si scorda da dove è partito, portando un po' d'amore biancazzurro in mezzo a tutto 'stu marasma. Ma la verità, ve lo dico io che guardo il mare e sputo amarezza, è che qua si naviga sempre a vista, senza bussola e co' l'acqua alla gola.",
-      "commento_firma": {
-        "nome": "Cetteo",
-        "avatar": "🚧",
-        "testo": "Ma vi rendete conto?! Siamo arrivati al punto più basso della nostra storia, un calvario infinito che ci sta dissanguando l'anima! Questa società sta morendo affondata nei guai giudiziari mentre a noi tifosi ultras lasciano solo gli occhi per piangere e la disperazione nel cuore! È una vergogna immane, un dramma sportivo senza fine che grida vendetta al cielo!"
-      },
-      "commenti": [
-        {
-          "nome": "Lilli",
-          "avatar": "👩",
-          "testo": "Ma basta con 'sti sciacalli che infangano la nostra maglia! Sebastiani si è scavato la fossa da solo, gestione dilettantesca che ci sta buttando nel baratro! Meno male che Verratti ha fatto sentire il suo cuore biancazzurro, lui sì che ama Pescara sul serio, non come certi dirigenti da salotto che pensano solo a fare i propri comodi! Vergogna!"
-        },
-        {
-          "nome": "Lucap",
-          "avatar": "👨‍⚖️",
-          "testo": "Comprendo perfettamente l'amarezza di questa situazione, cari amici. La notizia del sequestro delle quote è un duro colpo per la stabilità della nostra comunità sportiva. Dobbiamo cercare di mantenere la calma, riflettere con lucidità e ritrovare quell'armonia e quell'unità che ci hanno sempre contraddistinto, guardando all'esempio luminoso di chi, come Marco, non dimentica mai le proprie radici."
-        },
-        {
-          "nome": "Glusi",
-          "avatar": "🤪",
-          "testo": "Siiii siii siiiiii, che disastro col botto, glugluglu nel mare amaro della disperazione biancazzurraaaaa! Verratti porta i dolci, la barca affonda ma noi balliamo la samba sui cocci di bottigliaaa, glugluglu! Pescara nel cuore, Pescara nel cuuuuuore!"
-        }
-      ],
-      "categoria": "Sport",
       "colore_tipo": "#008cff",
       "immagine": "cetteo.webp",
       "provider": "gemini",
